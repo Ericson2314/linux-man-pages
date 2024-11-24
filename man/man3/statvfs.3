@@ -13,11 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/statvfs.h>
-.P
-.BI "int statvfs(const char *restrict " path \
-", struct statvfs *restrict " buf );
-.BI "int fstatvfs(int " fd ", struct statvfs *" buf );
 .fi
+.P
+.SY int\~statvfs(
+.BI const\~char\~*restrict\~ path ,
+.BI struct\~statvfs\~*restrict\~ buf );
+.YS .
+.SY int\~fstatvfs(
+.BI int\~ fd ,
+.BI struct\~statvfs\~* buf );
+.YS
 .SH DESCRIPTION
 The function
 .BR statvfs ()

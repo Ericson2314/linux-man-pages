@@ -13,11 +13,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.B char *getusershell(void);
-.B void setusershell(void);
-.B void endusershell(void);
 .fi
+.P
+.SY char\~*getusershell(
+.B void);
+.YS
+.SY void\~setusershell(
+.B void);
+.YS
+.SY void\~endusershell(
+.B void);
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

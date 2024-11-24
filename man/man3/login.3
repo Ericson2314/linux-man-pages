@@ -14,10 +14,14 @@ System utilities library
 .SH SYNOPSIS
 .nf
 .B #include <utmp.h>
-.P
-.BI "void login(const struct utmp *" ut );
-.BI "int logout(const char *" ut_line );
 .fi
+.P
+.SY void\~login(
+.BI const\~struct\~utmp\~* ut );
+.YS
+.SY int\~logout(
+.BI const\~char\~* ut_line );
+.YS
 .SH DESCRIPTION
 The
 .I utmp

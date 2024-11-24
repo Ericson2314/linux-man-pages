@@ -14,9 +14,12 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/resource.h>
-.P
-.BI "int getrusage(int " who ", struct rusage *" usage );
 .fi
+.P
+.SY int\~getrusage(
+.BI int\~ who ,
+.BI struct\~rusage\~* usage );
+.YS
 .SH DESCRIPTION
 .BR getrusage ()
 returns resource usage measures for

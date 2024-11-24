@@ -14,9 +14,13 @@ Standard C library
 .nf
 .BR "#include <sys/syscall.h>" "  /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "[[noreturn]] long\~syscall(SYS_exit, int\~" status );
 .fi
+.P
+.B [[noreturn]]
+.SY long\~syscall(
+.B SYS_exit,
+.BI int\~ status );
+.YS
 .SH DESCRIPTION
 .BR exit ()
 terminates the calling thread.

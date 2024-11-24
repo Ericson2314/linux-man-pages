@@ -13,12 +13,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <wchar.h>
-.P
-.BR size_t\~mbsnrtowcs( size_t\~size;
-.BI "                  wchar_t " dest "[restrict " size "], const char **restrict " src ,
-.BI "                  size_t " nms ", size_t " size \
-", mbstate_t *restrict " ps );
 .fi
+.P
+.SY size_t\~mbsnrtowcs(
+size_t\~size;
+.br
+.BI wchar_t\~ dest [restrict\~ size ],
+.BI const\~char\~**restrict\~ src ,
+.BI size_t\~ nms ,
+.BI size_t\~ size ,
+.BI mbstate_t\~*restrict\~ ps );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

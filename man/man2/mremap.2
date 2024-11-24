@@ -13,11 +13,18 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <sys/mman.h>
-.P
-.BR void\~*mremap( size_t\~old_size;
-.BI "             void " old_address [ old_size "], size_t " old_size ,
-.BI "             size_t " new_size ", int " flags ", ...  /* void *" new_address " */);"
 .fi
+.P
+.SY void\~*mremap(
+size_t\~old_size;
+.br
+.BI void\~ old_address [ old_size ],
+.BI size_t\~ old_size ,
+.BI size_t\~ new_size ,
+.BI int\~ flags ,
+.B ...
+.BI \f[R]/*\f[]\~void\~* new_address \~\f[R]*/\f[]\~);
+.YS
 .SH DESCRIPTION
 .BR mremap ()
 expands (or shrinks) an existing memory mapping,

@@ -14,12 +14,18 @@ Standard C library
 .nf
 .B #include <sys/types.h>
 .B #include <grp.h>
-.P
-.B struct group *getgrent(void);
-.P
-.B void setgrent(void);
-.B void endgrent(void);
 .fi
+.P
+.SY struct\~group\~*getgrent(
+.B void);
+.YS
+.P
+.SY void\~setgrent(
+.B void);
+.YS
+.SY void\~endgrent(
+.B void);
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

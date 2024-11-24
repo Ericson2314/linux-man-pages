@@ -15,12 +15,20 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <string.h>
+.fi
 .P
-.BI "char *strsignal(int " sig );
-.BI "const char *sigdescr_np(int " sig );
-.BI "const char *sigabbrev_np(int " sig );
+.SY char\~*strsignal(
+.BI int\~ sig );
+.YS
+.SY const\~char\~*sigdescr_np(
+.BI int\~ sig );
+.YS
+.SY const\~char\~*sigabbrev_np(
+.BI int\~ sig );
+.YS
 .P
-.BI "[[deprecated]] extern const char *const " sys_siglist [];
+.nf
+.BI [[deprecated]]\~extern\~const\~char\~*const\~\~ sys_siglist [];
 .fi
 .P
 .RS -4

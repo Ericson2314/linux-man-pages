@@ -14,12 +14,24 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_OPTIONS,
-.BI "               const\~void\~" buf [ size ],\~size_t\~ size );
-.BI int\~getsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_OPTIONS,
-.BI "               void\~" buf [ size ],\~size_t\~ size );
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_OPTIONS,
+.br
+.BI const\~void\~ buf [ size ],
+.BI size_t\~ size );
+.YS
+.SY int\~getsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_OPTIONS,
+.br
+.BI void\~ buf [ size ],
+.BI size_t\~ size );
+.YS
 .SH DESCRIPTION
 Set or get the IP options to be sent with every packet from this socket.
 .P

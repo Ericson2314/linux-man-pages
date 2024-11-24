@@ -14,20 +14,38 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.B double drand48(void);
-.BI "double erand48(unsigned short " xsubi [3]);
-.P
-.B long lrand48(void);
-.BI "long nrand48(unsigned short " xsubi [3]);
-.P
-.B long mrand48(void);
-.BI "long jrand48(unsigned short " xsubi [3]);
-.P
-.BI "void srand48(long " seedval );
-.BI "unsigned short *seed48(unsigned short " seed16v [3]);
-.BI "void lcong48(unsigned short " param [7]);
 .fi
+.P
+.SY double\~drand48(
+.B void);
+.YS
+.SY double\~erand48(
+.BI unsigned\~short\~ xsubi [3]);
+.YS
+.P
+.SY long\~lrand48(
+.B void);
+.YS
+.SY long\~nrand48(
+.BI unsigned\~short\~ xsubi [3]);
+.YS
+.P
+.SY long\~mrand48(
+.B void);
+.YS
+.SY long\~jrand48(
+.BI unsigned\~short\~ xsubi [3]);
+.YS
+.P
+.SY void\~srand48(
+.BI long\~ seedval );
+.YS
+.SY unsigned\~short\~*seed48(
+.BI unsigned\~short\~ seed16v [3]);
+.YS
+.SY void\~lcong48(
+.BI unsigned\~short\~ param [7]);
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

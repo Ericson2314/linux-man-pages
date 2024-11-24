@@ -13,9 +13,12 @@ Standard C library
 .nf
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "pid_t syscall(SYS_set_tid_address, int *" tidptr );
 .fi
+.P
+.SY pid_t\~syscall(
+.B SYS_set_tid_address,
+.BI int\~* tidptr );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

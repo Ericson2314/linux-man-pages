@@ -16,9 +16,13 @@ Standard C library
 .nf
 .BR "#include <linux/userfaultfd.h>" "  /* Definition of " UFFD* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", UFFDIO_UNREGISTER, const struct uffdio_range *" argp );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B UFFDIO_UNREGISTER,
+.BI const\~struct\~uffdio_range\~* argp );
+.YS
 .SH DESCRIPTION
 Unregister a memory address range from userfaultfd.
 The pages in the range must be \[lq]compatible\[rq]

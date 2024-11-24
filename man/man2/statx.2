@@ -18,11 +18,15 @@ Standard C library
 .BR "#define _GNU_SOURCE          " "/* See feature_test_macros(7) */"
 .BR "#include <fcntl.h>           " "/* Definition of " AT_* " constants */"
 .B #include <sys/stat.h>
-.P
-.BI "int statx(int " dirfd ", const char *_Nullable restrict " path ,
-.BI "          int " flags ", unsigned int " mask ,
-.BI "          struct statx *restrict " statxbuf );
 .fi
+.P
+.SY int\~statx(
+.BI int\~ dirfd ,
+.BI const\~char\~*_Nullable\~restrict\~ path ,
+.BI int\~ flags ,
+.BI unsigned\~int\~ mask ,
+.BI struct\~statx\~*restrict\~ statxbuf );
+.YS
 .SH DESCRIPTION
 This function returns information about a file, storing it in the buffer
 pointed to by

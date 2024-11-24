@@ -13,12 +13,17 @@ file_getattr \- get filesystem file attributes
 .B #include <unistd.h>
 .fi
 .P
-.nf
-.B long\~syscall(SYS_file_getattr,
-.BI "             int " dirfd ", const char *" path ,
-.BI "             struct file_attr *" fattr ", sizeof(struct file_attr),"
-.BI "             unsigned int " flags );
-.fi
+.SY long\~syscall(
+.B SYS_file_getattr,
+.br
+.BI int\~ dirfd ,
+.BI const\~char\~* path ,
+.br
+.BI struct\~file_attr\~* fattr ,
+.B sizeof(struct\~file_attr),
+.br
+.BI unsigned\~int\~ flags );
+.YS
 .SH DESCRIPTION
 The
 .BR file_getattr ()

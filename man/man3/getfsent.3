@@ -13,14 +13,24 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <fstab.h>
-.P
-.B "int setfsent(void);"
-.B "struct fstab *getfsent(void);"
-.B "void endfsent(void);"
-.P
-.BI "struct fstab *getfsfile(const char *" mount_point );
-.BI "struct fstab *getfsspec(const char *" special_file );
 .fi
+.P
+.SY int\~setfsent(
+.B void);
+.YS
+.SY struct\~fstab\~*getfsent(
+.B void);
+.YS
+.SY void\~endfsent(
+.B void);
+.YS
+.P
+.SY struct\~fstab\~*getfsfile(
+.BI const\~char\~* mount_point );
+.YS
+.SY struct\~fstab\~*getfsspec(
+.BI const\~char\~* special_file );
+.YS
 .SH DESCRIPTION
 These functions read from the file
 .IR /etc/fstab .

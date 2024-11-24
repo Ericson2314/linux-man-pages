@@ -13,21 +13,45 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "[[deprecated]] int ecvt_r(double " number ", int " ndigits ,
-.BI "                          int *restrict " decpt ", int *restrict " sign ,
-.BI "                          char *restrict " buf ", size_t " size );
-.BI "[[deprecated]] int fcvt_r(double " number ", int " ndigits ,
-.BI "                          int *restrict " decpt ", int *restrict " sign ,
-.BI "                          char *restrict " buf ", size_t " size );
-.P
-.BI "[[deprecated]] int qecvt_r(long double " number ", int " ndigits ,
-.BI "                          int *restrict " decpt ", int *restrict " sign ,
-.BI "                          char *restrict " buf ", size_t " size );
-.BI "[[deprecated]] int qfcvt_r(long double " number ", int " ndigits ,
-.BI "                          int *restrict " decpt ", int *restrict " sign ,
-.BI "                          char *restrict " buf ", size_t " size );
 .fi
+.P
+.SY [[deprecated]]\~int\~ecvt_r(
+.BI double\~ number ,
+.BI int\~ ndigits ,
+.br
+.BI int\~*restrict\~ decpt ,
+.BI int\~*restrict\~ sign ,
+.BI char\~*restrict\~ buf ,
+.BI size_t\~ size );
+.YS .
+.SY [[deprecated]]\~int\~fcvt_r(
+.BI double\~ number ,
+.BI int\~ ndigits ,
+.br
+.BI int\~*restrict\~ decpt ,
+.BI int\~*restrict\~ sign ,
+.BI char\~*restrict\~ buf ,
+.BI size_t\~ size );
+.YS .
+.P
+.SY [[deprecated]]\~int\~qecvt_r(
+.BI long\~double\~ number ,
+.BI int\~ ndigits ,
+.br
+.BI int\~*restrict\~ decpt ,
+.BI int\~*restrict\~ sign ,
+.BI char\~*restrict\~ buf ,
+.BI size_t\~ size );
+.YS .
+.SY [[deprecated]]\~int\~qfcvt_r(
+.BI long\~double\~ number ,
+.BI int\~ ndigits ,
+.br
+.BI int\~*restrict\~ decpt ,
+.BI int\~*restrict\~ sign ,
+.BI char\~*restrict\~ buf ,
+.BI size_t\~ size );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

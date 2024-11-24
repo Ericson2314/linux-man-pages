@@ -14,10 +14,15 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_MULTICAST_ALL,
-.BI "               const\~int\~*" val ,\~sizeof(int));
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_MULTICAST_ALL,
+.BI const\~int\~* val ,
+.B sizeof(int));
+.YS
 .SH DESCRIPTION
 This option can be used to modify the delivery policy of multicast messages.
 .P

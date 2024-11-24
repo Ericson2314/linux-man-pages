@@ -13,9 +13,11 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/fsuid.h>
-.P
-.BI "[[deprecated]] int setfsuid(uid_t " fsuid );
 .fi
+.P
+.SY [[deprecated]]\~int\~setfsuid(
+.BI uid_t\~ fsuid );
+.YS
 .SH DESCRIPTION
 On Linux, a process has both a filesystem user ID and an effective user ID.
 The (Linux-specific) filesystem user ID is used

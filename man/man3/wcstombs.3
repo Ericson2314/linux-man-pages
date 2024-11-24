@@ -13,11 +13,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BR size_t\~wcstombs( size_t\~dsize;
-.BI "                char " dest "[restrict " dsize "], const wchar_t *restrict " src ,
-.BI "                size_t " dsize );
 .fi
+.P
+.SY size_t\~wcstombs(
+size_t\~dsize;
+.br
+.BI char\~ dest [restrict\~ dsize ],
+.BI const\~wchar_t\~*restrict\~ src ,
+.BI size_t\~ dsize );
+.YS
 .SH DESCRIPTION
 If
 .I dest

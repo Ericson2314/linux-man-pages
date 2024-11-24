@@ -18,23 +18,42 @@ Standard C library
 .B #include <sys/select.h>
 .P
 .BR typedef " /* .\|.\|.\& */ " fd_set;
-.P
-.BI "int select(int " nfds ", fd_set *_Nullable restrict " readfds ,
-.BI "           fd_set *_Nullable restrict " writefds ,
-.BI "           fd_set *_Nullable restrict " exceptfds ,
-.BI "           struct timeval *_Nullable restrict " timeout );
-.P
-.BI "void FD_CLR(int " fd ", fd_set *" set );
-.BI "int  FD_ISSET(int " fd ", const fd_set *" set );
-.BI "void FD_SET(int " fd ", fd_set *" set );
-.BI "void FD_ZERO(fd_set *" set );
-.P
-.BI "int pselect(int " nfds ", fd_set *_Nullable restrict " readfds ,
-.BI "           fd_set *_Nullable restrict " writefds ,
-.BI "           fd_set *_Nullable restrict " exceptfds ,
-.BI "           const struct timespec *_Nullable restrict " timeout ,
-.BI "           const sigset_t *_Nullable restrict " sigmask );
 .fi
+.P
+.SY int\~select(
+.BI int\~ nfds ,
+.BI fd_set\~*_Nullable\~restrict\~ readfds ,
+.BI fd_set\~*_Nullable\~restrict\~ writefds ,
+.BI fd_set\~*_Nullable\~restrict\~ exceptfds ,
+.br
+.BI struct\~timeval\~*_Nullable\~restrict\~ timeout );
+.YS .
+.P
+.SY void\~FD_CLR(
+.BI int\~ fd ,
+.BI fd_set\~* set );
+.YS .
+.SY int\~\~FD_ISSET(
+.BI int\~ fd ,
+.BI const\~fd_set\~* set );
+.YS .
+.SY void\~FD_SET(
+.BI int\~ fd ,
+.BI fd_set\~* set );
+.YS .
+.SY void\~FD_ZERO(
+.BI fd_set\~* set );
+.YS .
+.P
+.SY int\~pselect(
+.BI int\~ nfds ,
+.BI fd_set\~*_Nullable\~restrict\~ readfds ,
+.BI fd_set\~*_Nullable\~restrict\~ writefds ,
+.BI fd_set\~*_Nullable\~restrict\~ exceptfds ,
+.br
+.BI const\~struct\~timespec\~*_Nullable\~restrict\~ timeout ,
+.BI const\~sigset_t\~*_Nullable\~restrict\~ sigmask );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

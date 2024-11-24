@@ -15,9 +15,13 @@ ioctls for console terminal and virtual consoles
 .nf
 .BR "#include <linux/tiocl.h>" "  /* Definition of " TIOCL_* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", TIOCLINUX, void *" argp );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCLINUX,
+.BI void\~* argp );
+.YS
 .SH DESCRIPTION
 The action of the following ioctls depends on the first byte in the struct
 pointed to by

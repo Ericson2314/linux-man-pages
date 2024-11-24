@@ -16,9 +16,11 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_GET_TIMING);
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_TIMING);
+.YS
 .SH DESCRIPTION
 Return which process timing method is currently
 in use.

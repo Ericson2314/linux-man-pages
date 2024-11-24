@@ -13,12 +13,23 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdarg.h>
-.P
-.BI "void va_start(va_list " ap ", " last );
-.IB type " va_arg(va_list " ap ", " type );
-.BI "void va_end(va_list " ap );
-.BI "void va_copy(va_list " dest ", va_list " src );
 .fi
+.P
+.SY void\~va_start(
+.BI va_list\~ ap ,
+.IB last );
+.YS .
+.SY \f[I]type\f[]\~va_arg(
+.BI va_list\~ ap ,
+.IB type );
+.YS .
+.SY void\~va_end(
+.BI va_list\~ ap );
+.YS .
+.SY void\~va_copy(
+.BI va_list\~ dest ,
+.BI va_list\~ src );
+.YS
 .SH DESCRIPTION
 A function may be called with a varying number of arguments of varying
 types.

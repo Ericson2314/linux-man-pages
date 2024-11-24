@@ -15,11 +15,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <termios.h>
-.P
-.BI "int tcgetattr(int " fd ", struct termios *" termios_p );
-.BI "int tcsetattr(int " fd ", int " optional_actions ,
-.BI "              const struct termios *" termios_p );
 .fi
+.P
+.SY int\~tcgetattr(
+.BI int\~ fd ,
+.BI struct\~termios\~* termios_p );
+.YS .
+.SY int\~tcsetattr(
+.BI int\~ fd ,
+.BI int\~ optional_actions ,
+.BI const\~struct\~termios\~* termios_p );
+.YS
 .SH DESCRIPTION
 .BR tcgetattr ()
 gets the parameters associated with the object referred by

@@ -13,9 +13,12 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sched.h>
-.P
-.BI "int sched_rr_get_interval(pid_t " pid ", struct timespec *" tp );
 .fi
+.P
+.SY int\~sched_rr_get_interval(
+.BI pid_t\~ pid ,
+.BI struct\~timespec\~* tp );
+.YS
 .SH DESCRIPTION
 .BR sched_rr_get_interval ()
 writes into the

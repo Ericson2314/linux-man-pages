@@ -15,9 +15,12 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <termios.h>
-.P
-.BI "int tcsendbreak(int " fd ", int " duration );
 .fi
+.P
+.SY int\~tcsendbreak(
+.BI int\~ fd ,
+.BI int\~ duration );
+.YS
 .SH DESCRIPTION
 .BR tcsendbreak ()
 transmits a continuous stream of zero-valued bits for a specific duration,

@@ -13,10 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <string.h>
-.P
-.BI "size_t strspn(const char *" s ", const char *" accept );
-.BI "size_t strcspn(const char *" s ", const char *" reject );
 .fi
+.P
+.SY size_t\~strspn(
+.BI const\~char\~* s ,
+.BI const\~char\~* accept );
+.YS .
+.SY size_t\~strcspn(
+.BI const\~char\~* s ,
+.BI const\~char\~* reject );
+.YS
 .SH DESCRIPTION
 .TP
 .BR strspn ()

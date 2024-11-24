@@ -14,9 +14,12 @@ Standard C library
 .nf
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(long " number ", ...);"
 .fi
+.P
+.SY long\~syscall(
+.BI long\~ number ,
+.B ...);
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

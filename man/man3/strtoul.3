@@ -13,12 +13,18 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "unsigned long strtoul(const char *restrict " s ,
-.BI "                      char **_Nullable restrict " endptr ", int " base );
-.BI "unsigned long long strtoull(const char *restrict " s ,
-.BI "                      char **_Nullable restrict " endptr ", int " base );
 .fi
+.P
+.SY unsigned\~long\~strtoul(
+.BI const\~char\~*restrict\~ s ,
+.BI char\~**_Nullable\~restrict\~ endptr ,
+.BI int\~ base );
+.YS .
+.SY unsigned\~long\~long\~strtoull(
+.BI const\~char\~*restrict\~ s ,
+.BI char\~**_Nullable\~restrict\~ endptr ,
+.BI int\~ base );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

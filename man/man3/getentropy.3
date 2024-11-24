@@ -12,10 +12,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BR int\~getentropy( size_t\~length;
-.BI "               void " buffer [ length "], size_t " length );
 .fi
+.P
+.SY int\~getentropy(
+size_t\~length;
+.br
+.BI void\~ buffer [ length ],
+.BI size_t\~ length );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

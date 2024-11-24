@@ -13,9 +13,12 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <string.h>
-.P
-.BI "char *strstr(const char *" haystack ", const char *" needle );
 .fi
+.P
+.SY char\~*strstr(
+.BI const\~char\~* haystack ,
+.BI const\~char\~* needle );
+.YS
 .SH DESCRIPTION
 .BR strstr ()
 finds the first occurrence of the substring

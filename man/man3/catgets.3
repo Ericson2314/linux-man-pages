@@ -13,11 +13,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <nl_types.h>
-.P
-.BI "char *catgets(nl_catd " catalog ", int " set_number \
-", int " message_number ,
-.BI "              const char *" message );
 .fi
+.P
+.SY char\~*catgets(
+.BI nl_catd\~ catalog ,
+.BI int\~ set_number ,
+.BI int\~ message_number ,
+.BI const\~char\~* message );
+.YS
 .SH DESCRIPTION
 .BR catgets ()
 reads the message

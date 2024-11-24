@@ -13,13 +13,26 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <setjmp.h>
-.P
-.BI "int setjmp(jmp_buf " env );
-.BI "int sigsetjmp(sigjmp_buf " env ", int " savesigs );
-.P
-.BI "[[noreturn]] void longjmp(jmp_buf " env ", int " val );
-.BI "[[noreturn]] void siglongjmp(sigjmp_buf " env ", int " val );
 .fi
+.P
+.SY int\~setjmp(
+.BI jmp_buf\~ env );
+.YS
+.SY int\~sigsetjmp(
+.BI sigjmp_buf\~ env ,
+.BI int\~ savesigs );
+.YS .
+.P
+.B [[noreturn]]
+.SY void\~longjmp(
+.BI jmp_buf\~ env ,
+.BI int\~ val );
+.YS .
+.B [[noreturn]]
+.SY void\~siglongjmp(
+.BI sigjmp_buf\~ env ,
+.BI int\~ val );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

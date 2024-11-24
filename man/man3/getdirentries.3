@@ -14,11 +14,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <dirent.h>
-.P
-.BR ssize_t\~getdirentries( size_t\~size;
-.BI "                      int " fd ", char " buf "[restrict " size "], size_t " size ,
-.BI "                      off_t *restrict " basep );
 .fi
+.P
+.SY ssize_t\~getdirentries(
+size_t\~size;
+.br
+.BI int\~ fd ,
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.BI off_t\~*restrict\~ basep );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

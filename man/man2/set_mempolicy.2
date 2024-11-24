@@ -15,10 +15,13 @@ NUMA (Non-Uniform Memory Access) policy library
 .SH SYNOPSIS
 .nf
 .B "#include <numaif.h>"
-.P
-.BI "long set_mempolicy(int " mode ", const unsigned long *" nodemask ,
-.BI "                   unsigned long " maxnode );
 .fi
+.P
+.SY long\~set_mempolicy(
+.BI int\~ mode ,
+.BI const\~unsigned\~long\~* nodemask ,
+.BI unsigned\~long\~ maxnode );
+.YS
 .SH DESCRIPTION
 .BR set_mempolicy ()
 sets the NUMA memory policy of the calling thread,

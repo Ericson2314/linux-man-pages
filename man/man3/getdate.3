@@ -13,13 +13,20 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B "#include <time.h>"
-.P
-.BI "struct tm *getdate(const char *" string );
-.P
-.B "extern int getdate_err;"
-.P
-.BI "int getdate_r(const char *restrict " string ", struct tm *restrict " res );
 .fi
+.P
+.SY struct\~tm\~*getdate(
+.BI const\~char\~* string );
+.YS
+.P
+.nf
+.B extern int getdate_err;
+.fi
+.P
+.SY int\~getdate_r(
+.BI const\~char\~*restrict\~ string ,
+.BI struct\~tm\~*restrict\~ res );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

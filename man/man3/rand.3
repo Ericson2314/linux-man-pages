@@ -13,12 +13,18 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.B int rand(void);
-.BI "void srand(unsigned int " seed );
-.P
-.BI "[[deprecated]] int rand_r(unsigned int *" seedp );
 .fi
+.P
+.SY int\~rand(
+.B void);
+.YS
+.SY void\~srand(
+.BI unsigned\~int\~ seed );
+.YS
+.P
+.SY [[deprecated]]\~int\~rand_r(
+.BI unsigned\~int\~* seedp );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

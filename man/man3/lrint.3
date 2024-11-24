@@ -13,15 +13,27 @@ Math library
 .SH SYNOPSIS
 .nf
 .B #include <math.h>
-.P
-.BI "long lrint(double " x );
-.BI "long lrintf(float " x );
-.BI "long lrintl(long double " x );
-.P
-.BI "long long llrint(double " x );
-.BI "long long llrintf(float " x );
-.BI "long long llrintl(long double " x );
 .fi
+.P
+.SY long\~lrint(
+.BI double\~ x );
+.YS
+.SY long\~lrintf(
+.BI float\~ x );
+.YS
+.SY long\~lrintl(
+.BI long\~double\~ x );
+.YS
+.P
+.SY long\~long\~llrint(
+.BI double\~ x );
+.YS
+.SY long\~long\~llrintf(
+.BI float\~ x );
+.YS
+.SY long\~long\~llrintl(
+.BI long\~double\~ x );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

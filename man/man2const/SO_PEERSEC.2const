@@ -13,10 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/socket.h>
-.P
-.BI int\~getsockopt(int\~ sockfd ,\~SOL_SOCKET,\~SO_PEERSEC,
-.BI "               void\~" buf [ size ],\~size_t\~ size );
 .fi
+.P
+.SY int\~getsockopt(
+.BI int\~ sockfd ,
+.B SOL_SOCKET,
+.B SO_PEERSEC,
+.br
+.BI void\~ buf [ size ],
+.BI size_t\~ size );
+.YS
 .SH DESCRIPTION
 If labeled IPSEC or NetLabel is configured on both the sending and
 receiving hosts, this read-only socket option returns the security

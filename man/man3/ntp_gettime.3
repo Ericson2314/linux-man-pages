@@ -13,10 +13,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/timex.h>
-.P
-.BI "int ntp_gettime(struct ntptimeval *" ntv );
-.BI "int ntp_gettimex(struct ntptimeval *" ntv );
 .fi
+.P
+.SY int\~ntp_gettime(
+.BI struct\~ntptimeval\~* ntv );
+.YS
+.SY int\~ntp_gettimex(
+.BI struct\~ntptimeval\~* ntv );
+.YS
 .SH DESCRIPTION
 Both of these APIs return information to the caller via the
 .I ntv

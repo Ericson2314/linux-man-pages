@@ -14,9 +14,11 @@ Standard C library
 .nf
 .BR "#define _XOPEN_SOURCE 500" "        /* See feature_test_macros(7) */"
 .B "#include <termios.h>"
-.P
-.BI "pid_t tcgetsid(int " fd );
 .fi
+.P
+.SY pid_t\~tcgetsid(
+.BI int\~ fd );
+.YS
 .SH DESCRIPTION
 The function
 .BR tcgetsid ()

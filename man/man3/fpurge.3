@@ -14,15 +14,21 @@ Standard C library
 .nf
 /* unsupported */
 .B #include <stdio.h>
+.fi
 .P
-.BI "int fpurge(FILE *" stream );
+.SY int\~fpurge(
+.BI FILE\~* stream );
+.YS
 .P
+.nf
 /* supported */
 .B #include <stdio.h>
 .B #include <stdio_ext.h>
-.P
-.BI "void  __fpurge(FILE *" stream );
 .fi
+.P
+.SY void\~__fpurge(
+.BI FILE\~* stream );
+.YS
 .SH DESCRIPTION
 The function
 .BR fpurge ()

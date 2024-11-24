@@ -13,10 +13,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BR FILE\~*fmemopen( size_t\~size;
-.BI "               void " buf [ size "], size_t " size ", const char *" mode );
 .fi
+.P
+.SY FILE\~*fmemopen(
+size_t\~size;
+.br
+.BI void\~ buf [ size ],
+.BI size_t\~ size ,
+.BI const\~char\~* mode );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

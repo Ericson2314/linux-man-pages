@@ -13,18 +13,31 @@ System utilities library
 .SH SYNOPSIS
 .nf
 .B #include <pty.h>
-.P
-.BI "int openpty(int *" amaster ", int *" aslave ", char *" name ,
-.BI "              const struct termios *" termp ,
-.BI "              const struct winsize *" winp );
-.BI "pid_t forkpty(int *" amaster ", char *" name ,
-.BI "              const struct termios *" termp ,
-.BI "              const struct winsize *" winp );
-.P
-.B #include <utmp.h>
-.P
-.BI "int login_tty(int " fd );
 .fi
+.P
+.SY int\~openpty(
+.BI int\~* amaster ,
+.BI int\~* aslave ,
+.br
+.BI char\~* name ,
+.BI const\~struct\~termios\~* termp ,
+.BI const\~struct\~winsize\~* winp );
+.YS .
+.SY pid_t\~forkpty(
+.BI int\~* amaster ,
+.br
+.BI char\~* name ,
+.BI const\~struct\~termios\~* termp ,
+.BI const\~struct\~winsize\~* winp );
+.YS
+.P
+.nf
+.B #include <utmp.h>
+.fi
+.P
+.SY int\~login_tty(
+.BI int\~ fd );
+.YS
 .SH DESCRIPTION
 The
 .BR openpty ()

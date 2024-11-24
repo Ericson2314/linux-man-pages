@@ -10,11 +10,18 @@ ioctl_pipe \- ioctl() operations for general notification mechanism
 .nf
 .BR "#include <linux/watch_queue.h>" "  /* Definition of " IOC_WATCH_QUEUE_ "* */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " pipefd ", IOC_WATCH_QUEUE_SET_SIZE, int " size );
-.BI "int ioctl(int " pipefd ", IOC_WATCH_QUEUE_SET_FILTER,"
-.BI "          struct watch_notification_filter *" filter );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ pipefd ,
+.B IOC_WATCH_QUEUE_SET_SIZE,
+.BI int\~ size );
+.YS
+.SY int\~ioctl(
+.BI int\~ pipefd ,
+.B IOC_WATCH_QUEUE_SET_FILTER,
+.BI struct\~watch_notification_filter\~* filter );
+.YS
 .SH DESCRIPTION
 The following
 .BR ioctl (2)

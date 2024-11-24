@@ -14,18 +14,32 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <utmp.h>
-.P
-.B struct utmp *getutent(void);
-.BI "struct utmp *getutid(const struct utmp *" ut );
-.BI "struct utmp *getutline(const struct utmp *" ut );
-.P
-.BI "struct utmp *pututline(const struct utmp *" ut );
-.P
-.B void setutent(void);
-.B void endutent(void);
-.P
-.BI "int utmpname(const char *" path );
 .fi
+.P
+.SY struct\~utmp\~*getutent(
+.B void);
+.YS
+.SY struct\~utmp\~*getutid(
+.BI const\~struct\~utmp\~* ut );
+.YS
+.SY struct\~utmp\~*getutline(
+.BI const\~struct\~utmp\~* ut );
+.YS
+.P
+.SY struct\~utmp\~*pututline(
+.BI const\~struct\~utmp\~* ut );
+.YS
+.P
+.SY void\~setutent(
+.B void);
+.YS
+.SY void\~endutent(
+.B void);
+.YS
+.P
+.SY int\~utmpname(
+.BI const\~char\~* path );
+.YS
 .SH DESCRIPTION
 New applications should use
 the POSIX.1-specified "utmpx" versions of these functions;

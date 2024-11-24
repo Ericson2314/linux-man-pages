@@ -16,12 +16,18 @@ Standard C library
 .nf
 .BR "#include <linux/userfaultfd.h>" "  /* Definition of " UFFD* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", UFFDIO_POISON, ...);"
-.P
-.B #include <linux/userfaultfd.h>
-.P
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B UFFDIO_POISON,
+.B ...);
+.YS
+.P
+.nf
+.B #include <linux/userfaultfd.h>
+.fi
+.P
 .EX
 .B struct uffdio_poison {
 .B "	struct uffdio_range  range;"

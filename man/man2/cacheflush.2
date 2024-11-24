@@ -12,10 +12,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/cachectl.h>
-.P
-.BR int\~cacheflush( int\~nbytes;
-.BI "               void " addr [ nbytes "], int "nbytes ", int "cache );
 .fi
+.P
+.SY int\~cacheflush(
+int\~nbytes;
+.br
+.BI void\~ addr [ nbytes ],
+.BI int\~ nbytes ,
+.BI int\~ cache );
+.YS
 .P
 .IR Note :
 On some architectures,

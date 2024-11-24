@@ -23,13 +23,22 @@ NUMA (Non-Uniform Memory Access) policy library
 .SH SYNOPSIS
 .nf
 .B "#include <numaif.h>"
-.P
-.BR long\~mbind( unsigned\~long\~size,\~unsigned\~long\~maxnode;
-.BI "           void " addr [ size "], unsigned long " size  ", int " mode ,
-.BI "           const unsigned long " nodemask [( maxnode " + ULONG_WIDTH \- 1)"
-.B "                                        / ULONG_WIDTH],"
-.BI "           unsigned long " maxnode ", unsigned int " flags );
 .fi
+.P
+.SY long\~mbind(
+unsigned\~long\~size,
+unsigned\~long\~maxnode;
+.br
+.BI void\~ addr [ size ],
+.BI unsigned\~long\~ size ,
+.BI int\~ mode ,
+.br
+.B const\~unsigned\~long
+.BI \~\~\~\~ nodemask [( maxnode +ULONG_WIDTH\-1)/ULONG_WIDTH],
+.br
+.BI unsigned\~long\~ maxnode ,
+.BI unsigned\~int\~ flags );
+.YS
 .SH DESCRIPTION
 .BR mbind ()
 sets the NUMA memory policy,

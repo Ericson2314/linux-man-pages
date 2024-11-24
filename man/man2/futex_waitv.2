@@ -14,12 +14,20 @@ Standard C library
 .BR "#include <sys/syscall.h>" "  /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
 .B #include <time.h>
-.P
-.BR long\~syscall( unsigned\~int\~n;
-.BI "             SYS_futex_waitv, struct\~futex_waitv\~" waiters [ n ],
-.BI "             unsigned\~int\~" n ", unsigned\~int\~" flags ,
-.BI "             const\~struct\~timespec\~*_Nullable\~" timeout ", clockid_t\~" clockid );
 .fi
+.P
+.SY long\~syscall(
+unsigned\~int\~n;
+.br
+.B SYS_futex_waitv,
+.br
+.BI struct\~futex_waitv\~ waiters [ n ],
+.BI unsigned\~int\~ n ,
+.br
+.BI unsigned\~int\~ flags ,
+.BI const\~struct\~timespec\~*_Nullable\~ timeout ,
+.BI clockid_t\~ clockid );
+.YS
 .P
 .EX
 .B "#include <linux/futex.h>"

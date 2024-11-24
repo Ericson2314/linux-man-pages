@@ -12,12 +12,19 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/sysmacros.h>
-.P
-.BI "dev_t makedev(unsigned int " maj ", unsigned int " min );
-.P
-.BI "unsigned int major(dev_t " dev );
-.BI "unsigned int minor(dev_t " dev );
 .fi
+.P
+.SY dev_t\~makedev(
+.BI unsigned\~int\~ maj ,
+.BI unsigned\~int\~ min );
+.YS
+.P
+.SY unsigned\~int\~major(
+.BI dev_t\~ dev );
+.YS
+.SY unsigned\~int\~minor(
+.BI dev_t\~ dev );
+.YS
 .SH DESCRIPTION
 A device ID consists of two parts:
 a major ID, identifying the class of the device,

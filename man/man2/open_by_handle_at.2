@@ -14,13 +14,22 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <fcntl.h>
-.P
-.BI "int name_to_handle_at(int " dirfd ", const char *" path ,
-.BI "                      struct file_handle *" handle ,
-.BI "                      int *" mount_id ", int " flags );
-.BI "int open_by_handle_at(int " mount_fd ", struct file_handle *" handle ,
-.BI "                      int " flags );
 .fi
+.P
+.SY int\~name_to_handle_at(
+.BI int\~ dirfd ,
+.BI const\~char\~* path ,
+.BI struct\~file_handle\~* handle ,
+.br
+.BI int\~* mount_id ,
+.BI int\~ flags );
+.YS
+.SY int\~open_by_handle_at(
+.BI int\~ mount_fd ,
+.BI struct\~file_handle\~* handle ,
+.br
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 The
 .BR name_to_handle_at ()

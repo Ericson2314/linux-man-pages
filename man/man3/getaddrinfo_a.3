@@ -16,15 +16,29 @@ Asynchronous name lookup library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <netdb.h>
-.P
-.BI "int getaddrinfo_a(int " mode ", struct gaicb *" list "[restrict " n ],
-.BI "                  int " n ", struct sigevent *restrict " sevp );
-.BI "int gai_suspend(const struct gaicb *const " list [ n "], int " n ,
-.BI "                  const struct timespec *" timeout );
-.P
-.BI "int gai_error(struct gaicb *" req );
-.BI "int gai_cancel(struct gaicb *" req );
 .fi
+.P
+.SY int\~getaddrinfo_a(
+.BI int\~ mode ,
+.br
+.BI struct\~gaicb\~* list [restrict\~ n ],
+.BI int\~ n ,
+.br
+.BI struct\~sigevent\~*restrict\~ sevp );
+.YS .
+.SY int\~gai_suspend(
+.BI const\~struct\~gaicb\~*const\~ list [ n ],
+.BI int\~ n ,
+.br
+.BI const\~struct\~timespec\~* timeout );
+.YS
+.P
+.SY int\~gai_error(
+.BI struct\~gaicb\~* req );
+.YS
+.SY int\~gai_cancel(
+.BI struct\~gaicb\~* req );
+.YS
 .SH DESCRIPTION
 The
 .BR getaddrinfo_a ()

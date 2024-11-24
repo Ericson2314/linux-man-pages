@@ -13,17 +13,33 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BR int\~setvbuf( size_t\~size;
-.BI "            FILE *restrict " stream ", char " buf "[restrict " size ],
-.BI "            int " mode ", size_t " size );
-.P
-.BI "void setbuf(FILE *restrict " stream ", char *restrict " buf );
-.BR void\~setbuffer( size_t\~size;
-.BI "            FILE *restrict " stream ", char " buf "[restrict " size ],
-.BI "            size_t "  size );
-.BI "void setlinebuf(FILE *" stream );
 .fi
+.P
+.SY int\~setvbuf(
+size_t\~size;
+.br
+.BI FILE\~*restrict\~ stream ,
+.BI char\~ buf [restrict\~ size ],
+.br
+.BI int\~ mode ,
+.BI size_t\~ size );
+.YS .
+.P
+.SY void\~setbuf(
+.BI FILE\~*restrict\~ stream ,
+.BI char\~*restrict\~ buf );
+.YS .
+.SY void\~setbuffer(
+size_t\~size;
+.br
+.BI FILE\~*restrict\~ stream ,
+.BI char\~ buf [restrict\~ size ],
+.br
+.BI size_t\~ size );
+.YS
+.SY void\~setlinebuf(
+.BI FILE\~* stream );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -13,10 +13,14 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "int pthread_attr_init(pthread_attr_t *" attr );
-.BI "int pthread_attr_destroy(pthread_attr_t *" attr );
 .fi
+.P
+.SY int\~pthread_attr_init(
+.BI pthread_attr_t\~* attr );
+.YS
+.SY int\~pthread_attr_destroy(
+.BI pthread_attr_t\~* attr );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_attr_init ()

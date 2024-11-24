@@ -15,21 +15,47 @@ Standard C library
 .nf
 .B #include <stdio.h>
 .B #include <wchar.h>
-.P
-.BI "int wprintf(const wchar_t *restrict " format ", ...);"
-.BI "int fwprintf(FILE *restrict " stream ,
-.BI "             const wchar_t *restrict " format ", ...);"
-.BR int\~swprintf( size_t\~n;
-.BI "             wchar_t " wcs "[restrict " n "], size_t " n ,
-.BI "             const wchar_t *restrict " format ", ...);"
-.P
-.BI "int vwprintf(const wchar_t *restrict " format ", va_list " args );
-.BI "int vfwprintf(FILE *restrict " stream ,
-.BI "             const wchar_t *restrict " format ", va_list " args );
-.BR int\~vswprintf( size_t\~n;
-.BI "             wchar_t " wcs "[restrict " n "], size_t " n ,
-.BI "             const wchar_t *restrict " format ", va_list " args );
 .fi
+.P
+.SY int\~wprintf(
+.BI const\~wchar_t\~*restrict\~ format ,
+.B ...);
+.YS .
+.SY int\~fwprintf(
+.BI FILE\~*restrict\~ stream ,
+.br
+.BI const\~wchar_t\~*restrict\~ format ,
+.B ...);
+.YS .
+.SY int\~swprintf(
+size_t\~maxlen;
+.br
+.BI wchar_t\~ wcs [restrict\~ maxlen ],
+.BI size_t\~ maxlen ,
+.br
+.BI const\~wchar_t\~*restrict\~ format ,
+.B ...);
+.YS .
+.P
+.SY int\~vwprintf(
+.BI const\~wchar_t\~*restrict\~ format ,
+.BI va_list\~ args );
+.YS .
+.SY int\~vfwprintf(
+.BI FILE\~*restrict\~ stream ,
+.br
+.BI const\~wchar_t\~*restrict\~ format ,
+.BI va_list\~ args );
+.YS .
+.SY int\~vswprintf(
+size_t\~maxlen;
+.br
+.BI wchar_t\~ wcs [restrict\~ maxlen ],
+.BI size_t\~ maxlen ,
+.br
+.BI const\~wchar_t\~*restrict\~ format ,
+.BI va_list\~ args );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -21,15 +21,34 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " TIOC* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", TIOCPKT, const int *" mode );
-.BI "int ioctl(int " fd ", TIOCPKT, int *" mode );
-.P
-.BI "int ioctl(int " fd ", TIOCSPTLCK, const int *" lock );
-.BI "int ioctl(int " fd ", TIOCGPTLCK, int *" lock );
-.P
-.BI "int ioctl(int " fd ", TIOCGPTPEER, int " flags );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCPKT,
+.BI const\~int\~* mode );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCPKT,
+.BI int\~* mode );
+.YS
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCSPTLCK,
+.BI const\~int\~* lock );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCGPTLCK,
+.BI int\~* lock );
+.YS
+.P
+.SY int\~ioctl(
+.BI int\~ fd , TIOCGPTPEER,
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 .TP
 .B TIOCPKT

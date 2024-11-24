@@ -14,9 +14,12 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <sys/mman.h>
-.P
-.BI "int memfd_create(const char *" name ", unsigned int " flags ");"
 .fi
+.P
+.SY int\~memfd_create(
+.BI const\~char\~* name ,
+.BI unsigned\~int\~ flags );
+.YS
 .SH DESCRIPTION
 .BR memfd_create ()
 creates an anonymous file and returns a file descriptor that refers to it.

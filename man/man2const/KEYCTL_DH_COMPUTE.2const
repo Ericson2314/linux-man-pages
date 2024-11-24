@@ -17,13 +17,21 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BR long\~syscall( size_t\~n;
-.B "             SYS_keyctl, KEYCTL_DH_COMPUTE,"
-.BI "             struct keyctl_dh_params *" dh_params ,
-.BI "             char " buf [ n "], size_t " n ,
-.BI "             struct keyctl_kdf_params *_Nullable " kdf_params );
 .fi
+.P
+.SY long\~syscall(
+size_t\~n;
+.br
+.B SYS_keyctl,
+.B KEYCTL_DH_COMPUTE,
+.br
+.BI struct\~keyctl_dh_params\~* dh_params ,
+.br
+.BI char\~ buf [ n ],
+.BI size_t\~ n ,
+.br
+.BI struct\~keyctl_kdf_params\~*_Nullable\~ kdf_params );
+.YS
 .SH DESCRIPTION
 Compute a Diffie-Hellman shared secret or public key,
 optionally applying key derivation function (KDF) to the result.

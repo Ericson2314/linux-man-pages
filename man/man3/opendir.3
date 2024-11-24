@@ -14,10 +14,14 @@ Standard C library
 .nf
 .B #include <sys/types.h>
 .B #include <dirent.h>
-.P
-.BI "DIR *opendir(const char *" name );
-.BI "DIR *fdopendir(int " fd );
 .fi
+.P
+.SY DIR\~*opendir(
+.BI const\~char\~* name );
+.YS
+.SY DIR\~*fdopendir(
+.BI int\~ fd );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

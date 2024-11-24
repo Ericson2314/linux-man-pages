@@ -17,10 +17,17 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " TIOC*TTY " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", TIOCSCTTY, int " arg );
-.BI "int ioctl(int " fd ", TIOCNOTTY);"
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCSCTTY,
+.BI int\~ arg );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCNOTTY);
+.YS
 .SH DESCRIPTION
 .TP
 .B TIOCSCTTY

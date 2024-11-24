@@ -20,12 +20,21 @@ Real-time library
 .SH SYNOPSIS
 .nf
 .B #include <time.h>
-.P
-.BI "int clock_getres(clockid_t " clockid ", struct timespec *_Nullable " res );
-.P
-.BI "int clock_gettime(clockid_t " clockid ", struct timespec *" tp );
-.BI "int clock_settime(clockid_t " clockid ", const struct timespec *" tp );
 .fi
+.P
+.SY int\~clock_getres(
+.BI clockid_t\~ clockid ,
+.BI struct\~timespec\~*_Nullable\~ res );
+.YS .
+.P
+.SY int\~clock_gettime(
+.BI clockid_t\~ clockid ,
+.BI struct\~timespec\~* tp );
+.YS .
+.SY int\~clock_settime(
+.BI clockid_t\~ clockid ,
+.BI const\~struct\~timespec\~* tp );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

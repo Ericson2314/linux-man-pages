@@ -14,12 +14,24 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_PASSSEC,
-.BI "               const\~int\~*" enable ,\~sizeof(int));
-.BI int\~getsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_PASSSEC,
-.BI "               int\~*" enabled ,\~sizeof(int));
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_PASSSEC,
+.br
+.BI const\~int\~* enable ,
+.B sizeof(int));
+.YS
+.SY int\~getsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_PASSSEC,
+.br
+.BI int\~* enabled ,
+.B sizeof(int));
+.YS
 .SH DESCRIPTION
 If labeled IPSEC or NetLabel is configured on the sending and receiving
 hosts, this option enables receiving of the security context of the peer

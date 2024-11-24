@@ -10,9 +10,11 @@ sysctl \- read/write system parameters
 .nf
 .B #include <unistd.h>
 .B #include <linux/sysctl.h>
-.P
-.BI "[[deprecated]] int _sysctl(struct __sysctl_args *" args );
 .fi
+.P
+.SY [[deprecated]]\~int\~_sysctl(
+.BI struct\~__sysctl_args\~* args );
+.YS
 .SH DESCRIPTION
 .B This system call no longer exists on current kernels!
 See NOTES.

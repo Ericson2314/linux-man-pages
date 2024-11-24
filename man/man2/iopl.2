@@ -12,9 +12,11 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/io.h>
-.P
-.BI "[[deprecated]] int iopl(int " level );
 .fi
+.P
+.SY [[deprecated]]\~int\~iopl(
+.BI int\~ level );
+.YS
 .SH DESCRIPTION
 .BR iopl ()
 changes the I/O privilege level of the calling thread,

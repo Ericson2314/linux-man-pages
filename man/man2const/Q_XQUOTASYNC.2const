@@ -17,17 +17,30 @@ Standard C library
 .nf
 .BR "#include <xfs/xqm.h>" "      /* See quotactl(2) */"
 .B #include <sys/quota.h>
+.fi
 .P
 [[deprecated]]
-.BI "int\~quotactl(QCMD(Q_XQUOTASYNC, " type "), NULL, 0, NULL);"
+.br
+.SY int\~quotactl(
+.BI QCMD(Q_XQUOTASYNC,\~ type ),
+.B NULL,
+.B 0,
+.B NULL);
+.YS .
 .P
+.nf
 .BR "#include <xfs/xqm.h>" "      /* See quotactl_fd(2) */"
 .BR "#include <sys/syscall.h>" "  /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
+.fi
 .P
 [[deprecated]]
-.BI "int syscall(SYS_quotactl_fd, int " fd ", QCMD(Q_XQUOTASYNC, " type ));
-.fi
+.br
+.SY int\~syscall(
+.B SYS_quotactl_fd,
+.BI int\~ fd ,
+.BI QCMD(Q_XQUOTASYNC,\~ type ));
+.YS
 .SH DESCRIPTION
 This operation was an XFS quota equivalent to
 .BR Q_SYNC (2const),

@@ -14,10 +14,14 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <fcntl.h>
-.P
-.BI "ssize_t tee(int " fd_in ", int " fd_out ", size_t " size \
-", unsigned int " flags );
 .fi
+.P
+.SY ssize_t\~tee(
+.BI int\~ fd_in ,
+.BI int\~ fd_out ,
+.BI size_t\~ size ,
+.BI unsigned\~int\~ flags );
+.YS
 .\" Return type was long before glibc 2.7
 .SH DESCRIPTION
 .\" Example programs http://brick.kernel.dk/snaps

@@ -14,19 +14,30 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
+.fi
 .P
-.BR ssize_t\~readlink( size_t\~bufsiz;
-.BI "                 const char *restrict " path ,
-.BI "                 char " buf "[restrict " bufsiz "], size_t " bufsiz );
+.SY ssize_t\~readlink(
+size_t\~bufsiz;
+.br
+.BI const\~char\~*restrict\~ path ,
+.BI char\~ buf [restrict\~ bufsiz ],
+.BI size_t\~ bufsiz );
+.YS .
 .P
+.nf
 .BR "#include <fcntl.h>            " "/* Definition of " AT_* " constants */"
 .B #include <unistd.h>
-.P
-.BR ssize_t\~readlinkat( size_t\~bufsiz;
-.BI "                 int " dirfd ", const char *restrict " path ,
-.BI "                 char " buf "[restrict " bufsiz "], size_t " bufsiz );
-.P
 .fi
+.P
+.SY ssize_t\~readlinkat(
+size_t\~bufsiz;
+.br
+.BI int\~ dirfd ,
+.BI const\~char\~*restrict\~ path ,
+.BI char\~ buf [restrict\~ bufsiz ],
+.BI size_t\~ bufsiz );
+.YS
+.P
 .RS -4
 Feature Test Macro Requirements for glibc (see
 .BR feature_test_macros (7)):

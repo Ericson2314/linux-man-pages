@@ -14,10 +14,18 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <fcntl.h>
-.P
-.BI "int fcntl(int " fd ", F_DUPFD, int " arg );
-.BI "int fcntl(int " fd ", F_DUPFD_CLOEXEC, int " arg );
 .fi
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_DUPFD,
+.BI int\~ arg );
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_DUPFD_CLOEXEC,
+.BI int\~ arg );
+.YS
 .SH DESCRIPTION
 .TP
 .B F_DUPFD

@@ -14,16 +14,25 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/timex.h>
+.fi
 .P
-.BI "int adjtimex(struct timex *" "buf" );
+.SY int\~adjtimex(
+.BI struct\~timex\~* buf );
+.YS
 .P
-.BI "int ntp_adjtime(struct timex *" buf );
+.SY int\~ntp_adjtime(
+.BI struct\~timex\~* buf );
+.YS
 .P
+.nf
 .BR #define\~_GNU_SOURCE "  // See feature_test_macros(7)"
 .B #include <time.h>
-.P
-.BI "int clock_adjtime(clockid_t " clk_id, " struct timex *" "buf" );
 .fi
+.P
+.SY int\~clock_adjtime(
+.BI clockid_t\~ clk_id ,
+.BI struct\~timex\~* buf );
+.YS
 .SH DESCRIPTION
 Linux uses David L.\& Mills' clock adjustment algorithm (see RFC\ 5905).
 The system call

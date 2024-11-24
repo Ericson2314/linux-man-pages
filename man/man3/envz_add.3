@@ -14,26 +14,51 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <envz.h>
-.P
-.BI "error_t envz_add(char **restrict " envz ", size_t *restrict " envz_len ,
-.BI "               const char *restrict " name \
-", const char *restrict " value );
-.P
-.BI "char *envz_entry(const char *restrict " envz ", size_t " envz_len ,
-.BI "               const char *restrict " name );
-.P
-.BI "char *envz_get(const char *restrict " envz ", size_t " envz_len ,
-.BI "               const char *restrict " name );
-.P
-.BI "error_t envz_merge(char **restrict " envz ", size_t *restrict " envz_len ,
-.BI "               const char *restrict " envz2 ", size_t " envz2_len ,
-.BI "               int " override );
-.P
-.BI "void envz_remove(char **restrict " envz ", size_t *restrict " envz_len ,
-.BI "               const char *restrict " name );
-.P
-.BI "void envz_strip(char **restrict " envz ", size_t *restrict " envz_len );
 .fi
+.P
+.SY error_t\~envz_add(
+.BI char\~**restrict\~ envz ,
+.BI size_t\~*restrict\~ envz_len ,
+.br
+.BI const\~char\~*restrict\~ name ,
+.BI const\~char\~*restrict\~ value );
+.YS .
+.P
+.SY char\~*envz_entry(
+.BI const\~char\~*restrict\~ envz ,
+.BI size_t\~ envz_len ,
+.br
+.BI const\~char\~*restrict\~ name );
+.YS .
+.P
+.SY char\~*envz_get(
+.BI const\~char\~*restrict\~ envz ,
+.BI size_t\~ envz_len ,
+.br
+.BI const\~char\~*restrict\~ name );
+.YS .
+.P
+.SY error_t\~envz_merge(
+.BI char\~**restrict\~ envz ,
+.BI size_t\~*restrict\~ envz_len ,
+.br
+.BI const\~char\~*restrict\~ envz2 ,
+.BI size_t\~ envz2_len ,
+.br
+.BI int\~ override );
+.YS .
+.P
+.SY void\~envz_remove(
+.BI char\~**restrict\~ envz ,
+.BI size_t\~*restrict\~ envz_len ,
+.br
+.BI const\~char\~*restrict\~ name );
+.YS .
+.P
+.SY void\~envz_strip(
+.BI char\~**restrict\~ envz ,
+.BI size_t\~*restrict\~ envz_len );
+.YS
 .SH DESCRIPTION
 These functions are glibc-specific.
 .P

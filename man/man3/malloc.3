@@ -17,13 +17,27 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "void *malloc(size_t " size );
-.BI "void free(void *_Nullable " p );
-.BI "void *calloc(size_t " n ", size_t " size );
-.BI "void *realloc(void *_Nullable " p ", size_t "  size );
-.BI "void *reallocarray(void *_Nullable " p ", size_t " n ", size_t " size );
 .fi
+.P
+.SY void\~*malloc(
+.BI size_t\~ size );
+.YS
+.SY void\~free(
+.BI void\~*_Nullable\~ ptr );
+.YS
+.SY void\~*calloc(
+.BI size_t\~ n ,
+.BI size_t\~ size );
+.YS
+.SY void\~*realloc(
+.BI void\~*_Nullable\~ ptr ,
+.BI size_t\~ size );
+.YS
+.SY void\~*reallocarray(
+.BI void\~*_Nullable\~ ptr ,
+.BI size_t\~ n ,
+.BI size_t\~ size );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

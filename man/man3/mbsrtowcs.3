@@ -13,12 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <wchar.h>
-.P
-.BR size_t\~mbsrtowcs( size_t\~dsize;
-.BI "                 wchar_t " dest "[restrict " dsize ],
-.BI "                 const char **restrict " src ,
-.BI "                 size_t " dsize ", mbstate_t *restrict " ps );
 .fi
+.P
+.SY size_t\~mbsrtowcs(
+size_t\~dsize;
+.br
+.BI wchar_t\~ dest [restrict\~ dsize ],
+.BI const\~char\~**restrict\~ src ,
+.BI size_t\~ dsize ,
+.BI mbstate_t\~*restrict\~ ps );
+.YS
 .SH DESCRIPTION
 If
 .I dest

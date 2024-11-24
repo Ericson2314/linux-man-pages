@@ -12,9 +12,13 @@ Standard C library
 .nf
 .BR "#include <fcntl.h>" "          /* Definition of " AT_* " constants */"
 .B #include <sys/mount.h>
-.P
-.BI "int fspick(int " dirfd ", const char *" path ", unsigned int " flags );
 .fi
+.P
+.SY int\~fspick(
+.BI int\~ dirfd ,
+.BI const\~char\~* path ,
+.BI unsigned\~int\~ flags );
+.SY
 .SH DESCRIPTION
 The
 .BR fspick ()

@@ -16,9 +16,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_GET_TSC, int *" flag );
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_TSC,
+.BI int\~* flag );
+.YS
 .SH DESCRIPTION
 Return the state of the flag determining whether the timestamp counter
 can be read,

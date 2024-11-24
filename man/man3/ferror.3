@@ -14,11 +14,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BI "void clearerr(FILE *" stream );
-.BI "int feof(FILE *" stream );
-.BI "int ferror(FILE *" stream );
 .fi
+.P
+.SY void\~clearerr(
+.BI FILE\~* stream );
+.YS
+.SY int\~feof(
+.BI FILE\~* stream );
+.YS
+.SY int\~ferror(
+.BI FILE\~* stream );
+.YS
 .SH DESCRIPTION
 The function
 .BR clearerr ()

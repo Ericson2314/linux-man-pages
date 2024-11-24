@@ -12,10 +12,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "int seteuid(uid_t " euid );
-.BI "int setegid(gid_t " egid );
 .fi
+.P
+.SY int\~seteuid(
+.BI uid_t\~ euid );
+.YS
+.SY int\~setegid(
+.BI gid_t\~ egid );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

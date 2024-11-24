@@ -12,10 +12,13 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <signal.h>
-.P
-.BI "int pthread_sigmask(int " how ", const sigset_t *" set \
-", sigset_t *" oldset );
 .fi
+.P
+.SY int\~pthread_sigmask(
+.BI int\~ how ,
+.BI const\~sigset_t\~* set ,
+.BI sigset_t\~* oldset );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

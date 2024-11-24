@@ -12,15 +12,21 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <utime.h>
-.P
-.BI "int utime(const char *" path ,
-.BI "          const struct utimbuf *_Nullable " times );
-.P
-.B #include <sys/time.h>
-.P
-.BI "int utimes(const char *" path ,
-.BI "          const struct timeval " times "[_Nullable 2]);"
 .fi
+.P
+.SY int\~utime(
+.BI const\~char\~* path ,
+.BI const\~struct\~utimbuf\~*_Nullable\~ times );
+.YS .
+.P
+.nf
+.B #include <sys/time.h>
+.fi
+.P
+.SY int\~utimes(
+.BI const\~char\~* path ,
+.BI const\~struct\~timeval\~ times [_Nullable\~2]);
+.YS
 .SH DESCRIPTION
 .B Note:
 modern applications may prefer to use the interfaces described in

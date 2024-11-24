@@ -14,10 +14,15 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_RECVTOS,
-.BI "               const\~int\~*" enable ,\~sizeof(int));
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_RECVTOS,
+.BI const\~int\~* enable ,
+.B sizeof(int));
+.YS
 .SH DESCRIPTION
 If enabled,
 the

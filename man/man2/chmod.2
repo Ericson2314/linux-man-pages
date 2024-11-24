@@ -13,16 +13,28 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/stat.h>
+.fi
 .P
-.BI "int chmod(const char *" path ", mode_t " mode );
-.BI "int fchmod(int " fd ", mode_t " mode );
+.SY int\~chmod(
+.BI const\~char\~* path ,
+.BI mode_t\~ mode );
+.YS .
+.SY int\~fchmod(
+.BI int\~ fd ,
+.BI mode_t\~ mode );
+.YS
 .P
+.nf
 .BR "#include <fcntl.h>" "           /* Definition of AT_* constants */"
 .B #include <sys/stat.h>
-.P
-.BI "int fchmodat(int " dirfd ", const char *" path ", mode_t " \
-mode ", int " flags );
 .fi
+.P
+.SY int\~fchmodat(
+.BI int\~ dirfd ,
+.BI const\~char\~* path ,
+.BI mode_t\~ mode ,
+.BI int\~ flags );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

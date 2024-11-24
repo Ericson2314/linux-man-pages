@@ -14,22 +14,42 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <netinet/ether.h>
-.P
-.BI "char *ether_ntoa(const struct ether_addr *" addr );
-.BI "struct ether_addr *ether_aton(const char *" asc );
-.P
-.BI "int ether_ntohost(char *" hostname ", const struct ether_addr *" addr );
-.BI "int ether_hostton(const char *" hostname ", struct ether_addr *" addr );
-.P
-.BI "int ether_line(const char *" line ", struct ether_addr *" addr ,
-.BI "               char *" hostname );
-.P
-/* GNU extensions */
-.BI "char *ether_ntoa_r(const struct ether_addr *" addr ", char *" buf );
-.P
-.BI "struct ether_addr *ether_aton_r(const char *" asc ,
-.BI "                                struct ether_addr *" addr );
 .fi
+.P
+.SY char\~*ether_ntoa(
+.BI const\~struct\~ether_addr\~* addr );
+.YS
+.SY struct\~ether_addr\~*ether_aton(
+.BI const\~char\~* asc );
+.YS
+.P
+.SY int\~ether_ntohost(
+.BI char\~* hostname ,
+.BI const\~struct\~ether_addr\~* addr );
+.YS
+.SY int\~ether_hostton(
+.BI const\~char\~* hostname ,
+.BI struct\~ether_addr\~* addr );
+.YS .
+.P
+.SY int\~ether_line(
+.BI const\~char\~* line ,
+.BI struct\~ether_addr\~* addr ,
+.BI char\~* hostname );
+.YS .
+.P
+.nf
+/* GNU extensions */
+.fi
+.SY char\~*ether_ntoa_r(
+.BI const\~struct\~ether_addr\~* addr ,
+.BI char\~* buf );
+.YS .
+.P
+.SY struct\~ether_addr\~*ether_aton_r(
+.BI const\~char\~* asc ,
+.BI struct\~ether_addr\~* addr );
+.YS
 .SH DESCRIPTION
 .BR ether_aton ()
 converts the 48-bit Ethernet host address

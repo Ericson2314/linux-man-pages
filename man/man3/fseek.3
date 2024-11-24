@@ -13,15 +13,29 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BI "int fseek(FILE *" stream ", long " offset ", int " whence );
-.BI "long ftell(FILE *" stream );
-.P
-.BI "void rewind(FILE *" stream );
-.P
-.BI "int fgetpos(FILE *restrict " stream ", fpos_t *restrict " pos );
-.BI "int fsetpos(FILE *" stream ", const fpos_t *" pos );
 .fi
+.P
+.SY int\~fseek(
+.BI FILE\~* stream ,
+.BI long\~ offset ,
+.BI int\~ whence );
+.YS .
+.SY long\~ftell(
+.BI FILE\~* stream );
+.YS .
+.P
+.SY void\~rewind(
+.BI FILE\~* stream );
+.YS .
+.P
+.SY int\~fgetpos(
+.BI FILE\~*restrict\~ stream ,
+.BI fpos_t\~*restrict\~ pos );
+.YS .
+.SY int\~fsetpos(
+.BI FILE\~* stream ,
+.BI const\~fpos_t\~* pos );
+.YS
 .SH DESCRIPTION
 The
 .BR fseek ()

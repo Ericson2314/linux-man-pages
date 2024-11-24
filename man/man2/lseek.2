@@ -13,9 +13,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "off_t lseek(int " fd ", off_t " offset ", int " whence );
 .fi
+.P
+.SY off_t\~lseek(
+.BI int\~ fd ,
+.BI off_t\~ offset ,
+.BI int\~ whence );
+.YS
 .SH DESCRIPTION
 .BR lseek ()
 repositions the file offset of the open file description

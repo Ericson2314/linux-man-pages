@@ -16,9 +16,13 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " TIOCSTI " */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", TIOCSTI, const char *" argp );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCSTI,
+.BI const\~char\~* argp );
+.YS
 .SH DESCRIPTION
 Insert the given byte in the input queue.
 .P

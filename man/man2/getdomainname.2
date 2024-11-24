@@ -12,12 +12,20 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BR int\~getdomainname( size_t\~size;
-.BI "                  char " name [ size "], size_t " size );
-.BR int\~setdomainname( size_t\~size;
-.BI "                  const char " name [ size "], size_t " size );
 .fi
+.P
+.SY int\~getdomainname(
+size_t\~size;
+.br
+.BI char\~* name ,
+.BI size_t\~ size );
+.YS
+.SY int\~setdomainname(
+size_t\~size;
+.br
+.BI const\~char\~* name ,
+.BI size_t\~ size );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

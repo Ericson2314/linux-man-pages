@@ -16,9 +16,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_SPECULATION_CTRL, long " misfeature ", long " val ", 0L, 0L);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_SPECULATION_CTRL,
+.BI long\~ misfeature ,
+.BI long\~ val ,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Sets the state of the speculation misfeature specified in
 .IR misfeature .

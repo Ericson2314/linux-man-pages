@@ -11,10 +11,14 @@ mq_getsetattr \- get/set message queue attributes
 .BR "#include <mqueue.h>" "           /* Definition of " "struct mq_attr" " */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_mq_getsetattr, mqd_t " mqdes ,
-.BI "            const struct mq_attr *" newattr ", struct mq_attr *" oldattr );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_mq_getsetattr,
+.BI mqd_t\~ mqdes ,
+.BI const\~struct\~mq_attr\~* newattr ,
+.BI struct\~mq_attr\~* oldattr );
+.YS
 .SH DESCRIPTION
 Do not use this system call.
 .P

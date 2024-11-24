@@ -13,11 +13,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <string.h>
-.P
-.BI "char *strtok_r(char *_Nullable restrict " str \
-", const char *restrict " delim ,
-.BI "               char **restrict " saveptr );
 .fi
+.P
+.SY char\~*strtok_r(
+.BI char\~*_Nullable\~restrict\~ str ,
+.BI const\~char\~*restrict\~ delim ,
+.BI char\~**restrict\~ saveptr );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

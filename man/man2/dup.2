@@ -13,16 +13,27 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
+.fi
 .P
-.BI "int dup(int " oldfd );
-.BI "int dup2(int " oldfd ", int " newfd );
+.SY int\~dup(
+.BI int\~ oldfd );
+.YS
+.SY int\~dup2(
+.BI int\~ oldfd ,
+.BI int\~ newfd );
+.YS .
 .P
+.nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .BR "#include <fcntl.h>" "              /* Definition of " O_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int dup3(int " oldfd ", int " newfd ", int " flags );
 .fi
+.P
+.SY int\~dup3(
+.BI int\~ oldfd ,
+.BI int\~ newfd ,
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 The
 .BR dup ()

@@ -14,14 +14,27 @@ Standard C library
 .nf
 .B #include <signal.h>
 .P
-.B "typedef typeof(void (int))  *sighandler_t;"
-.P
-.BI "[[deprecated]] sighandler_t sigset(int " sig ", sighandler_t " disp );
-.P
-.BI "[[deprecated]] int sighold(int " sig );
-.BI "[[deprecated]] int sigrelse(int " sig );
-.BI "[[deprecated]] int sigignore(int " sig );
+.B typedef\~typeof(void\~(int))\~\~*sighandler_t;
 .fi
+.P
+.B [[deprecated]]
+.SY sighandler_t\~sigset(
+.BI int\~ sig ,
+.BI sighandler_t\~ disp );
+.YS
+.P
+.B [[deprecated]]
+.SY int\~sighold(
+.BI int\~ sig );
+.YS
+.B [[deprecated]]
+.SY int\~sigrelse(
+.BI int\~ sig );
+.YS
+.B [[deprecated]]
+.SY int\~sigignore(
+.BI int\~ sig );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

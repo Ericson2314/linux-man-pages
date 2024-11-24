@@ -12,10 +12,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "int truncate(const char *" path ", off_t " length );
-.BI "int ftruncate(int " fd ", off_t " length );
 .fi
+.P
+.SY int\~truncate(
+.BI const\~char\~* path ,
+.BI off_t\~ length );
+.YS .
+.SY int\~ftruncate(
+.BI int\~ fd ,
+.BI off_t\~ length );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

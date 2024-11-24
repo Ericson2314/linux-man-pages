@@ -18,11 +18,23 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " TIOC* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", TIOCGPGRP, pid_t *" argp );
-.BI "int ioctl(int " fd ", TIOCSPGRP, const pid_t *" argp );
-.BI "int ioctl(int " fd ", TIOCGSID, pid_t *" argp );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCGPGRP,
+.BI pid_t\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCSPGRP,
+.BI const\~pid_t\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCGSID,
+.BI pid_t\~* argp );
+.YS
 .SH DESCRIPTION
 .TP
 .B TIOCGPGRP

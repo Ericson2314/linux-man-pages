@@ -12,10 +12,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/mman.h>
-.P
-.BR int\~posix_madvise( size_t\~size;
-.BI "                  void " addr [ size "], size_t " size ", int " advice );
 .fi
+.P
+.SY int\~posix_madvise(
+size_t\~size;
+.br
+.BI void\~ addr [ size ],
+.BI size_t\~ size ,
+.BI int\~ advice );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

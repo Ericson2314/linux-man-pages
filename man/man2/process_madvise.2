@@ -15,12 +15,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/mman.h>
-.P
-.BI "ssize_t process_madvise(size_t " n ;
-.BI "                        int " pidfd ", const struct iovec " iovec [ n ],
-.BI "                        size_t " n ", int " advice \
-", unsigned int " flags );
 .fi
+.P
+.SY ssize_t\~process_madvise(
+.BI size_t\~ n ;
+.br
+.BI int\~ pidfd ,
+.BI const\~struct\~iovec\~ iovec [ n ],
+.BI size_t\~ n ,
+.BI int\~ advice ,
+.BI unsigned\~int\~ flags );
+.YS
 .SH DESCRIPTION
 The
 .BR process_madvise ()

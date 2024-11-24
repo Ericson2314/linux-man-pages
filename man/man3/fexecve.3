@@ -13,9 +13,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "int fexecve(int " fd ", char *const " argv "[], char *const " envp []);
 .fi
+.P
+.SY int\~fexecve(
+.BI int\~ fd ,
+.BI char\~*const\~ argv [],
+.BI char\~*const\~ envp []);
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

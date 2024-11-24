@@ -14,10 +14,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <net/if.h>
-.P
-.BI "unsigned int if_nametoindex(const char *" "ifname" );
-.BI "char *if_indextoname(unsigned int ifindex, char *" ifname );
 .fi
+.P
+.SY unsigned\~int\~if_nametoindex(
+.BI const\~char\~* ifname );
+.YS
+.SY char\~*if_indextoname(
+.BI unsigned\~int\~ ifindex,
+.BI char\~* ifname );
+.YS
 .SH DESCRIPTION
 The
 .BR if_nametoindex ()

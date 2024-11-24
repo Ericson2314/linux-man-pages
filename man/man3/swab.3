@@ -14,11 +14,15 @@ Standard C library
 .nf
 .BR "#define _XOPEN_SOURCE" "       /* See feature_test_macros(7) */"
 .B #include <unistd.h>
-.P
-.BR void\~swab( ssize_t\~n;
-.BI "          const void " from "[restrict " n "], void " to "[restrict " n ],
-.BI "          ssize_t " n );
 .fi
+.P
+.SY void\~swab(
+ssize_t\~n;
+.br
+.BI const\~void\~ from [restrict\~ n ],
+.BI void\~ to [restrict\~ n ],
+.BI ssize_t\~ n );
+.YS
 .SH DESCRIPTION
 The
 .BR swab ()

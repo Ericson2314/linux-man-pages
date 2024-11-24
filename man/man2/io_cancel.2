@@ -14,10 +14,14 @@ Standard C library
 .BR "#include <linux/aio_abi.h>" "    /* Definition of needed types */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_io_cancel, aio_context_t " ctx_id ", struct iocb *" iocb ,
-.BI "            struct io_event *" result );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_io_cancel,
+.BI aio_context_t\~ ctx_id ,
+.BI struct\~iocb\~* iocb ,
+.BI struct\~io_event\~* result );
+.YS
 .SH DESCRIPTION
 .IR Note :
 you probably want to use the

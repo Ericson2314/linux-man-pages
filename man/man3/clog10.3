@@ -14,11 +14,17 @@ Math library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <complex.h>
-.P
-.BI "double complex clog10(double complex " z );
-.BI "float complex clog10f(float complex " z );
-.BI "long double complex clog10l(long double complex " z );
 .fi
+.P
+.SY double\~complex\~clog10(
+.BI double\~complex\~ z );
+.YS
+.SY float\~complex\~clog10f(
+.BI float\~complex\~ z );
+.YS
+.SY long\~double\~complex\~clog10l(
+.BI long\~double\~complex\~ z );
+.YS
 .SH DESCRIPTION
 The call
 .I clog10(z)

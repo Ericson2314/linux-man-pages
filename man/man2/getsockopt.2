@@ -12,16 +12,28 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/socket.h>
-.P
-.BR int\~getsockopt( socklen_t\~*restrict\~optlen;
-.BI "               int " sockfd ", int " level ", int " optname ,
-.BI "               void " optval "[_Nullable restrict *" optlen ],
-.BI "               socklen_t *restrict " optlen );
-.BR int\~setsockopt( socklen_t\~optlen;
-.BI "               int " sockfd ", int " level ", int " optname ,
-.BI "               const void " optval [ optlen ],
-.BI "               socklen_t " optlen );
 .fi
+.P
+.SY int\~getsockopt(
+socklen_t\~*restrict\~optlen;
+.br
+.BI int\~ sockfd ,
+.BI int\~ level ,
+.BI int\~ optname ,
+.BI void\~ optval [_Nullable\~restrict\~* optlen ],
+.br
+.BI socklen_t\~*restrict\~ optlen );
+.YS
+.SY int\~setsockopt(
+socklen_t\~optlen;
+.br
+.BI int\~ sockfd ,
+.BI int\~ level ,
+.BI int\~ optname ,
+.BI const\~void\~ optval [ optlen ],
+.br
+.BI socklen_t\~ optlen );
+.YS
 .SH DESCRIPTION
 .BR getsockopt ()
 and

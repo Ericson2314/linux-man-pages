@@ -15,12 +15,19 @@ Standard C library
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #define _FILE_OFFSET_BITS  64
 .B #include <fcntl.h>
-.P
-.BI "ssize_t splice(int " fd_in ", off_t *_Nullable " off_in ,
-.BI "               int " fd_out ", off_t *_Nullable " off_out ,
-.BI "               size_t " size ", unsigned int " flags );
-.\" Return type was long before glibc 2.7
 .fi
+.P
+.SY ssize_t\~splice(
+.BI int\~ fd_in ,
+.BI off_t\~*_Nullable\~ off_in ,
+.br
+.BI int\~ fd_out ,
+.BI off_t\~*_Nullable\~ off_out ,
+.br
+.BI size_t\~ size ,
+.BI unsigned\~int\~ flags );
+.YS
+.\" Return type was long before glibc 2.7
 .SH DESCRIPTION
 .BR splice ()
 moves data between two file descriptors

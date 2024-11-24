@@ -19,12 +19,21 @@ Standard C library
 "   /* Definition of " "struct robust_list_head" " */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_get_robust_list, int " pid ,
-.BI "             struct robust_list_head **" head_ptr ", size_t *" sizep );
-.B long syscall(SYS_set_robust_list,
-.BI "             struct robust_list_head *" head ", size_t " size );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_get_robust_list,
+.BI int\~ pid ,
+.br
+.BI struct\~robust_list_head\~** head_ptr ,
+.BI size_t\~* sizep );
+.YS
+.SY long\~syscall(
+.B SYS_set_robust_list,
+.br
+.BI struct\~robust_list_head\~* head ,
+.BI size_t\~ size );
+.YS
 .P
 .IR Note :
 glibc provides no wrappers for these system calls,

@@ -14,10 +14,15 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~getsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_MTU,
-.BI "               int\~*" val ,\~sizeof(int));
 .fi
+.P
+.SY int\~getsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_MTU,
+.BI int\~* val ,
+.B sizeof(int));
+.YS
 .SH DESCRIPTION
 Retrieve the current known path MTU of the current socket.
 .P

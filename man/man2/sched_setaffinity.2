@@ -15,12 +15,18 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <sched.h>
-.P
-.BI "int sched_setaffinity(pid_t " pid ", size_t " cpusetsize ,
-.BI "                      const cpu_set_t *" mask );
-.BI "int sched_getaffinity(pid_t " pid ", size_t " cpusetsize ,
-.BI "                      cpu_set_t *" mask );
 .fi
+.P
+.SY int\~sched_setaffinity(
+.BI pid_t\~ pid ,
+.BI size_t\~ cpusetsize ,
+.BI const\~cpu_set_t\~* mask );
+.YS
+.SY int\~sched_getaffinity(
+.BI pid_t\~ pid ,
+.BI size_t\~ cpusetsize ,
+.BI cpu_set_t\~* mask );
+.YS
 .SH DESCRIPTION
 A thread's CPU affinity mask determines the set of CPUs on which
 it is eligible to run.

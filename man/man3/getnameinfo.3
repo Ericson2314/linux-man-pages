@@ -13,16 +13,23 @@ Standard C library
 .nf
 .B #include <sys/socket.h>
 .B #include <netdb.h>
-.P
-.BR int\~getnameinfo( socklen_t\~hostlen,\~socklen_t\~servlen;
-.BI "                const struct sockaddr *restrict " addr \
-", socklen_t " addrlen ,
-.BI "                char " host "[_Nullable restrict " hostlen ],
-.BI "                socklen_t " hostlen ,
-.BI "                char " serv "[_Nullable restrict " servlen ],
-.BI "                socklen_t " servlen ,
-.BI "                int " flags );
 .fi
+.P
+.SY int\~getnameinfo(
+socklen_t\~hostlen,
+socklen_t\~servlen;
+.br
+.BI const\~struct\~sockaddr\~*restrict\~ addr ,
+.BI socklen_t\~ addrlen ,
+.br
+.BI char\~ host [_Nullable\~restrict\~ hostlen ],
+.BI socklen_t\~ hostlen ,
+.br
+.BI char\~ serv [_Nullable\~restrict\~ servlen ],
+.BI socklen_t\~ servlen ,
+.br
+.BI int\~ flags );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -16,17 +16,30 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/quota.h>
+.fi
 .P
-.BI "int\~quotactl(QCMD(Q_GETQUOTA, " type "), const\~char\~*_Nullable\~" special ,
-.BI "             int\~" id ", caddr_t\~" addr );
+.SY int\~quotactl(
+.BI QCMD(Q_GETQUOTA,\~ type ),
+.BI const\~char\~*_Nullable\~ special ,
+.br
+.BI int\~ id ,
+.BI caddr_t\~ addr );
+.YS .
 .P
+.nf
 .BR "#include <sys/quota.h>" "    /* Definition of " Q_* " constants */"
 .BR "#include <sys/syscall.h>" "  /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int\~syscall(SYS_quotactl_fd, int\~" fd ", QCMD(Q_GETQUOTA, " type ),
-.BI "            int\~" id ", struct\~dqblk\~*" addr );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_quotactl_fd,
+.BI int\~ fd ,
+.BI QCMD(Q_GETQUOTA,\~ type ),
+.br
+.BI int\~ id ,
+.BI struct\~dqblk\~* addr );
+.YS
 .SH DESCRIPTION
 Get disk quota limits and current usage for user or group
 .IR id .

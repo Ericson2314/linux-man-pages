@@ -13,9 +13,12 @@ Standard C library
 .nf
 .BR "#include <sys/syscall.h>" "       /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "[[noreturn]] void syscall(SYS_exit_group, int " status );
 .fi
+.P
+.SY [[noreturn]]\~void\~syscall(
+.B SYS_exit_group,
+.BI int\~ status );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

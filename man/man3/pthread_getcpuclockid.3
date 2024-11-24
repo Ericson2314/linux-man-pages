@@ -13,9 +13,12 @@ POSIX threads library
 .nf
 .B #include <pthread.h>
 .B #include <time.h>
-.P
-.BI "int pthread_getcpuclockid(pthread_t " thread ", clockid_t *" clockid );
 .fi
+.P
+.SY int\~pthread_getcpuclockid(
+.BI pthread_t\~ thread ,
+.BI clockid_t\~* clockid );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_getcpuclockid ()

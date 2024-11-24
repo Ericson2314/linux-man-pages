@@ -6,10 +6,13 @@
 .SH NAME
 _Generic \- type-generic selection
 .SH SYNOPSIS
-.nf
-.BR _Generic( \f[I]expression\f[] ", type1: " \f[I]e1\f[] ", " "... /*" \
-", default: " "\f[I]e\f[] */" );
-.fi
+.SY _Generic(
+.IB expression ,
+.BI type1:\~ e1 ,
+.B ...
+.RB /* ,
+.BI default:\~ e \~\f[R]*/\f[]);
+.YS
 .SH DESCRIPTION
 .BR _Generic ()
 evaluates the path of code under the type selector

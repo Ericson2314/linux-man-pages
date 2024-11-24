@@ -13,10 +13,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "int execve(const char *" path ", char *const _Nullable " argv [],
-.BI "           char *const _Nullable " envp []);
 .fi
+.P
+.SY int\~execve(
+.BI const\~char\~* path ,
+.BI char\~*const\~_Nullable\~ argv [],
+.BI char\~*const\~_Nullable\~ envp []);
+.YS
 .SH DESCRIPTION
 .BR execve ()
 executes the program referred to by

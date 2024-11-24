@@ -14,9 +14,11 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <assert.h>
-.P
-.BI "void assert_perror(int " errnum );
 .fi
+.P
+.SY void\~assert_perror(
+.BI int\~ errnum );
+.YS
 .SH DESCRIPTION
 If the macro
 .B NDEBUG

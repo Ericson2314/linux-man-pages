@@ -7,16 +7,20 @@
 .SH NAME
 alloc_hugepages, free_hugepages \- allocate or free huge pages
 .SH SYNOPSIS
-.nf
-.BR void\~*syscall( size_t\~size;
-.BI "              SYS_alloc_hugepages, int " key ,
-.BI "              void " addr [ size "], size_t " size ,
-.BI "              int " prot ", int " flag );
-.\" asmlinkage unsigned long sys_alloc_hugepages(int key, unsigned long addr,
-.\" unsigned long size, int prot, int flag);
-.BI "int syscall(SYS_free_hugepages, void *" addr );
-.\" asmlinkage int sys_free_hugepages(unsigned long addr);
-.fi
+.SY void\~*syscall(
+size_t\~size;
+.br
+.B SYS_alloc_hugepages,
+.BI int\~ key ,
+.BI void\~ addr [ size ],
+.BI size_t\~ size ,
+.BI int\~ prot ,
+.BI int\~ flag );
+.YS
+.SY int\~syscall(
+.B SYS_free_hugepages,
+.BI void\~* addr );
+.YS
 .P
 .IR Note :
 glibc provides no wrappers for these system calls,

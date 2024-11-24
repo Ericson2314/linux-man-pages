@@ -14,12 +14,24 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_RECVERR,
-.BI "               const\~int\~*" enable ,\~sizeof(int));
-.BI int\~getsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_RECVERR,
-.BI "               int\~*" enabled ,\~sizeof(int));
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_RECVERR,
+.br
+.BI const\~int\~* enable ,
+.B sizeof(int));
+.YS
+.SY int\~getsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_RECVERR,
+.br
+.BI int\~* enabled ,
+.B sizeof(int));
+.YS
 .P
 .EX
 struct sock_extended_err {
@@ -39,8 +51,11 @@ struct sock_extended_err {
 #define SO_EE_ORIGIN_LOCAL   1
 #define SO_EE_ORIGIN_ICMP    2
 #define SO_EE_ORIGIN_ICMP6   3
+.fi
 .P
-.B struct\~sockaddr\~*SO_EE_OFFENDER(struct\~sock_extended_err\~*);
+.SY struct\~sockaddr\~*SO_EE_OFFENDER(
+.B struct\~sock_extended_err\~*);
+.YS
 .SH DESCRIPTION
 Enable extended reliable error message passing
 (default: disabled).

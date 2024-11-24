@@ -16,11 +16,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_VMA, long " attr ", unsigned long " addr \
-", unsigned long " size ,
-.BI "          const char *_Nullable " val );
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_VMA,
+.BI long\~ attr ,
+.BI unsigned\~long\~ addr ,
+.BI unsigned\~long\~ size ,
+.BI const\~char\~*_Nullable\~ val );
+.YS
 .SH DESCRIPTION
 Sets an attribute specified in
 .I attr

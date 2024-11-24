@@ -13,16 +13,23 @@ get_mempolicy \- retrieve NUMA memory policy for a thread
 NUMA (Non-Uniform Memory Access) policy library
 .RI ( libnuma ,\~ \-lnuma )
 .SH SYNOPSIS
-.B "#include <numaif.h>"
 .nf
-.P
-.BR long\~get_mempolicy( unsigned\~long\~maxnode;
-.BI "                   int *" mode ,
-.BI "                   unsigned long " nodemask [( maxnode " + ULONG_WIDTH \- 1)"
-.B "                                          / ULONG_WIDTH],"
-.BI "                   unsigned long " maxnode ", void *" addr ,
-.BI "                   unsigned long " flags );
+.B #include <numaif.h>
 .fi
+.P
+.SY long\~get_mempolicy(
+unsigned\~long\~maxnode;
+.br
+.BI int\~* mode ,
+.br
+.B unsigned\~long\~
+.br
+.BI \~\~\~\~ nodemask [( maxnode +ULONG_WIDTH\-1)/ULONG_WIDTH],
+.br
+.BI unsigned\~long\~ maxnode ,
+.BI void\~* addr ,
+.BI unsigned\~long\~ flags );
+.YS
 .SH DESCRIPTION
 .BR get_mempolicy ()
 retrieves the NUMA policy of the calling thread or of a memory address,

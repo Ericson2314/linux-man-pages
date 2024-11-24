@@ -20,13 +20,33 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", FIONREAD, int *" argp );
-.BI "int ioctl(int " fd ", TIOCINQ, int *" argp );
-.BI "int ioctl(int " fd ", TIOCOUTQ, int *" argp );
-.BI "int ioctl(int " fd ", TCFLSH, int " arg );
-.BI "int ioctl(int " fd ", TIOCSERGETLSR, int *" argp );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B FIONREAD,
+.BI int\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCINQ,
+.BI int\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCOUTQ,
+.BI int\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCFLSH,
+.BI int\~ arg );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCSERGETLSR,
+.BI int\~* argp );
+.YS
 .SH DESCRIPTION
 .TP
 .B FIONREAD

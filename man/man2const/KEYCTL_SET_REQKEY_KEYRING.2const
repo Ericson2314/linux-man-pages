@@ -17,9 +17,13 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_keyctl, KEYCTL_SET_REQKEY_KEYRING, int " op );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_keyctl,
+.B KEYCTL_SET_REQKEY_KEYRING,
+.BI int\~ op );
+.YS
 .SH DESCRIPTION
 Set the default keyring to which implicitly requested keys
 will be linked for this thread,

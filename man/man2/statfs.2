@@ -12,10 +12,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .BR "#include <sys/vfs.h>    " "/* or <sys/statfs.h> */"
-.P
-.BI "int statfs(const char *" path ", struct statfs *" buf );
-.BI "int fstatfs(int " fd ", struct statfs *" buf );
 .fi
+.P
+.SY int\~statfs(
+.BI const\~char\~* path ,
+.BI struct\~statfs\~* buf );
+.YS .
+.SY int\~fstatfs(
+.BI int\~ fd ,
+.BI struct\~statfs\~* buf );
+.YS
 .P
 Unless you need the
 .I f_type

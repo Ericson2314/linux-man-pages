@@ -9,9 +9,11 @@ get_kernel_syms \- retrieve exported kernel and module symbols
 .SH SYNOPSIS
 .nf
 .B #include <linux/module.h>
-.P
-.BI "[[deprecated]] int get_kernel_syms(struct kernel_sym *" table );
 .fi
+.P
+.SY [[deprecated]]\~int\~get_kernel_syms(
+.BI struct\~kernel_sym\~* table );
+.YS
 .SH DESCRIPTION
 .BR Note :
 This system call is present only before Linux 2.6.

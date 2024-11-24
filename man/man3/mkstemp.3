@@ -14,12 +14,24 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "int mkstemp(char *" template );
-.BI "int mkostemp(char *" template ", int " flags );
-.BI "int mkstemps(char *" template ", int " suffixlen );
-.BI "int mkostemps(char *" template ", int " suffixlen ", int " flags );
 .fi
+.P
+.SY int\~mkstemp(
+.BI char\~* template );
+.YS
+.SY int\~mkostemp(
+.BI char\~* template ,
+.BI int\~ flags );
+.YS
+.SY int\~mkstemps(
+.BI char\~* template ,
+.BI int\~ suffixlen );
+.YS .
+.SY int\~mkostemps(
+.BI char\~* template ,
+.BI int\~ suffixlen ,
+.BI int\~ flags );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

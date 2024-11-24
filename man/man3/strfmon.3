@@ -13,14 +13,27 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <monetary.h>
-.P
-.BR ssize_t\~strfmon( size_t\~size;
-.BI "                char " s "[restrict " size "], size_t " size ,
-.BI "                const char *restrict " format ", ...);"
-.BR ssize_t\~strfmon_l( size_t\~size;
-.BI "                char " s "[restrict " size "], size_t " size ", locale_t " l ,
-.BI "                const char *restrict " format ", ...);"
 .fi
+.P
+.SY ssize_t\~strfmon(
+size_t\~size;
+.br
+.BI char\~ s [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI const\~char\~*restrict\~ format ,
+.B ...);
+.YS .
+.SY ssize_t\~strfmon_l(
+size_t\~size;
+.br
+.BI char\~ s [restrict\~ size ],
+.BI size_t\~ size ,
+.BI locale_t\~ locale ,
+.br
+.BI const\~char\~*restrict\~ format ,
+.B ...);
+.YS
 .SH DESCRIPTION
 The
 .BR strfmon ()

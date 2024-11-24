@@ -14,10 +14,15 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_ADDRFORM,
-.B "               &(const\~int){AF_INET},\~sizeof(int));"
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_ADDRFORM,
+.B &(const\~int){AF_INET},
+.B sizeof(int));
+.YS
 .SH DESCRIPTION
 Turn an
 .B AF_INET6

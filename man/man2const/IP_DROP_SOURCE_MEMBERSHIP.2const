@@ -14,11 +14,15 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_DROP_SOURCE_MEMBERSHIP,
-.BI "               const\~struct\~ip_mreq_source\~*" val ,
-.B "               sizeof(struct\~ip_mreq_source));"
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_DROP_SOURCE_MEMBERSHIP,
+.BI const\~struct\~ip_mreq_source\~* val ,
+.B sizeof(struct\~ip_mreq_source));
+.YS
 .SH DESCRIPTION
 Leave a source-specific group;
 that is,

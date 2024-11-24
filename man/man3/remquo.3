@@ -13,11 +13,23 @@ Math library
 .SH SYNOPSIS
 .nf
 .B #include <math.h>
-.P
-.BI "double remquo(double " x ", double " y ", int *" quo );
-.BI "float remquof(float " x ", float " y ", int *" quo );
-.BI "long double remquol(long double " x ", long double " y ", int *" quo );
 .fi
+.P
+.SY double\~remquo(
+.BI double\~ x ,
+.BI double\~ y ,
+.BI int\~* quo );
+.YS .
+.SY float\~remquof(
+.BI float\~ x ,
+.BI float\~ y ,
+.BI int\~* quo );
+.YS .
+.SY long\~double\~remquol(
+.BI long\~double\~ x ,
+.BI long\~double\~ y ,
+.BI int\~* quo );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

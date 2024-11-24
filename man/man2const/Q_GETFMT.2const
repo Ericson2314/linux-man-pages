@@ -16,17 +16,30 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/quota.h>
+.fi
 .P
-.BI "int\~quotactl(QCMD(Q_GETFMT, " type "), const\~char\~*_Nullable\~" special ", int\~" id ,
-.BI "             caddr_t\~" addr );
+.SY int\~quotactl(
+.BI QCMD(Q_GETFMT,\~ type ),
+.BI const\~char\~*_Nullable\~ special ,
+.br
+.BI int\~ id ,
+.BI caddr_t\~ addr );
+.YS .
 .P
+.nf
 .BR "#include <sys/quota.h>" "    /* Definition of " Q_* " constants */"
 .BR "#include <sys/syscall.h>" "  /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int\~syscall(SYS_quotactl_fd, int\~" fd ", QCMD(Q_GETFMT, " type "), int\~" id ,
-.BI "            int32_t\~*" addr );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_quotactl_fd,
+.BI int\~ fd ,
+.BI QCMD(Q_GETFMT,\~ type ),
+.br
+.BI int\~ id ,
+.BI int32_t\~*" addr );
+.YS
 .SH DESCRIPTION
 Get quota format used on the specified filesystem.
 .P

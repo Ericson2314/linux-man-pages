@@ -6,10 +6,11 @@
 .SH NAME
 gnu::aligned \- set alignment of an object
 .SH SYNOPSIS
-.nf
-.BI [[gnu::aligned( alignment )]]
-.B [[gnu::aligned]]
-.fi
+.SY [[gnu::aligned(
+.IB alignment )]]
+.YS
+.SY [[gnu::aligned]]
+.YS
 .SH DESCRIPTION
 This attribute can be applied to a type or a variable,
 and sets its

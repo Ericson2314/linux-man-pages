@@ -9,16 +9,44 @@ dsp56k \- DSP56001 interface device
 .SH SYNOPSIS
 .nf
 .B #include <asm/dsp56k.h>
-.P
-.BI "ssize_t read(int " fd ", void *" data ", size_t " length );
-.BI "ssize_t write(int " fd ", void *" data ", size_t " length );
-.P
-.BI "int ioctl(int " fd ", DSP56K_UPLOAD, struct dsp56k_upload *" program );
-.BI "int ioctl(int " fd ", DSP56K_SET_TX_WSIZE, int " wsize );
-.BI "int ioctl(int " fd ", DSP56K_SET_RX_WSIZE, int " wsize );
-.BI "int ioctl(int " fd ", DSP56K_HOST_FLAGS, struct dsp56k_host_flags *" flags );
-.BI "int ioctl(int " fd ", DSP56K_HOST_CMD, int " cmd );
 .fi
+.P
+.SY ssize_t\~read(
+.BI int\~ fd ,
+.BI void\~* data ,
+.BI size_t\~ length );
+.YS .
+.SY ssize_t\~write(
+.BI int\~ fd ,
+.BI void\~* data ,
+.BI size_t\~ length );
+.YS .
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B DSP56K_UPLOAD,
+.BI struct\~dsp56k_upload\~* program );
+.YS .
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B DSP56K_SET_TX_WSIZE,
+.BI int\~ wsize );
+.YS .
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B DSP56K_SET_RX_WSIZE,
+.BI int\~ wsize );
+.YS .
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B DSP56K_HOST_FLAGS,
+.BI struct\~dsp56k_host_flags\~* flags );
+.YS .
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B DSP56K_HOST_CMD,
+.BI int\~ cmd );
+.YS
 .SH CONFIGURATION
 The
 .I dsp56k

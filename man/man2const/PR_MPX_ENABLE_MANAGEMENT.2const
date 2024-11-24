@@ -18,10 +18,22 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B [[deprecated]] int prctl(PR_MPX_ENABLE_MANAGEMENT, 0L, 0L, 0L, 0L);
-.B [[deprecated]] int prctl(PR_MPX_DISABLE_MANAGEMENT, 0L, 0L, 0L, 0L);
 .fi
+.P
+.SY [[deprecated]]\~int\~prctl(
+.B PR_MPX_ENABLE_MANAGEMENT,
+.B 0L,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
+.SY [[deprecated]]\~int\~prctl(
+.B PR_MPX_DISABLE_MANAGEMENT,
+.B 0L,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Enable or disable kernel management of Memory Protection eXtensions (MPX)
 bounds tables.

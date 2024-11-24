@@ -14,10 +14,14 @@ Standard C library
 .nf
 .B #include <stdio.h>
 .B #include <wchar.h>
-.P
-.BI "wint_t fgetwc(FILE *" stream );
-.BI "wint_t getwc(FILE *" stream );
 .fi
+.P
+.SY wint_t\~fgetwc(
+.BI FILE\~* stream );
+.YS
+.SY wint_t\~getwc(
+.BI FILE\~* stream );
+.YS
 .SH DESCRIPTION
 The
 .BR fgetwc ()

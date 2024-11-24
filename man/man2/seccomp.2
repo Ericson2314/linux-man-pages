@@ -22,10 +22,14 @@ Standard C library
 .\"                  need <sys/ptrace.h>
 .BR "#include <sys/syscall.h>" "    /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_seccomp, unsigned int " operation ", unsigned int " flags ,
-.BI "            void *" args );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_seccomp,
+.BI unsigned\~int\~ operation ,
+.BI unsigned\~int\~ flags ,
+.BI void\~* args );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

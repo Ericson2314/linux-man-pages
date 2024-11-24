@@ -13,9 +13,12 @@ Real-time library
 .SH SYNOPSIS
 .nf
 .B "#include <aio.h>"
-.P
-.BI "int aio_fsync(int " op ", struct aiocb *" aiocbp );
 .fi
+.P
+.SY int\~aio_fsync(
+.BI int\~ op ,
+.BI struct\~aiocb\~* aiocbp );
+.YS
 .SH DESCRIPTION
 The
 .BR aio_fsync ()

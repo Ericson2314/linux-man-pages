@@ -17,24 +17,39 @@ Standard C library
 .P
 .B #define _GNU_SOURCE
 .B #include <sched.h>
+.fi
 .P
-.BI "int clone(typeof(int (void *_Nullable)) *" fn ,
-.BI "          void *" stack ,
-.BI "          int " flags ,
-.BI "          void *_Nullable " arg ", ..."
-.BI "          \f[R]/*\f[] pid_t *_Nullable " parent_tid ,
-.BI "             void *_Nullable " tls ,
-.BI "             pid_t *_Nullable " child_tid " \f[R]*/\f[] );"
+.SY int\~clone(
+.BI typeof(int\~(void\~*_Nullable))\~* fn ,
+.br
+.BI void\~* stack ,
+.br
+.BI int\~ flags ,
+.br
+.BI void\~*_Nullable\~ arg ,
+.B ...
+.br
+.BI \f[R]/*\f[]\~pid_t\~*_Nullable\~ parent_tid ,
+.br
+.BI \~\~\~void\~*_Nullable\~ tls ,
+.br
+.BI \~\~\~pid_t\~*_Nullable\~ child_tid \~\f[R]*/\f[]\~);
+.YS
 .P
+.nf
 /* For the prototype of the raw clone() system call, see VERSIONS.  */
 .P
 .BR "#include <linux/sched.h>" "    /* Definition of " "struct clone_args" " */"
 .BR "#include <sched.h>" "          /* Definition of " CLONE_* " constants */"
 .BR "#include <sys/syscall.h>" "    /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_clone3, struct clone_args *" cl_args ", size_t " size );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_clone3,
+.BI struct\~clone_args\~* cl_args ,
+.BI size_t\~ size );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

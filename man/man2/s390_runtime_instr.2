@@ -14,9 +14,13 @@ Standard C library
 .BR "#include <asm/runtime_instr.h>" " /* Definition of " S390_* " constants */"
 .BR "#include <sys/syscall.h>" "       /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_s390_runtime_instr, int " command ", int " signum );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_s390_runtime_instr,
+.BI int\~ command ,
+.BI int\~ signum );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

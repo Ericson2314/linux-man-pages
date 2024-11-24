@@ -14,11 +14,14 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <signal.h>
+.fi
 .P
 .B "typedef typeof(void (int))  *sighandler_t;"
 .P
-.BI "sighandler_t sysv_signal(int " signum ", sighandler_t " handler );
-.fi
+.SY sighandler_t\~sysv_signal(
+.BI int\~ signum ,
+.BI sighandler_t\~ handler );
+.YS
 .SH DESCRIPTION
 The
 .BR sysv_signal ()

@@ -18,18 +18,42 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <fcntl.h>
+.fi
 .P
-.BI "int fcntl(int " fd ", F_GETOWN);"
-.BI "int fcntl(int " fd ", F_SETOWN, int " arg );
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_GETOWN);
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_SETOWN,
+.BI int\~ arg );
+.YS
 .P
+.nf
 .B #define _GNU_SOURCE
 .B #include <fcntl.h>
-.P
-.BI "int fcntl(int " fd ", F_GETOWN_EX, struct f_owner_ex *" arg );
-.BI "int fcntl(int " fd ", F_SETOWN_EX, const struct f_owner_ex *" arg );
-.BI "int fcntl(int " fd ", F_GETSIG);"
-.BI "int fcntl(int " fd ", F_SETSIG, int " arg );
 .fi
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_GETOWN_EX,
+.BI struct\~f_owner_ex\~* arg );
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_SETOWN_EX,
+.BI const\~struct\~f_owner_ex\~* arg );
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_GETSIG);
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_SETSIG,
+.BI int\~ arg );
+.YS
 .SH DESCRIPTION
 .BR F_GETOWN ,
 .BR F_SETOWN ,

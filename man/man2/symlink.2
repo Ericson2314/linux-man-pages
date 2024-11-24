@@ -13,16 +13,24 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
+.fi
 .P
-.BI "int symlink(const char *" target ", const char *" linkpath );
+.SY int\~symlink(
+.BI const\~char\~* target ,
+.BI const\~char\~* linkpath );
+.YS
 .P
+.nf
 .BR "#include <fcntl.h>           " "/* Definition of " AT_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int symlinkat(const char *" target ", int " newdirfd \
-", const char *" linkpath );
-.P
 .fi
+.P
+.SY int\~symlinkat(
+.BI const\~char\~* target ,
+.BI int\~ newdirfd ,
+.BI const\~char\~* linkpath );
+.YS
+.P
 .RS -4
 Feature Test Macro Requirements for glibc (see
 .BR feature_test_macros (7)):

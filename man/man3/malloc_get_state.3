@@ -14,10 +14,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <malloc.h>
-.P
-.B void *malloc_get_state(void);
-.BI "int malloc_set_state(void *" state );
 .fi
+.P
+.SY void\~*malloc_get_state(
+.B void);
+.YS
+.SY int\~malloc_set_state(
+.BI void\~* state );
+.YS
 .SH DESCRIPTION
 .IR Note :
 these functions are removed in glibc 2.25.

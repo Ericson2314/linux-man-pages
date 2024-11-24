@@ -14,11 +14,18 @@ Standard C library
 .nf
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS__llseek, unsigned int " fd ", unsigned long " offset_high ,
-.BI "            unsigned long " offset_low ", loff_t *" result ,
-.BI "            unsigned int " whence );
 .fi
+.P
+.SY int\~syscall(
+.B SYS__llseek,
+.BI unsigned\~int\~ fd ,
+.br
+.BI unsigned\~long\~ offset_high ,
+.BI unsigned\~long\~ offset_low ,
+.br
+.BI loff_t\~* result ,
+.BI unsigned\~int\~ whence );
+.YS
 .SH DESCRIPTION
 The
 .BR _llseek ()

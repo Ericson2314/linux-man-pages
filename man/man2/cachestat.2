@@ -8,10 +8,14 @@ cachestat \- query the page cache statistics of a file
 .SH SYNOPSIS
 .nf
 .B #include <sys/mman.h>
-.P
-.BI "int cachestat(unsigned int " fd ", struct cachestat_range *" cstat_range ,
-.BI "              struct cachestat *" cstat ", unsigned int " flags );
 .fi
+.P
+.SY int\~cachestat(
+.BI unsigned\~int\~ fd ,
+.BI struct\~cachestat_range\~* cstat_range ,
+.BI struct\~cachestat\~* cstat ,
+.BI unsigned\~int\~ flags );
+.YS
 .P
 .EX
 .B struct cachestat_range {

@@ -13,11 +13,18 @@ Standard C library
 .nf
 .BR "#include <fcntl.h>" "            /* Definition of " AT_* " constants */"
 .B #include <sys/stat.h>
-.P
-.BI "int utimensat(int " dirfd ", const char *" path ,
-.BI "              const struct timespec " times "[_Nullable 2], int " flags );
-.BI "int futimens(int " fd ", const struct timespec " times "[_Nullable 2]);"
 .fi
+.P
+.SY int\~utimensat(
+.BI int\~ dirfd ,
+.BI const\~char\~* path ,
+.BI const\~struct\~timespec\~ times [_Nullable\~2],
+.BI int\~ flags );
+.YS .
+.SY int\~futimens(
+.BI int\~ fd ,
+.BI const\~struct\~timespec\~ times [_Nullable\~2]);
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -13,15 +13,25 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BI "int sscanf(const char *restrict " str ,
-.BI "           const char *restrict " format ", ...);"
-.P
-.B #include <stdarg.h>
-.P
-.BI "int vsscanf(const char *restrict " str ,
-.BI "           const char *restrict " format ", va_list " ap );
 .fi
+.P
+.SY int\~sscanf(
+.BI const\~char\~*restrict\~ str ,
+.br
+.BI const\~char\~*restrict\~ format ,
+.B ...);
+.YS .
+.P
+.nf
+.B #include <stdarg.h>
+.fi
+.P
+.SY int\~vsscanf(
+.BI const\~char\~*restrict\~ str ,
+.br
+.BI const\~char\~*restrict\~ format ,
+.BI va_list\~ ap );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

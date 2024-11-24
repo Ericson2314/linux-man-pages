@@ -13,12 +13,16 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "int pthread_attr_setschedparam(pthread_attr_t *restrict " attr ,
-.BI "                              const struct sched_param *restrict " param );
-.BI "int pthread_attr_getschedparam(const pthread_attr_t *restrict " attr ,
-.BI "                              struct sched_param *restrict " param );
 .fi
+.P
+.SY int\~pthread_attr_setschedparam(
+.BI pthread_attr_t\~*restrict\~ attr ,
+.BI const\~struct\~sched_param\~*restrict\~ param );
+.YS
+.SY int\~pthread_attr_getschedparam(
+.BI const\~pthread_attr_t\~*restrict\~ attr ,
+.BI struct\~sched_param\~*restrict\~ param );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_attr_setschedparam ()

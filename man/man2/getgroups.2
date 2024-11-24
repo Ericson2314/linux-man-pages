@@ -13,13 +13,21 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "int getgroups(int " size ", gid_t " list "[_Nullable " size ]);
-.P
-.B #include <grp.h>
-.P
-.BI "int setgroups(size_t " size ", const gid_t " list [ size ]);
 .fi
+.P
+.SY int\~getgroups(
+.BI int\~ size ,
+.BI gid_t\~ list [_Nullable\~ size ]);
+.YS .
+.P
+.nf
+.B #include <grp.h>
+.fi
+.P
+.SY int\~setgroups(
+.BI size_t\~ size ,
+.BI const\~gid_t\~ list [ size ]);
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

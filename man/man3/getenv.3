@@ -14,10 +14,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "char *getenv(const char *" name );
-.BI "char *secure_getenv(const char *" name );
 .fi
+.P
+.SY char\~*getenv(
+.BI const\~char\~* name );
+.YS
+.SY char\~*secure_getenv(
+.BI const\~char\~* name );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

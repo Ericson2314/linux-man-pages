@@ -12,9 +12,12 @@ Standard C library
 .nf
 .BR "#include <fcntl.h>" "            /* Definition of " O_* " constants */"
 .B #include <sys/fanotify.h>
-.P
-.BI "int fanotify_init(unsigned int " flags ", unsigned int " event_f_flags );
 .fi
+.P
+.SY int\~fanotify_init(
+.BI unsigned\~int\~ flags ,
+.BI unsigned\~int\~ event_f_flags );
+.YS
 .SH DESCRIPTION
 For an overview of the fanotify API, see
 .BR fanotify (7).

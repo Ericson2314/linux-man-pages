@@ -13,16 +13,34 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "int setpgid(pid_t " pid ", pid_t " pgid );
-.BI "pid_t getpgid(pid_t " pid );
-.P
-.BR "pid_t getpgrp(void);" "                            /* POSIX.1 version */"
-.BI "[[deprecated]] pid_t getpgrp(pid_t " pid ");\f[R]        /* BSD version */\f[]"
-.P
-.BR "int setpgrp(void);" "                              /* System V version */"
-.BI "[[deprecated]] int setpgrp(pid_t " pid ", pid_t " pgid ");\f[R]  /* BSD version */\f[]"
 .fi
+.P
+.SY int\~setpgid(
+.BI pid_t\~ pid ,
+.BI pid_t\~ pgid );
+.YS
+.SY pid_t\~getpgid(
+.BI pid_t\~ pid );
+.YS
+.P
+.SY pid_t\~getpgrp(
+.B void);
+\~/* POSIX.1 version */
+.YS
+.SY [[deprecated]]\~pid_t\~getpgrp(
+.BI pid_t\~ pid );
+\~/* BSD version */"
+.YS
+.P
+.SY int\~setpgrp(
+.B void);
+\~/* System V version */"
+.YS
+.SY [[deprecated]]\~int\~setpgrp(
+.BI pid_t\~ pid ,
+.BI pid_t\~ pgid );
+\~/* BSD version */"
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

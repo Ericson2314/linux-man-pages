@@ -14,23 +14,40 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <aliases.h>
-.P
-.B "void setaliasent(void);"
-.B "void endaliasent(void);"
-.P
-.B "struct aliasent *getaliasent(void);"
-.BR int\~getaliasent_r( size_t\~size;
-.BI "                     struct aliasent *restrict " result ,
-.BI "                     char " buffer "[restrict " size "], size_t " size ,
-.BI "                     struct aliasent **restrict " res );
-.P
-.BI "struct aliasent *getaliasbyname(const char *" name );
-.BR int\~getaliasbyname_r( size_t\~size;
-.BI "                     const char *restrict " name ,
-.BI "                     struct aliasent *restrict " result ,
-.BI "                     char " buffer "[restrict " size "], size_t " size ,
-.BI "                     struct aliasent **restrict " res );
 .fi
+.P
+.SY void\~setaliasent(
+.B void);
+.YS
+.SY void\~endaliasent(
+.B void);
+.YS
+.P
+.SY struct\~aliasent\~*getaliasent(
+.B void);
+.YS
+.SY int\~getaliasent_r(
+size_t\~size;
+.br
+.BI struct\~aliasent\~*restrict\~ result ,
+.BI char\~ buffer [restrict\~ size ],
+.BI size_t\~ size ,
+.BI struct\~aliasent\~**restrict\~ res );
+.YS .
+.P
+.SY struct\~aliasent\~*getaliasbyname(
+.BI const\~char\~* name );
+.YS .
+.SY int\~getaliasbyname_r(
+size_t\~size;
+.br
+.BI const\~char\~*restrict\~ name ,
+.br
+.BI struct\~aliasent\~*restrict\~ result ,
+.BI char\~ buffer [restrict\~ size ],
+.BI size_t\~ size ,
+.BI struct\~aliasent\~**restrict\~ res );
+.YS
 .SH DESCRIPTION
 One of the databases available with the Name Service Switch (NSS)
 is the aliases database, that contains mail aliases.

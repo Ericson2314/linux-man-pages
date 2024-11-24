@@ -12,15 +12,27 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/socket.h>
-.P
-.BI "struct cmsghdr *CMSG_FIRSTHDR(struct msghdr *" msgh );
-.BI "struct cmsghdr *CMSG_NXTHDR(struct msghdr *" msgh ,
-.BR "                            struct cmsghdr *" cmsg );
-.BI "size_t CMSG_ALIGN(size_t " length );
-.BI "size_t CMSG_SPACE(size_t " length );
-.BI "size_t CMSG_LEN(size_t " length );
-.BI "unsigned char *CMSG_DATA(struct cmsghdr *" cmsg );
 .fi
+.P
+.SY struct\~cmsghdr\~*CMSG_FIRSTHDR(
+.BI struct\~msghdr\~* msgh );
+.YS
+.SY struct\~cmsghdr\~*CMSG_NXTHDR(
+.BI struct\~msghdr\~* msgh ,
+.BR struct\~cmsghdr\~* cmsg );
+.YS
+.SY size_t\~CMSG_ALIGN(
+.BI size_t\~ length );
+.YS
+.SY size_t\~CMSG_SPACE(
+.BI size_t\~ length );
+.YS
+.SY size_t\~CMSG_LEN(
+.BI size_t\~ length );
+.YS
+.SY unsigned\~char\~*CMSG_DATA(
+.BI struct\~cmsghdr\~* cmsg );
+.YS
 .SH DESCRIPTION
 These macros are used to create and access control messages (also called
 ancillary data) that are not a part of the socket payload.

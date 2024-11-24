@@ -14,16 +14,35 @@ Math library
 .SH SYNOPSIS
 .nf
 .B #include <math.h>
+.fi
 .P
-.BI "double remainder(double " x ", double " y );
-.BI "float remainderf(float " x ", float " y );
-.BI "long double remainderl(long double " x ", long double " y );
+.SY double\~remainder(
+.BI double\~ x ,
+.BI double\~ y );
+.YS .
+.SY float\~remainderf(
+.BI float\~ x ,
+.BI float\~ y );
+.YS .
+.SY long\~double\~remainderl(
+.BI long\~double\~ x ,
+.BI long\~double\~ y );
+.YS .
 .P
 /* Obsolete synonyms */
-.BI "[[deprecated]] double drem(double " x ", double " y );
-.BI "[[deprecated]] float dremf(float " x ", float " y );
-.BI "[[deprecated]] long double dreml(long double " x ", long double " y );
-.fi
+.br
+.SY [[deprecated]]\~double\~drem(
+.BI double\~ x ,
+.BI double\~ y );
+.YS .
+.SY [[deprecated]]\~float\~dremf(
+.BI float\~ x ,
+.BI float\~ y );
+.YS .
+.SY [[deprecated]]\~long\~double\~dreml(
+.BI long\~double\~ x ,
+.BI long\~double\~ y );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

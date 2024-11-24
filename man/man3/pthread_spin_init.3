@@ -12,10 +12,15 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "int pthread_spin_init(pthread_spinlock_t *" lock ", int " pshared ");"
-.BI "int pthread_spin_destroy(pthread_spinlock_t *" lock ");"
 .fi
+.P
+.SY int\~pthread_spin_init(
+.BI pthread_spinlock_t\~* lock ,
+.BI int\~ pshared );
+.YS
+.SY int\~pthread_spin_destroy(
+.BI pthread_spinlock_t\~* lock );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

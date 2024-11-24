@@ -22,14 +22,24 @@ operations on mutexes
 .BI "pthread_mutex_t " fastmutex " = PTHREAD_MUTEX_INITIALIZER;"
 .BI "pthread_mutex_t " recmutex " = PTHREAD_RECURSIVE_MUTEX_INITIALIZER_NP;"
 .BI "pthread_mutex_t " errchkmutex " = PTHREAD_ERRORCHECK_MUTEX_INITIALIZER_NP;"
-.P
-.BI "int pthread_mutex_init(pthread_mutex_t *" mutex ,
-.BI "                       const pthread_mutexattr_t *" mutexattr );
-.BI "int pthread_mutex_lock(pthread_mutex_t *" mutex );
-.BI "int pthread_mutex_trylock(pthread_mutex_t *" mutex );
-.BI "int pthread_mutex_unlock(pthread_mutex_t *" mutex );
-.BI "int pthread_mutex_destroy(pthread_mutex_t *" mutex );
 .fi
+.P
+.SY int\~pthread_mutex_init(
+.BI pthread_mutex_t\~* mutex ,
+.BI const\~pthread_mutexattr_t\~* mutexattr );
+.YS
+.SY int\~pthread_mutex_lock(
+.BI pthread_mutex_t\~* mutex );
+.YS
+.SY int\~pthread_mutex_trylock(
+.BI pthread_mutex_t\~* mutex );
+.YS
+.SY int\~pthread_mutex_unlock(
+.BI pthread_mutex_t\~* mutex );
+.YS
+.SY int\~pthread_mutex_destroy(
+.BI pthread_mutex_t\~* mutex );
+.YS
 .
 .
 .SH DESCRIPTION

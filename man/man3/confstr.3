@@ -19,10 +19,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BR size_t\~confstr( size_t\~size;
-.BI "               int " "name" ", char " buf [ size "], size_t " size );
 .fi
+.P
+.SY size_t\~confstr(
+size_t\~size;
+.br
+.BI int\~ name ,
+.BI char\~ buf [ size ],
+.BI size_t\~ size );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

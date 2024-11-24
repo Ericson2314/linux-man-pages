@@ -14,10 +14,15 @@ Standard C library
 .BR "#include <sys/spu.h>" "          /* Definition of " SPU_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_spu_create, const char *" path ", unsigned int " flags ,
-.BI "            mode_t " mode ", int " neighbor_fd );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_spu_create,
+.BI const\~char\~* path ,
+.BI unsigned\~int\~ flags ,
+.BI mode_t\~ mode ,
+.BI int\~ neighbor_fd );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

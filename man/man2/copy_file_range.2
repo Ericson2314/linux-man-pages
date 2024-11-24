@@ -14,11 +14,18 @@ Standard C library
 .B #define _GNU_SOURCE
 .B #define _FILE_OFFSET_BITS 64
 .B #include <unistd.h>
-.P
-.BI "ssize_t copy_file_range(int " fd_in ", off_t *_Nullable " off_in ,
-.BI "                        int " fd_out ", off_t *_Nullable " off_out ,
-.BI "                        size_t " size ", unsigned int " flags );
 .fi
+.P
+.SY ssize_t\~copy_file_range(
+.BI int\~ fd_in ,
+.BI off_t\~*_Nullable\~ off_in ,
+.br
+.BI int\~ fd_out ,
+.BI off_t\~*_Nullable\~ off_out ,
+.br
+.BI size_t\~ size ,
+.BI unsigned\~int\~ flags );
+.YS
 .SH DESCRIPTION
 The
 .BR copy_file_range ()

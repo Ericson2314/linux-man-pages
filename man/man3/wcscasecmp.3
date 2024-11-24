@@ -16,10 +16,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <wchar.h>
-.P
-.BI "int wcscasecmp(const wchar_t *" s1 ", const wchar_t *" s2 );
-.BI "int wcsncasecmp(const wchar_t " s1 "[], const wchar_t " s2 "[], size_t " n );
 .fi
+.P
+.SY int\~wcscasecmp(
+.BI const\~wchar_t\~* s1 ,
+.BI const\~wchar_t\~* s2 );
+.YS .
+.SY int\~wcsncasecmp(
+.BI const\~wchar_t\~ s1 [],
+.BI const\~wchar_t\~ s2 [],
+.BI size_t\~ n );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

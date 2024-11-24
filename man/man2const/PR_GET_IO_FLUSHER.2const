@@ -16,9 +16,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_GET_IO_FLUSHER, 0L, 0L, 0L, 0L);
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_IO_FLUSHER,
+.B 0L,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Return the IO_FLUSHER state of the caller.
 A value of 1 indicates that the caller is in the IO_FLUSHER state;

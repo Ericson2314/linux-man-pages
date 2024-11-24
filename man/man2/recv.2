@@ -12,17 +12,35 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/socket.h>
-.P
-.BR ssize_t\~recv( size_t\~size;
-.BI "                 int " sockfd ", void " buf [ size "], size_t " size ,
-.BI "                 int " flags );
-.BR ssize_t\~recvfrom( size_t\~size;
-.BI "                 int " sockfd ", void " buf "[restrict " size "], size_t " size ,
-.BI "                 int " flags ,
-.BI "                 struct sockaddr *_Nullable restrict " src_addr ,
-.BI "                 socklen_t *_Nullable restrict " addrlen );
-.BI "ssize_t recvmsg(int " sockfd ", struct msghdr *" msg ", int " flags );
 .fi
+.P
+.SY ssize_t\~recv(
+size_t\~size;
+.br
+.BI int\~ sockfd ,
+.BI void\~ buf [ size ],
+.BI size_t\~ size ,
+.br
+.BI int\~ flags );
+.YS .
+.SY ssize_t\~recvfrom(
+size_t\~size;
+.br
+.BI int\~ sockfd ,
+.BI void\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI int\~ flags ,
+.br
+.BI struct\~sockaddr\~*_Nullable\~restrict\~ src_addr ,
+.BI socklen_t\~*_Nullable\~restrict\~ addrlen );
+.YS .
+.SY ssize_t\~recvmsg(
+.BI int\~ sockfd ,
+.BI struct\~msghdr\~* msg ,
+.br
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 The
 .BR recv (),

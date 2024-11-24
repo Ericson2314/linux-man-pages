@@ -15,11 +15,18 @@ Dynamic linking library
 .nf
 .B #define _GNU_SOURCE
 .B #include <dlfcn.h>
-.P
-.BI "int dladdr(const void *" addr ", Dl_info *" info );
-.BI "int dladdr1(const void *" addr ", Dl_info *" info ", void **" extra_info ,
-.BI "            int " flags );
 .fi
+.P
+.SY int\~dladdr(
+.BI const\~void\~* addr ,
+.BI Dl_info\~* info );
+.YS
+.SY int\~dladdr1(
+.BI const\~void\~* addr ,
+.BI Dl_info\~* info ,
+.BI void\~** extra_info ,
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 The function
 .BR dladdr ()

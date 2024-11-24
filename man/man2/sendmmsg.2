@@ -13,12 +13,17 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <sys/socket.h>
-.P
-.BR int\~sendmmsg( unsigned\~int\~n;
-.BI "             int " sockfd \
-", struct mmsghdr " msgvec [ n "], unsigned int " n ,
-.BI "             int " flags ");"
 .fi
+.P
+.SY int\~sendmmsg(
+unsigned\~int\~n;
+.br
+.BI int\~ sockfd ,
+.BI struct\~mmsghdr\~ msgvec [ n ],
+.BI unsigned\~int\~ n ,
+.br
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 The
 .BR sendmmsg ()

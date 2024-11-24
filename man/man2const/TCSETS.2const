@@ -27,22 +27,76 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " TC* " constants */"
 .B #include <sys/ioctl.h>
+.fi
 .P
-.BI "int ioctl(int " fd ", TCGETS, struct termios *" argp );
-.BI "int ioctl(int " fd ", TCSETS, const struct termios *" argp );
-.BI "int ioctl(int " fd ", TCSETSW, const struct termios *" argp );
-.BI "int ioctl(int " fd ", TCSETSF, const struct termios *" argp );
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCGETS,
+.BI struct\~termios\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCSETS,
+.BI const\~struct\~termios\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCSETSW,
+.BI const\~struct\~termios\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCSETSF,
+.BI const\~struct\~termios\~* argp );
+.YS
 .P
-.BI "int ioctl(int " fd ", TCGETS2, struct termios2 *" argp );
-.BI "int ioctl(int " fd ", TCSETS2, const struct termios2 *" argp );
-.BI "int ioctl(int " fd ", TCSETSW2, const struct termios2 *" argp );
-.BI "int ioctl(int " fd ", TCSETSF2, const struct termios2 *" argp );
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCGETS2,
+.BI struct\~termios2\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCSETS2,
+.BI const\~struct\~termios2\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCSETSW2,
+.BI const\~struct\~termios2\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCSETSF2,
+.BI const\~struct\~termios2\~* argp );
+.YS
 .P
-.BI "[[deprecated]] int ioctl(int " fd ", TCGETA, struct termio *" argp );
-.BI "[[deprecated]] int ioctl(int " fd ", TCSETA, const struct termio *" argp );
-.BI "[[deprecated]] int ioctl(int " fd ", TCSETAW, const struct termio *" argp );
-.BI "[[deprecated]] int ioctl(int " fd ", TCSETAF, const struct termio *" argp );
+.B [[deprecated]]
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCGETA,
+.BI struct\~termio\~* argp );
+.YS
+.B [[deprecated]]
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCSETA,
+.BI const\~struct\~termio\~* argp );
+.YS
+.B [[deprecated]]
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCSETAW,
+.BI const\~struct\~termio\~* argp );
+.YS
+.B [[deprecated]]
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCSETAF,
+.BI const\~struct\~termio\~* argp );
+.YS
 .P
+.nf
 .B #include <asm/termbits.h>
 .P
 .B struct termios;

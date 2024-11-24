@@ -13,13 +13,23 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/xattr.h>
-.P
-.BI "ssize_t listxattr(const char *" path ", char *_Nullable " list \
-", size_t " size );
-.BI "ssize_t llistxattr(const char *" path ", char *_Nullable " list \
-", size_t " size );
-.BI "ssize_t flistxattr(int " fd ", char *_Nullable " list ", size_t " size );
 .fi
+.P
+.SY ssize_t\~listxattr(
+.BI const\~char\~* path ,
+.BI char\~*_Nullable\~ list ,
+.BI size_t\~ size );
+.YS .
+.SY ssize_t\~llistxattr(
+.BI const\~char\~* path ,
+.BI char\~*_Nullable\~ list ,
+.BI size_t\~ size );
+.YS .
+.SY ssize_t\~flistxattr(
+.BI int\~ fd ,
+.BI char\~*_Nullable\~ list ,
+.BI size_t\~ size );
+.YS
 .SH DESCRIPTION
 Extended attributes are
 .IR name : value

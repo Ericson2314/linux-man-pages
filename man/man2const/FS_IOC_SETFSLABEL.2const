@@ -16,10 +16,18 @@ Standard C library
 .nf
 .BR "#include <linux/fs.h>" "  /* Definition of " *FSLABEL* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", FS_IOC_GETFSLABEL, char " label [FSLABEL_MAX]);
-.BI "int ioctl(int " fd ", FS_IOC_SETFSLABEL, char " label [FSLABEL_MAX]);
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B FS_IOC_GETFSLABEL,
+.BI char\~ label [FSLABEL_MAX]);
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B FS_IOC_SETFSLABEL,
+.BI char\~ label [FSLABEL_MAX]);
+.YS
 .SH DESCRIPTION
 If a filesystem supports online label manipulation, these
 .BR ioctl (2)

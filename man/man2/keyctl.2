@@ -15,9 +15,13 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_keyctl, int " op ", ...);"
 .fi
+.P
+.SY long\~syscall(
+.B SYS_keyctl,
+.BI int\~ op ,
+.B ...);
+.YS
 .SH DESCRIPTION
 .BR keyctl ()
 allows user-space programs to perform key manipulation.

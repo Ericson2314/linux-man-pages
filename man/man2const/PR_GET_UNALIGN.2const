@@ -16,9 +16,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_GET_UNALIGN, unsigned int *" bits );
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_UNALIGN,
+.BI unsigned\~int\~* bits );
+.YS
 .SH DESCRIPTION
 Return unaligned access control bits, in the location pointed to by
 .IR bits .

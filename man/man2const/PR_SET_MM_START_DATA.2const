@@ -17,10 +17,22 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_MM, PR_SET_MM_START_DATA, unsigned long " addr ", 0L, 0L);"
-.BI "int prctl(PR_SET_MM, PR_SET_MM_END_DATA, unsigned long " addr ", 0L, 0L);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_MM,
+.B PR_SET_MM_START_DATA,
+.BI unsigned\~long\~ addr ,
+.B 0L,
+.B 0L);
+.YS
+.SY int\~prctl(
+.B PR_SET_MM,
+.B PR_SET_MM_END_DATA,
+.BI unsigned\~long\~ addr ,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 .TP
 .B PR_SET_MM_START_DATA

@@ -18,9 +18,17 @@ Standard C library
 "/* Definition of " LINUX_REBOOT_* " constants */"
 .BR "#include <sys/syscall.h>   " "/* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
+.fi
 .P
-.BI "int syscall(SYS_reboot, int " magic ", int " magic2 ", int " op ", void *" arg );
+.SY int\~syscall(
+.B SYS_reboot,
+.BI int\~ magic ,
+.BI int\~ magic2 ,
+.BI int\~ op ,
+.BI void\~* arg );
+.YS
 .P
+.nf
 /* Under glibc and most alternative libc's (including uclibc, dietlibc,
    musl and a few others), some of the constants involved have gotten
 .RB "   symbolic names " RB_* ", and the library call is a 1-argument"
@@ -28,9 +36,11 @@ Standard C library
 .P
 .BR "#include <sys/reboot.h>    " "/* Definition of " RB_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int reboot(int " op );
 .fi
+.P
+.SY int\~reboot(
+.BI int\~ op );
+.YS
 .SH DESCRIPTION
 The
 .BR reboot ()

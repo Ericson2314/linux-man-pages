@@ -16,9 +16,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_GET_PDEATHSIG, int *" sig );
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_PDEATHSIG,
+.BI int\~* sig );
+.YS
 .SH DESCRIPTION
 Return the parent-death signal number of the calling process,
 in the location pointed to by

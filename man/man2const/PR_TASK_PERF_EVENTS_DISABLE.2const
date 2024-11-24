@@ -16,10 +16,14 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_TASK_PERF_EVENTS_DISABLE);
-.B int prctl(PR_TASK_PERF_EVENTS_ENABLE);
 .fi
+.P
+.SY int\~prctl(
+.B PR_TASK_PERF_EVENTS_DISABLE);
+.YS
+.SY int\~prctl(
+.B PR_TASK_PERF_EVENTS_ENABLE);
+.YS
 .SH DESCRIPTION
 .TP
 .B PR_TASK_PERF_EVENTS_DISABLE

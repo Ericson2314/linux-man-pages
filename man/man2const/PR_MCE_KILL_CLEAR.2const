@@ -16,9 +16,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_MCE_KILL, PR_MCE_KILL_CLEAR, 0L, 0L, 0L);
 .fi
+.P
+.SY int\~prctl(
+.B PR_MCE_KILL,
+.B PR_MCE_KILL_CLEAR,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Clear the thread memory corruption kill policy and
 use the system-wide default.

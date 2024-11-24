@@ -15,14 +15,23 @@ Standard C library
 .nf
 .B #include <sys/types.h>
 .B #include <sys/stat.h>
+.fi
 .P
-.BI "int mkfifo(const char *" path ", mode_t " mode );
+.SY int\~mkfifo(
+.BI const\~char\~* path ,
+.BI mode_t\~ mode );
+.YS .
 .P
+.nf
 .BR "#include <fcntl.h>           " "/* Definition of AT_* constants */"
 .B #include <sys/stat.h>
-.P
-.BI "int mkfifoat(int " dirfd ", const char *" path ", mode_t " mode );
 .fi
+.P
+.SY int\~mkfifoat(
+.BI int\~ dirfd ,
+.BI const\~char\~* path ,
+.BI mode_t\~ mode );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -14,9 +14,12 @@ Standard C library
 .nf
 .B #include <sys/types.h>
 .B #include <grp.h>
-.P
-.BI "int initgroups(const char *" user ", gid_t " group );
 .fi
+.P
+.SY int\~initgroups(
+.BI const\~char\~* user ,
+.BI gid_t\~ group );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

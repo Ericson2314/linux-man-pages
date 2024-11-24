@@ -13,12 +13,21 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B "#include <rpc/des_crypt.h>"
-.P
-.BI "void passwd2des(char " *passwd ", char *" key ");"
-.P
-.BI "int xencrypt(char *" secret ", char *" passwd ");"
-.BI "int xdecrypt(char *" secret ", char *" passwd ");"
 .fi
+.P
+.SY void\~passwd2des(
+.BI char\~* passwd ,
+.BI char\~* key );
+.YS
+.P
+.SY int\~xencrypt(
+.BI char\~* secret ,
+.BI char\~* passwd );
+.YS
+.SY int\~xdecrypt(
+.BI char\~* secret ,
+.BI char\~* passwd );
+.YS
 .SH DESCRIPTION
 .BR WARNING :
 Do not use these functions in new code.

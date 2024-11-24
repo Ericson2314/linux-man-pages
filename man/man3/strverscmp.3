@@ -15,9 +15,12 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <string.h>
-.P
-.BI "int strverscmp(const char *" s1 ", const char *" s2 );
 .fi
+.P
+.SY int\~strverscmp(
+.BI const\~char\~* s1 ,
+.BI const\~char\~* s2 );
+.YS
 .SH DESCRIPTION
 For a dataset like
 .IR jan1 ", " jan2 ", ..., " jan9 ", " jan10 ", ..."

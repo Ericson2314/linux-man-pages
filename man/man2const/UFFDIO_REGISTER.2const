@@ -16,12 +16,18 @@ Standard C library
 .nf
 .BR "#include <linux/userfaultfd.h>" "  /* Definition of " UFFD* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", UFFDIO_REGISTER, struct uffdio_register *" argp );
-.P
-.B #include <linux/userfaultfd.h>
-.P
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B UFFDIO_REGISTER,
+.BI struct\~uffdio_register\~* argp );
+.YS
+.P
+.nf
+.B #include <linux/userfaultfd.h>
+.fi
+.P
 .EX
 .B struct uffdio_range {
 .BR "    __u64  start;" "   /* Start of range */"

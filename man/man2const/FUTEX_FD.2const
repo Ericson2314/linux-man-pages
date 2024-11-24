@@ -15,10 +15,16 @@ Standard C library
 .BR "#include <linux/futex.h>" "  /* Definition of " FUTEX_* " constants */"
 .BR "#include <sys/syscall.h>" "  /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
+.fi
 .P
 .B [[deprecated]]
-.BI "long syscall(SYS_futex, uint32_t *" uaddr ", FUTEX_FD, uint32_t " val );
-.fi
+.br
+.SY long\~syscall(
+.B SYS_futex,
+.BI uint32_t\~* uaddr ,
+.B FUTEX_FD,
+.BI uint32_t\~ val );
+.YS
 .SH DESCRIPTION
 This operation creates a file descriptor that is associated with
 the futex at

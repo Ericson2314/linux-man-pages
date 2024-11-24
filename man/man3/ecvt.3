@@ -13,12 +13,20 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "[[deprecated]] char *ecvt(double " number ", int " ndigits ,
-.BI "                          int *restrict " decpt ", int *restrict " sign );
-.BI "[[deprecated]] char *fcvt(double " number ", int " ndigits ,
-.BI "                          int *restrict " decpt ", int *restrict " sign );
 .fi
+.P
+.SY [[deprecated]]\~char\~*ecvt(
+.BI double\~ number ,
+.BI int\~ ndigits ,
+.BI int\~*restrict\~ decpt ,
+.BI int\~*restrict\~ sign );
+.YS
+.SY [[deprecated]]\~char\~*fcvt(
+.BI double\~ number ,
+.BI int\~ ndigits ,
+.BI int\~*restrict\~ decpt ,
+.BI int\~*restrict\~ sign );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

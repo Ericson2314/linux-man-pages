@@ -14,12 +14,24 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_MULTICAST_IF,
-.BI "               const\~int\~*" ifindex ,\~sizeof(int));
-.BI int\~getsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_MULTICAST_IF,
-.BI "               int\~*" ifindex ,\~sizeof(int));
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_MULTICAST_IF,
+.br
+.BI const\~int\~* ifindex ,
+.B sizeof(int));
+.YS
+.SY int\~getsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_MULTICAST_IF,
+.br
+.BI int\~* ifindex ,
+.B sizeof(int));
+.YS
 .SH DESCRIPTION
 Set the device for outgoing multicast packets on the socket.
 .P

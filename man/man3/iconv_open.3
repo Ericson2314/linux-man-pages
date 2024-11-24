@@ -13,9 +13,12 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <iconv.h>
-.P
-.BI "iconv_t iconv_open(const char *" tocode ", const char *" fromcode );
 .fi
+.P
+.SY iconv_t\~iconv_open(
+.BI const\~char\~* tocode ,
+.BI const\~char\~* fromcode );
+.YS
 .SH DESCRIPTION
 The
 .BR iconv_open ()

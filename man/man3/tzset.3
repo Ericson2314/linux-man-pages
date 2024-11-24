@@ -13,12 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <time.h>
+.fi
 .P
-.B void tzset(void);
+.SY void\~tzset(
+.B void);
+.YS
 .P
-.BI "extern char *" tzname [2];
-.BI "extern long " timezone ;
-.BI "extern int " daylight ;
+.nf
+.BI extern\~char\~\~* tzname [2];
+.BI extern\~long\~\~ timezone ;
+.BI extern\~int\~\~\~ daylight ;
 .fi
 .P
 .RS -4

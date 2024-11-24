@@ -14,12 +14,24 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_LOCAL_PORT_RANGE,
-.BI "               const\~uint32_t\~*" val ,\~sizeof(uint32_t));
-.BI int\~getsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_LOCAL_PORT_RANGE,
-.BI "               uint32_t\~*" val ,\~sizeof(uint32_t));
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_LOCAL_PORT_RANGE,
+.br
+.BI const\~uint32_t\~* val ,
+.B sizeof(uint32_t));
+.YS
+.SY int\~getsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_LOCAL_PORT_RANGE,
+.br
+.BI uint32_t\~* val ,
+.B sizeof(uint32_t));
+.YS
 .SH DESCRIPTION
 Set or get the per-socket default local port range.
 .P

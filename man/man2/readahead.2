@@ -14,9 +14,13 @@ Standard C library
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #define _FILE_OFFSET_BITS 64
 .B #include <fcntl.h>
-.P
-.BI "ssize_t readahead(int " fd ", off_t " offset ", size_t " count );
 .fi
+.P
+.SY ssize_t\~readahead(
+.BI int\~ fd ,
+.BI off_t\~ offset ,
+.BI size_t\~ count );
+.YS
 .SH DESCRIPTION
 .BR readahead ()
 initiates readahead on a file so that subsequent reads from that file will

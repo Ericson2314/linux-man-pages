@@ -8,10 +8,14 @@
 rtc \- real-time clock
 .SH SYNOPSIS
 .nf
-#include <linux/rtc.h>
-.P
-.BI "int ioctl(" fd ", RTC_" request ", " param ");"
+.B #include <linux/rtc.h>
 .fi
+.P
+.SY int\~ioctl(
+.IB fd ,
+.BI RTC_ request ,
+.IB param );
+.YS
 .SH DESCRIPTION
 This is the interface to drivers for real-time clocks (RTCs).
 .P

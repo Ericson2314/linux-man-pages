@@ -6,9 +6,11 @@
 .SH NAME
 gnu::format \- specify the style of format string
 .SH SYNOPSIS
-.nf
-.BI [[gnu::format( style ,\~ fmt-idx ,\~ first-idx )]]
-.fi
+.SY [[gnu::format(
+.IB style ,
+.IB fmt-idx ,
+.IB first-idx )]]
+.YS
 .SH DESCRIPTION
 This attribute can be applied to a function.
 It specifies that a function parameter is a format string,

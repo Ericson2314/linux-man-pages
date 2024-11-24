@@ -14,12 +14,20 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "long strtol(const char *restrict " s ,
-.BI "            char **_Nullable restrict " endptr ", int " base );
-.BI "long long strtoll(const char *restrict " s ,
-.BI "            char **_Nullable restrict " endptr ", int " base );
 .fi
+.P
+.SY long\~strtol(
+.BI const\~char\~*restrict\~ s ,
+.br
+.BI char\~**_Nullable\~restrict\~ endptr ,
+.BI int\~ base );
+.YS .
+.SY long\~long\~strtoll(
+.BI const\~char\~*restrict\~ s ,
+.br
+.BI char\~**_Nullable\~restrict\~ endptr ,
+.BI int\~ base );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

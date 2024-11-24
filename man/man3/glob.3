@@ -13,12 +13,19 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <glob.h>
-.P
-.BI "int glob(const char *restrict " pattern ", int " flags ,
-.BI "         typeof(int (const char *" epath ", int " eerrno ")) *" errfunc ,
-.BI "         glob_t *restrict " pglob );
-.BI "void globfree(glob_t *" pglob );
 .fi
+.P
+.SY int\~glob(
+.BI const\~char\~*restrict\~ pattern ,
+.BI int\~ flags ,
+.br
+.BI typeof(int\~(const\~char\~* epath ,\~int\~ eerrno ))\~* errfunc ,
+.br
+.BI glob_t\~*restrict\~ pglob );
+.YS
+.SY void\~globfree(
+.BI glob_t\~* pglob );
+.YS
 .SH DESCRIPTION
 The
 .BR glob ()

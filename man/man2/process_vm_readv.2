@@ -17,20 +17,30 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/uio.h>
-.P
-.BI "ssize_t process_vm_readv(pid_t " pid ,
-.BI "                       const struct iovec *" local_iov ,
-.BI "                       unsigned long " liovcnt ,
-.BI "                       const struct iovec *" remote_iov ,
-.BI "                       unsigned long " riovcnt ,
-.BI "                       unsigned long " flags ");"
-.BI "ssize_t process_vm_writev(pid_t " pid ,
-.BI "                       const struct iovec *" local_iov ,
-.BI "                       unsigned long " liovcnt ,
-.BI "                       const struct iovec *" remote_iov ,
-.BI "                       unsigned long " riovcnt ,
-.BI "                       unsigned long " flags ");"
 .fi
+.P
+.SY ssize_t\~process_vm_readv(
+.BI pid_t\~ pid ,
+.br
+.BI const\~struct\~iovec\~* local_iov ,
+.BI unsigned\~long\~ liovcnt ,
+.br
+.BI const\~struct\~iovec\~* remote_iov ,
+.BI unsigned\~long\~ riovcnt ,
+.br
+.BI unsigned\~long\~ flags );
+.YS .
+.SY ssize_t\~process_vm_writev(
+.BI pid_t\~ pid ,
+.br
+.BI const\~struct\~iovec\~* local_iov ,
+.BI unsigned\~long\~ liovcnt ,
+.br
+.BI const\~struct\~iovec\~* remote_iov ,
+.BI unsigned\~long\~ riovcnt ,
+.br
+.BI unsigned\~long\~ flags );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

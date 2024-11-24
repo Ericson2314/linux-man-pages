@@ -15,16 +15,29 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B [[deprecated]]
-.BI "int prctl(PR_SET_SECCOMP, long " mode ", ...);"
-.P
-.B [[deprecated]]
-.B int prctl(PR_SET_SECCOMP, SECCOMP_MODE_STRICT);
-.B [[deprecated]]
-.B int prctl(PR_SET_SECCOMP, SECCOMP_MODE_FILTER,
-.BI "          struct sock_fprog *" filter );
 .fi
+.P
+.B [[deprecated]]
+.br
+.SY int\~prctl(
+.B PR_SET_SECCOMP,
+.BI long\~ mode ,
+.B ...);
+.YS
+.P
+.B [[deprecated]]
+.br
+.SY int\~prctl(
+.B PR_SET_SECCOMP,
+.B SECCOMP_MODE_STRICT);
+.YS
+.B [[deprecated]]
+.br
+.SY int\~prctl(
+.B PR_SET_SECCOMP,
+.B SECCOMP_MODE_FILTER,
+.BI struct\~sock_fprog\~* filter );
+.YS
 .SH DESCRIPTION
 Set the secure computing (seccomp) mode for the calling thread,
 to limit the available system calls.

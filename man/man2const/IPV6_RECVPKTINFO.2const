@@ -14,10 +14,15 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_RECVPKTINFO,
-.BI "               const\~int\~*" enable ,\~sizeof(int));
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_RECVPKTINFO,
+.BI const\~int\~* enable ,
+.B sizeof(int));
+.YS
 .SH DESCRIPTION
 Set delivery of the
 .B IPV6_PKTINFO

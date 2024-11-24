@@ -12,12 +12,18 @@ Real-time library
 .SH SYNOPSIS
 .nf
 .B  #include <time.h>
-.P
-.BI "int timer_gettime(timer_t " timerid ", struct itimerspec *" curr_value );
-.BI "int timer_settime(timer_t " timerid ", int " flags ,
-.BI "                  const struct itimerspec *restrict " new_value ,
-.BI "                  struct itimerspec *_Nullable restrict " old_value );
 .fi
+.P
+.SY int\~timer_gettime(
+.BI timer_t\~ timerid ,
+.BI struct\~itimerspec\~* curr_value );
+.YS
+.SY int\~timer_settime(
+.BI timer_t\~ timerid ,
+.BI int\~ flags ,
+.BI const\~struct\~itimerspec\~*restrict\~ new_value ,
+.BI struct\~itimerspec\~*_Nullable\~restrict\~ old_value );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

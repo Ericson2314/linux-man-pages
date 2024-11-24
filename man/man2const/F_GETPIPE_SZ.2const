@@ -15,10 +15,17 @@ Standard C library
 .nf
 .B #define _GNU_SOURCE
 .B #include <fcntl.h>
-.P
-.BI "int fcntl(int " fd ", F_SETPIPE_SZ, int " arg );
-.BI "int fcntl(int " fd ", F_GETPIPE_SZ);"
 .fi
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_SETPIPE_SZ,
+.BI int\~ arg );
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_GETPIPE_SZ);
+.YS
 .SH DESCRIPTION
 .TP
 .B F_SETPIPE_SZ

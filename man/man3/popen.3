@@ -13,10 +13,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BI "FILE *popen(const char *" command ", const char *" type );
-.BI "int pclose(FILE *" stream );
 .fi
+.P
+.SY FILE\~*popen(
+.BI const\~char\~* command ,
+.BI const\~char\~* type );
+.YS
+.SY int\~pclose(
+.BI FILE\~* stream );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

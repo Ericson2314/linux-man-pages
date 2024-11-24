@@ -13,9 +13,11 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <syslog.h>
-.P
-.BI "int setlogmask(int " mask );
 .fi
+.P
+.SY int\~setlogmask(
+.BI int\~ mask );
+.YS
 .SH DESCRIPTION
 A process has a log priority mask that determines which calls to
 .BR syslog (3)

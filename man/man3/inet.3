@@ -16,20 +16,35 @@ Standard C library
 .B #include <sys/socket.h>
 .B #include <netinet/in.h>
 .B #include <arpa/inet.h>
-.P
-.BI "int inet_aton(const char *" cp ", struct in_addr *" inp );
-.P
-.BI "in_addr_t inet_addr(const char *" cp );
-.BI "in_addr_t inet_network(const char *" cp );
-.P
-.BI "[[deprecated]] char *inet_ntoa(struct in_addr " in );
-.P
-.BI "[[deprecated]] struct in_addr inet_makeaddr(in_addr_t " net ,
-.BI "                                            in_addr_t " host );
-.P
-.BI "[[deprecated]] in_addr_t inet_lnaof(struct in_addr " in );
-.BI "[[deprecated]] in_addr_t inet_netof(struct in_addr " in );
 .fi
+.P
+.SY int\~inet_aton(
+.BI const\~char\~* cp ,
+.BI struct\~in_addr\~* inp );
+.YS
+.P
+.SY in_addr_t\~inet_addr(
+.BI const\~char\~* cp );
+.YS
+.SY in_addr_t\~inet_network(
+.BI const\~char\~* cp );
+.YS
+.P
+.SY [[deprecated]]\~char\~*inet_ntoa(
+.BI struct\~in_addr\~ in );
+.YS
+.P
+.SY [[deprecated]]\~struct\~in_addr\~inet_makeaddr(
+.BI in_addr_t\~ net ,
+.BI in_addr_t\~ host );
+.YS
+.P
+.SY [[deprecated]]\~in_addr_t\~inet_lnaof(
+.BI struct\~in_addr\~ in );
+.YS
+.SY [[deprecated]]\~in_addr_t\~inet_netof(
+.BI struct\~in_addr\~ in );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -12,9 +12,13 @@ discovering the owner of a user namespace
 .nf
 .BR "#include <linux/nsfs.h>" "  /* Definition of " NS_GET_OWNER_UID " */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", NS_GET_OWNER_UID, uid_t *" uid );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B NS_GET_OWNER_UID,
+.BI uid_t\~* uid );
+.YS
 .SH DESCRIPTION
 The
 .B NS_GET_OWNER_UID

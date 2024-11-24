@@ -14,10 +14,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <langinfo.h>
-.P
-.BI "char *nl_langinfo(nl_item " item );
-.BI "char *nl_langinfo_l(nl_item " item ", locale_t " locale );
 .fi
+.P
+.SY char\~*nl_langinfo(
+.BI nl_item\~ item );
+.YS
+.SY char\~*nl_langinfo_l(
+.BI nl_item\~ item ,
+.BI locale_t\~ locale );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

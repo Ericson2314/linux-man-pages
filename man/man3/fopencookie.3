@@ -14,10 +14,13 @@ Standard C library
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #define _FILE_OFFSET_BITS 64
 .B #include <stdio.h>
-.P
-.BI "FILE *fopencookie(void *restrict " cookie ", const char *restrict " mode ,
-.BI "                  cookie_io_functions_t " io_funcs );
 .fi
+.P
+.SY FILE\~*fopencookie(
+.BI void\~*restrict\~ cookie ,
+.BI const\~char\~*restrict\~ mode ,
+.BI cookie_io_functions_t\~ io_funcs );
+.YS
 .SH DESCRIPTION
 The
 .BR fopencookie ()

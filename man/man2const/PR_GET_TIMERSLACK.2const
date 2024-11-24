@@ -15,9 +15,11 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_GET_TIMERSLACK);
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_TIMERSLACK);
+.YS
 .SH DESCRIPTION
 Return
 the "current" timer slack value of the calling thread.

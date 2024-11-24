@@ -15,20 +15,34 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <ftw.h>
+.fi
 .P
-.BI "int nftw(const char *" dirpath ,
-.BI "        typeof(int (const char *" fpath ", const struct stat *" sb,
-.BI "                    int " typeflag ", struct FTW *" ftwbuf ))
-.BI "            *" fn,
-.BI "        int " nopenfd ", int " flags );
+.SY int\~nftw(
+.BI const\~char\~* dirpath ,
+.br
+.BI typeof(int\~(const\~char\~* fpath ,\~const\~struct\~stat\~* sb,
+.br
+.BI \~\~\~\~\~\~\~\~\~\~\~\~int\~ typeflag ,\~struct\~FTW\~* ftwbuf ))
+.br
+.BI \~\~\~\~* fn,
+.br
+.BI int\~ nopenfd ,
+.BI int\~ flags );
+.YS .
 .P
 .B [[deprecated]]
-.BI "int ftw(const char *" dirpath ,
-.BI "        typeof(int (const char *" fpath ", const struct stat *" sb ,
-.BI "                    int " typeflag ))
-.BI "            *" fn,
-.BI "        int " nopenfd );
-.fi
+.br
+.SY int\~ftw(
+.BI const\~char\~* dirpath ,
+.br
+.BI typeof(int\~(const\~char\~* fpath ,\~const\~struct\~stat\~* sb ,
+.br
+.BI \~\~\~\~\~\~\~\~\~\~\~\~int\~ typeflag ))
+.br
+.BI \~\~\~\~* fn,
+.br
+.BI int\~ nopenfd );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

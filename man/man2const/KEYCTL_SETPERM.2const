@@ -17,10 +17,14 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_keyctl, KEYCTL_SETPERM, key_serial_t " key ,
-.BI "             key_perm_t " perms );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_keyctl,
+.B KEYCTL_SETPERM,
+.BI key_serial_t\~ key ,
+.BI key_perm_t\~ perms );
+.YS
 .SH DESCRIPTION
 Change the permissions of the key with the ID provided in the
 .I key

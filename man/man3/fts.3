@@ -16,19 +16,35 @@ Standard C library
 .B #include <sys/types.h>
 .B #include <sys/stat.h>
 .B #include <fts.h>
-.P
-.BI "FTS *fts_open(char *const *" path_argv ", int " options ,
-.B  "              typeof(int (const FTSENT **, const FTSENT **))"
-.BI "                  *_Nullable " compar );
-.P
-.BI "FTSENT *fts_read(FTS *" ftsp );
-.P
-.BI "FTSENT *fts_children(FTS *" ftsp ", int " instr );
-.P
-.BI "int fts_set(FTS *" ftsp ", FTSENT *" f ", int " instr );
-.P
-.BI "int fts_close(FTS *" ftsp );
 .fi
+.P
+.SY FTS\~*fts_open(
+.BI char\~*const\~* path_argv ,
+.BI int\~ options ,
+.br
+.B typeof(int\~(const\~FTSENT\~**,\~const\~FTSENT\~**))
+.br
+.BI \~\~\~\~*_Nullable\~ compar );
+.YS .
+.P
+.SY FTSENT\~*fts_read(
+.BI FTS\~* ftsp );
+.YS .
+.P
+.SY FTSENT\~*fts_children(
+.BI FTS\~* ftsp ,
+.BI int\~ instr );
+.YS .
+.P
+.SY int\~fts_set(
+.BI FTS\~* ftsp ,
+.BI FTSENT\~* f ,
+.BI int\~ instr );
+.YS .
+.P
+.SY int\~fts_close(
+.BI FTS\~* ftsp );
+.YS
 .SH DESCRIPTION
 The
 fts functions are provided for traversing

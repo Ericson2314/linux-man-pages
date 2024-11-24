@@ -13,11 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sched.h>
-.P
-.BI "int sched_setscheduler(pid_t " pid ", int " policy ,
-.BI "                       const struct sched_param *" param );
-.BI "int sched_getscheduler(pid_t " pid );
 .fi
+.P
+.SY int\~sched_setscheduler(
+.BI pid_t\~ pid ,
+.BI int\~ policy ,
+.BI const\~struct\~sched_param\~* param );
+.YS
+.SY int\~sched_getscheduler(
+.BI pid_t\~ pid );
+.YS
 .SH DESCRIPTION
 The
 .BR sched_setscheduler ()

@@ -14,13 +14,23 @@ Math library
 .SH SYNOPSIS
 .nf
 .B #include <math.h>
-.P
-.BI "int fpclassify(" x );
-.BI "int isfinite(" x );
-.BI "int isnormal(" x );
-.BI "int isnan(" x );
-.BI "int isinf(" x );
 .fi
+.P
+.SY int\~fpclassify(
+.IB x );
+.YS
+.SY int\~isfinite(
+.IB x );
+.YS
+.SY int\~isnormal(
+.IB x );
+.YS
+.SY int\~isnan(
+.IB x );
+.YS
+.SY int\~isinf(
+.IB x );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

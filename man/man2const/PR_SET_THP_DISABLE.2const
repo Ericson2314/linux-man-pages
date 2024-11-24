@@ -15,10 +15,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_THP_DISABLE, long " thp_disable ", unsigned long " flags ,
-.B "          0L, 0L);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_THP_DISABLE,
+.BI long\~ thp_disable ,
+.BI unsigned\~long\~ flags ,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Set the state of the "THP disable" flags for the calling thread.
 If

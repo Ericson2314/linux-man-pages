@@ -18,11 +18,21 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " TIOC*XCL " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", TIOCEXCL);"
-.BI "int ioctl(int " fd ", TIOCGEXCL, int *" argp );
-.BI "int ioctl(int " fd ", TIOCNXCL);"
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCEXCL);
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCGEXCL,
+.BI int\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCNXCL);
+.YS
 .SH DESCRIPTION
 .TP
 .B TIOCEXCL

@@ -16,9 +16,12 @@ Standard C library
 .BR "#include <sys/syscall.h>" "       /* Definition of " SYS_* " constants */"
 .BR "#include <linux/userfaultfd.h>" " /* Definition of " UFFD_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_userfaultfd, int " flags );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_userfaultfd,
+.BI int\~ flags );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

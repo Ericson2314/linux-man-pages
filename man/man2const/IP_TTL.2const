@@ -14,12 +14,24 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_TTL,
-.BI "               const\~int\~*" ttl ,\~sizeof(int));
-.BI int\~getsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_TTL,
-.BI "               int\~*" ttl ,\~sizeof(int));
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_TTL,
+.br
+.BI const\~int\~* ttl ,
+.B sizeof(int));
+.YS
+.SY int\~getsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_TTL,
+.br
+.BI int\~* ttl ,
+.B sizeof(int));
+.YS
 .SH DESCRIPTION
 Set or retrieve the current time-to-live field that is used in every packet
 sent from this socket.

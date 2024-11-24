@@ -12,11 +12,15 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "void pthread_cleanup_push_defer_np(typeof(void (void *)) *" routine ,
-.BI "                                   void *" arg );
-.BI "void pthread_cleanup_pop_restore_np(int " execute );
 .fi
+.P
+.SY void\~pthread_cleanup_push_defer_np(
+.BI typeof(void\~(void\~*))\~* routine ,
+.BI void\~* arg );
+.YS
+.SY void\~pthread_cleanup_pop_restore_np(
+.BI int\~ execute );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

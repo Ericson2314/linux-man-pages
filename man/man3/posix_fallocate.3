@@ -13,9 +13,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <fcntl.h>
-.P
-.BI "int posix_fallocate(int " fd ", off_t " offset ", off_t " size );
 .fi
+.P
+.SY int\~posix_fallocate(
+.BI int\~ fd ,
+.BI off_t\~ offset ,
+.BI off_t\~ size );
+.YS
 .P
 .ad l
 .RS -4

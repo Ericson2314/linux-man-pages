@@ -13,9 +13,12 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "int on_exit(typeof(void (int, void *)) *" function ", void *" arg );
 .fi
+.P
+.SY int\~on_exit(
+.BI typeof(void\~(int,\~void\~*))\~* function ,
+.BI void\~* arg );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

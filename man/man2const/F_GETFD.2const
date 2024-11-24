@@ -14,10 +14,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <fcntl.h>
-.P
-.BI "int fcntl(int " fd ", F_GETFD);"
-.BI "int fcntl(int " fd ", F_SETFD, int " arg );
 .fi
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_GETFD);
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_SETFD,
+.BI int\~ arg );
+.YS
 .SH DESCRIPTION
 These operations manipulate the flags associated with
 a file descriptor.

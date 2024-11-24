@@ -13,18 +13,35 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <netdb.h>
-.P
-.B [[deprecated]]
-.BI "int rexec(char **restrict " ahost ", int " inport ,
-.BI "          const char *restrict " user ", const char *restrict " passwd ,
-.BI "          const char *restrict " cmd ", int *restrict " fd2p );
-.P
-.B [[deprecated]]
-.BI "int rexec_af(char **restrict " ahost ", int " inport ,
-.BI "          const char *restrict " user ", const char *restrict " passwd ,
-.BI "          const char *restrict " cmd ", int *restrict " fd2p ,
-.BI "          sa_family_t " af  );
 .fi
+.P
+.B [[deprecated]]
+.br
+.SY int\~rexec(
+.BI char\~**restrict\~ ahost ,
+.BI int\~ inport ,
+.br
+.BI const\~char\~*restrict\~ user ,
+.BI const\~char\~*restrict\~ passwd ,
+.br
+.BI const\~char\~*restrict\~ cmd ,
+.BI int\~*restrict\~ fd2p );
+.YS .
+.P
+.B [[deprecated]]
+.br
+.SY int\~rexec_af(
+.BI char\~**restrict\~ ahost ,
+.BI int\~ inport ,
+.br
+.BI const\~char\~*restrict\~ user ,
+.BI const\~char\~*restrict\~ passwd ,
+.br
+.BI const\~char\~*restrict\~ cmd ,
+.BI int\~*restrict\~ fd2p ,
+.br
+.BI sa_family_t\~ af );
+.YS
 .P
 .BR rexec (),
 .BR rexec_af ():

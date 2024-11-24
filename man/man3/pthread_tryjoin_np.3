@@ -14,11 +14,17 @@ POSIX threads library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <pthread.h>
-.P
-.BI "int pthread_tryjoin_np(pthread_t " thread ", void **" retval );
-.BI "int pthread_timedjoin_np(pthread_t " thread ", void **" retval ,
-.BI "                         const struct timespec *" abstime );
 .fi
+.P
+.SY int\~pthread_tryjoin_np(
+.BI pthread_t\~ thread ,
+.BI void\~** retval );
+.YS .
+.SY int\~pthread_timedjoin_np(
+.BI pthread_t\~ thread ,
+.BI void\~** retval ,
+.BI const\~struct\~timespec\~* abstime );
+.YS
 .SH DESCRIPTION
 These functions operate in the same way as
 .BR pthread_join (3),

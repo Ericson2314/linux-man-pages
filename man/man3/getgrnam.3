@@ -14,20 +14,37 @@ Standard C library
 .nf
 .B #include <sys/types.h>
 .B #include <grp.h>
-.P
-.BI "struct group *getgrnam(const char *" name );
-.BI "struct group *getgrgid(gid_t " gid );
-.P
-.BR int\~getgrnam_r( size_t\~size;
-.BI "               const char *restrict " name \
-", struct group *restrict " grp ,
-.BI "               char " buf "[restrict " size "], size_t " size ,
-.BI "               struct group **restrict " result );
-.BR int\~getgrgid_r( size_t\~size;
-.BI "               gid_t " gid ", struct group *restrict " grp ,
-.BI "               char " buf "[restrict " size "], size_t " size ,
-.BI "               struct group **restrict " result );
 .fi
+.P
+.SY struct\~group\~*getgrnam(
+.BI const\~char\~* name );
+.YS
+.SY struct\~group\~*getgrgid(
+.BI gid_t\~ gid );
+.YS
+.P
+.SY int\~getgrnam_r(
+size_t\~size;
+.br
+.BI const\~char\~*restrict\~ name ,
+.BI struct\~group\~*restrict\~ grp ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~group\~**restrict\~ result );
+.YS
+.SY int\~getgrgid_r(
+size_t\~size;
+.br
+.BI gid_t\~ gid ,
+.BI struct\~group\~*restrict\~ grp ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~group\~**restrict\~ result );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

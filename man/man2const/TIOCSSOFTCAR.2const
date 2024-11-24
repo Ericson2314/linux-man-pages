@@ -17,10 +17,18 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " TIOC*SOFTCAR " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", TIOCGSOFTCAR, int *" argp );
-.BI "int ioctl(int " fd ", TIOCSSOFTCAR, const int *" argp );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCGSOFTCAR,
+.BI int\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCSSOFTCAR,
+.BI const\~int\~* argp );
+.YS
 .SH DESCRIPTION
 .TP
 .B TIOCGSOFTCAR

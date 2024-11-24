@@ -13,10 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <time.h>
-.P
-.BI "int timespec_get(struct timespec *" res ", int " base );
-.BI "int timespec_getres(struct timespec *" tp ", int " base );
 .fi
+.P
+.SY int\~timespec_get(
+.BI struct\~timespec\~* res ,
+.BI int\~ base );
+.YS .
+.SY int\~timespec_getres(
+.BI struct\~timespec\~* tp ,
+.BI int\~ base );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

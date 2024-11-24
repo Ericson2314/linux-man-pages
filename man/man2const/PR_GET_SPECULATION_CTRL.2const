@@ -16,9 +16,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_GET_SPECULATION_CTRL, long " misfeature ", 0L, 0L, 0L);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_SPECULATION_CTRL,
+.BI long\~ misfeature ,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Return
 the state of the speculation misfeature specified in

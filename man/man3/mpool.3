@@ -14,22 +14,46 @@ Standard C library
 .nf
 .B #include <db.h>
 .B #include <mpool.h>
-.P
-.BI "MPOOL *mpool_open(DBT *" key ", int " fd ", pgno_t " pagesize \
-", pgno_t " maxcache );
-.P
-.BI "void mpool_filter(MPOOL *" mp ,
-.BI "                  typeof(void (void *, pgno_t, void *)) *" pgin ,
-.BI "                  typeof(void (void *, pgno_t, void *)) *" pgout ,
-.BI "                  void *" pgcookie );
-.P
-.BI "void *mpool_new(MPOOL *" mp ", pgno_t *" pgnoaddr );
-.BI "void *mpool_get(MPOOL *" mp ", pgno_t " pgno ", unsigned int " flags );
-.BI "int mpool_put(MPOOL *" mp ", void *" pgaddr ", unsigned int " flags );
-.P
-.BI "int mpool_sync(MPOOL *" mp );
-.BI "int mpool_close(MPOOL *" mp );
 .fi
+.P
+.SY MPOOL\~*mpool_open(
+.BI DBT\~* key ,
+.BI int\~ fd ,
+.BI pgno_t\~ pagesize ,
+.BI pgno_t\~ maxcache );
+.YS .
+.P
+.SY void\~mpool_filter(
+.BI MPOOL\~* mp ,
+.br
+.BI typeof(void\~(void\~*,\~pgno_t,\~void\~*))\~* pgin ,
+.br
+.BI typeof(void\~(void\~*,\~pgno_t,\~void\~*))\~* pgout ,
+.br
+.BI void\~* pgcookie );
+.YS .
+.P
+.SY void\~*mpool_new(
+.BI MPOOL\~* mp ,
+.BI pgno_t\~* pgnoaddr );
+.YS .
+.SY void\~*mpool_get(
+.BI MPOOL\~* mp ,
+.BI pgno_t\~ pgno ,
+.BI unsigned\~int\~ flags );
+.YS .
+.SY int\~mpool_put(
+.BI MPOOL\~* mp ,
+.BI void\~* pgaddr ,
+.BI unsigned\~int\~ flags );
+.YS
+.P
+.SY int\~mpool_sync(
+.BI MPOOL\~* mp );
+.YS
+.SY int\~mpool_close(
+.BI MPOOL\~* mp );
+.YS
 .SH DESCRIPTION
 .IR "Note well" :
 This page documents interfaces provided up until glibc 2.1.

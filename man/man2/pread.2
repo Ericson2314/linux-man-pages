@@ -12,14 +12,24 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BR ssize_t\~pread( size_t\~count;
-.BI "              int " fd ", void " buf [ count "], size_t " count ,
-.BI "              off_t " offset );
-.BR ssize_t\~pwrite( size_t\~count;
-.BI "              int " fd ", const void " buf [ count "], size_t " count ,
-.BI "              off_t " offset );
 .fi
+.P
+.SY ssize_t\~pread(
+size_t\~count;
+.br
+.BI int\~ fd ,
+.BI void\~ buf [ count ],
+.BI size_t\~ count ,
+.BI off_t\~ offset );
+.YS .
+.SY ssize_t\~pwrite(
+size_t\~count;
+.br
+.BI int\~ fd ,
+.BI const\~void\~ buf [ count ],
+.BI size_t\~ count ,
+.BI off_t\~ offset );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

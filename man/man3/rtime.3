@@ -13,10 +13,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B "#include <rpc/auth_des.h>"
-.P
-.BI "int rtime(struct sockaddr_in *" addrp ", struct rpc_timeval *" timep ,
-.BI "          struct rpc_timeval *" timeout );
 .fi
+.P
+.SY int\~rtime(
+.BI struct\~sockaddr_in\~* addrp ,
+.BI struct\~rpc_timeval\~* timep ,
+.BI struct\~rpc_timeval\~* timeout );
+.YS
 .SH DESCRIPTION
 This function uses the Time Server Protocol as described in
 RFC\ 868 to obtain the time from a remote machine.

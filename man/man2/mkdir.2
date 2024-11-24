@@ -15,14 +15,23 @@ Standard C library
 .nf
 .B #include <sys/stat.h>
 .\" .B #include <unistd.h>
+.fi
 .P
-.BI "int mkdir(const char *" path ", mode_t " mode );
+.SY int\~mkdir(
+.BI const\~char\~* path ,
+.BI mode_t\~ mode );
+.YS .
 .P
+.nf
 .BR "#include <fcntl.h>           " "/* Definition of AT_* constants */"
 .B #include <sys/stat.h>
-.P
-.BI "int mkdirat(int " dirfd ", const char *" path ", mode_t " mode );
 .fi
+.P
+.SY int\~mkdirat(
+.BI int\~ dirfd ,
+.BI const\~char\~* path ,
+.BI mode_t\~ mode );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -15,9 +15,13 @@ Standard C library
 .BR "#include <linux/futex.h>" "  /* Definition of " FUTEX_* " constants */"
 .BR "#include <sys/syscall.h>" "  /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_futex, uint32_t *" uaddr ", FUTEX_UNLOCK_PI);"
 .fi
+.P
+.SY long\~syscall(
+.B SYS_futex,
+.BI uint32_t\~* uaddr ,
+.B FUTEX_UNLOCK_PI);
+.YS
 .SH DESCRIPTION
 This operation wakes the top priority waiter that is waiting in
 .BR FUTEX_LOCK_PI (2const)

@@ -28,10 +28,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "long fpathconf(int " fd ", int " name );
-.BI "long pathconf(const char *" path ", int " name );
 .fi
+.P
+.SY long\~fpathconf(
+.BI int\~ fd ,
+.BI int\~ name );
+.YS .
+.SY long\~pathconf(
+.BI const\~char\~* path ,
+.BI int\~ name );
+.YS
 .SH DESCRIPTION
 .BR fpathconf ()
 gets a value for the configuration option

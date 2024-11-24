@@ -13,10 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BI "int fseeko(FILE *" stream ", off_t " offset ", int " whence );
-.BI "off_t ftello(FILE *" stream );
 .fi
+.P
+.SY int\~fseeko(
+.BI FILE\~* stream ,
+.BI off_t\~ offset ,
+.BI int\~ whence );
+.YS
+.SY off_t\~ftello(
+.BI FILE\~* stream );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

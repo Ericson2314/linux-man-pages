@@ -15,10 +15,12 @@ Standard C library
 .B #include <stdio.h>
 .B #include <sys/types.h>
 .B #include <pwd.h>
-.P
-.BI "int putpwent(const struct passwd *restrict " p \
-", FILE *restrict " stream );
 .fi
+.P
+.SY int\~putpwent(
+.BI const\~struct\~passwd\~*restrict\~ p ,
+.BI FILE\~*restrict\~ stream );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

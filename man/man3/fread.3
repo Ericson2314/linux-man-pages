@@ -14,16 +14,30 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BR size_t\~fread( size_t\~size,\~size_t\~n;
-.BI "             void " ptr "[restrict " size " * " n ],
-.BI "             size_t " size ", size_t " n ,
-.BI "             FILE *restrict " stream );
-.BR size_t\~fwrite( size_t\~size,\~size_t\~n;
-.BI "             const void " ptr "[restrict " size " * " n ],
-.BI "             size_t " size ", size_t " n ,
-.BI "             FILE *restrict " stream );
 .fi
+.P
+.SY size_t\~fread(
+size_t\~size,
+size_t\~n;
+.br
+.BI void\~ ptr [restrict\~ size \~*\~ n ],
+.br
+.BI size_t\~ size ,
+.BI size_t\~ n ,
+.br
+.BI FILE\~*restrict\~ stream );
+.YS .
+.SY size_t\~fwrite(
+size_t\~size,
+size_t\~n;
+.br
+.BI const\~void\~ ptr [restrict\~ size \~*\~ n ],
+.br
+.BI size_t\~ size ,
+.BI size_t\~ n ,
+.br
+.BI FILE\~*restrict\~ stream );
+.YS
 .SH DESCRIPTION
 The function
 .BR fread ()

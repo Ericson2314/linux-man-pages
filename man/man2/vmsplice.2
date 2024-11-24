@@ -14,10 +14,14 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <fcntl.h>
-.P
-.BI "ssize_t vmsplice(int " fd ", const struct iovec *" iov ,
-.BI "                 size_t " nr_segs ", unsigned int " flags );
 .fi
+.P
+.SY ssize_t\~vmsplice(
+.BI int\~ fd ,
+.BI const\~struct\~iovec\~* iov ,
+.BI size_t\~ nr_segs ,
+.BI unsigned\~int\~ flags );
+.YS
 .\" Return type was long before glibc 2.7
 .SH DESCRIPTION
 .\" Linus: vmsplice() system call to basically do a "write to

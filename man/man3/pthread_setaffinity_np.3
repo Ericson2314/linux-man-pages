@@ -14,12 +14,18 @@ POSIX threads library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <pthread.h>
-.P
-.BI "int pthread_setaffinity_np(pthread_t " thread ", size_t " cpusetsize ,
-.BI "                           const cpu_set_t *" cpuset );
-.BI "int pthread_getaffinity_np(pthread_t " thread ", size_t " cpusetsize ,
-.BI "                           cpu_set_t *" cpuset );
 .fi
+.P
+.SY int\~pthread_setaffinity_np(
+.BI pthread_t\~ thread ,
+.BI size_t\~ cpusetsize ,
+.BI const\~cpu_set_t\~* cpuset );
+.YS .
+.SY int\~pthread_getaffinity_np(
+.BI pthread_t\~ thread ,
+.BI size_t\~ cpusetsize ,
+.BI cpu_set_t\~* cpuset );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_setaffinity_np ()

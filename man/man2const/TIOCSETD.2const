@@ -17,10 +17,18 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " TIOC*ETD " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", TIOCGETD, int *" argp );
-.BI "int ioctl(int " fd ", TIOCSETD, const int *" argp );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCGETD,
+.BI int\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCSETD,
+.BI const\~int\~* argp );
+.YS
 .SH DESCRIPTION
 .TP
 .B TIOCGETD

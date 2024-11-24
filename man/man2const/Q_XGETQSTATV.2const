@@ -17,17 +17,32 @@ Standard C library
 .nf
 .BR "#include <xfs/xqm.h>" "      /* See quotactl(2) */"
 .B #include <sys/quota.h>
+.fi
 .P
-.BI "int\~quotactl(QCMD(Q_XGETQSTATV, " type "), const\~char\~*_Nullable\~" special ", 0,"
-.BI "             caddr_t\~" addr );
+.SY int\~quotactl(
+.BI QCMD(Q_XGETQSTATV,\~ type ),
+.BI const\~char\~*_Nullable\~ special ,
+.br
+.B 0,
+.BI caddr_t\~ addr );
+.YS .
 .P
+.nf
 .BR "#include <xfs/xqm.h>" "      /* See quotactl_fd(2) */"
 .BR "#include <sys/syscall.h>" "  /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
+.fi
 .P
-.BI "int\~syscall(SYS_quotactl_fd, int\~" fd ", QCMD(Q_XGETQSTATV, " type "), 0,"
-.BI "            struct\~fs_quota_statv\~*" addr );
+.SY int\~syscall(
+.B SYS_quotactl_fd,
+.BI int\~ fd ,
+.BI QCMD(Q_XGETQSTATV,\~ type ),
+.br
+.B 0,
+.BI struct\~fs_quota_statv\~* addr );
+.YS
 .P
+.nf
 .BR "#include <xfs/xqm.h>" "      /* See quotactl_fd(2) */"
 .fi
 .P

@@ -15,13 +15,23 @@ Standard C library
 .BR "#include <signal.h>" "           /* Definition of " SIG* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "[[deprecated]] int syscall(SYS_tkill, pid_t " tid ", int " sig );
-.P
-.B #include <signal.h>
-.P
-.BI "int tgkill(pid_t " tgid ", pid_t " tid ", int " sig );
 .fi
+.P
+.SY [[deprecated]]\~int\~syscall(
+.B SYS_tkill,
+.BI pid_t\~ tid ,
+.BI int\~ sig );
+.YS
+.P
+.nf
+.B #include <signal.h>
+.fi
+.P
+.SY int\~tgkill(
+.BI pid_t\~ tgid ,
+.BI pid_t\~ tid ,
+.BI int\~ sig );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

@@ -13,13 +13,17 @@ Real-time library
 .RI ( librt ,\~ \-lrt )
 .SH SYNOPSIS
 .nf
-.P
 .B "#include <aio.h>"
-.P
-.BR int\~aio_suspend( int\~n;
-.BI "                const struct aiocb *const " aiocb_list [ n "], int " n ,
-.BI "                const struct timespec *restrict " timeout );
 .fi
+.P
+.SY int\~aio_suspend(
+int\~n;
+.br
+.BI const\~struct\~aiocb\~*const\~ aiocb_list [ n ],
+.BI int\~ n ,
+.br
+.BI const\~struct\~timespec\~*restrict\~ timeout );
+.YS
 .SH DESCRIPTION
 The
 .BR aio_suspend ()

@@ -15,11 +15,15 @@ Standard C library
 .nf
 .BR "#include <linux/landlock.h>" "  /* Definition of " LANDLOCK_* " constants */"
 .BR "#include <sys/syscall.h>" "     /* Definition of " SYS_* " constants */"
-.P
-.BI "int syscall(SYS_landlock_add_rule, int " ruleset_fd ,
-.BI "            enum landlock_rule_type " rule_type ,
-.BI "            const void *" rule_attr ", uint32_t " flags );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_landlock_add_rule,
+.BI int\~ ruleset_fd ,
+.BI enum\~landlock_rule_type\~ rule_type ,
+.BI const\~void\~* rule_attr ,
+.BI uint32_t\~ flags );
+.YS
 .SH DESCRIPTION
 A Landlock rule describes an action on an object
 which the process intends to perform.

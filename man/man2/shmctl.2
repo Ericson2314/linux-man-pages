@@ -15,9 +15,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/shm.h>
-.P
-.BI "int shmctl(int " shmid ", int " op ", struct shmid_ds *" buf );
 .fi
+.P
+.SY int\~shmctl(
+.BI int\~ shmid ,
+.BI int\~ op ,
+.BI struct\~shmid_ds\~* buf );
+.YS
 .SH DESCRIPTION
 .BR shmctl ()
 performs the control operation specified by

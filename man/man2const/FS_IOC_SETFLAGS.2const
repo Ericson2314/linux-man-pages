@@ -13,10 +13,18 @@ ioctl() operations for inode flags
 .nf
 .BR "#include <linux/fs.h>" "  /* Definition of " FS_* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", FS_IOC_GETFLAGS, int *" attr );
-.BI "int ioctl(int " fd ", FS_IOC_SETFLAGS, const int *" attr );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B FS_IOC_GETFLAGS,
+.BI int\~* attr );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B FS_IOC_SETFLAGS,
+.BI const\~int\~* attr );
+.YS
 .SH DESCRIPTION
 Various Linux filesystems support the notion of
 .IR "inode flags" \[em]attributes

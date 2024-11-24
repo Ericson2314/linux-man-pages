@@ -16,12 +16,28 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <fcntl.h>
-.P
-.BI "int fcntl(int " fd ", F_GET_RW_HINT, uint64_t *" arg );
-.BI "int fcntl(int " fd ", F_SET_RW_HINT, uint64_t *" arg );
-.BI "int fcntl(int " fd ", F_GET_FILE_RW_HINT, uint64_t *" arg );
-.BI "int fcntl(int " fd ", F_GET_FILE_RW_HINT, uint64_t *" arg );
 .fi
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_GET_RW_HINT,
+.BI uint64_t\~* arg );
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_SET_RW_HINT,
+.BI uint64_t\~* arg );
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_GET_FILE_RW_HINT,
+.BI uint64_t\~* arg );
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_GET_FILE_RW_HINT,
+.BI uint64_t\~* arg );
+.YS
 .SH DESCRIPTION
 Write lifetime hints can be used to inform the kernel about the relative
 expected lifetime of writes on a given inode or

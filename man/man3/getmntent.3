@@ -15,26 +15,47 @@ Standard C library
 .nf
 .B #include <stdio.h>
 .B #include <mntent.h>
+.fi
 .P
-.BI "FILE *setmntent(const char *" path ", const char *" type );
+.SY FILE\~*setmntent(
+.BI const\~char\~* path ,
+.BI const\~char\~* type );
+.YS .
 .P
-.BI "struct mntent *getmntent(FILE *" stream );
+.SY struct\~mntent\~*getmntent(
+.BI FILE\~* stream );
+.YS .
 .P
-.BI "int addmntent(FILE *restrict " stream ,
-.BI "              const struct mntent *restrict " mnt );
+.SY int\~addmntent(
+.BI FILE\~*restrict\~ stream ,
+.br
+.BI const\~struct\~mntent\~*restrict\~ mnt );
+.YS .
 .P
-.BI "int endmntent(FILE *" streamp );
+.SY int\~endmntent(
+.BI FILE\~* streamp );
+.YS .
 .P
-.BI "char *hasmntopt(const struct mntent *" mnt ", const char *" opt );
+.SY char\~*hasmntopt(
+.BI const\~struct\~mntent\~* mnt ,
+.BI const\~char\~* opt );
+.YS .
 .P
+.nf
 /* GNU extension */
 .B #include <mntent.h>
-.P
-.BR struct\~mntent\~*getmntent_r( int\~size;
-.BI "              FILE *restrict " streamp ,
-.BI "              struct mntent *restrict " mntbuf ,
-.BI "              char " buf "[restrict " size "], int " size );
 .fi
+.P
+.SY struct\~mntent\~*getmntent_r(
+int\~size;
+.br
+.BI FILE\~*restrict\~ streamp ,
+.br
+.BI struct\~mntent\~*restrict\~ mntbuf ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI int\~ size );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

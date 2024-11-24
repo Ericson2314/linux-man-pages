@@ -14,12 +14,18 @@ Standard C library
 .nf
 .BR "#include <linux/userfaultfd.h>" "  /* Definition of " UFFD* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", UFFDIO_RWPROTECT, struct uffdio_rwprotect *" argp );
-.P
-.B #include <linux/userfaultfd.h>
-.P
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B UFFDIO_RWPROTECT,
+.BI struct\~uffdio_rwprotect\~* argp );
+.YS
+.P
+.nf
+.B #include <linux/userfaultfd.h>
+.fi
+.P
 .EX
 .B struct uffdio_rwprotect {
 .BR "    struct uffdio_range  range;" "  /* Range to change RWP on */"

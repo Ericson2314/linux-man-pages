@@ -18,56 +18,114 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <netdb.h>
-.P
-.BI "void sethostent(int " stayopen );
-.B void endhostent(void);
-.P
-.B [[deprecated]] extern int h_errno;
-.P
-.BI "[[deprecated]] struct hostent *gethostbyname(const char *" name );
-.BR [[deprecated]]\~struct\~hostent\~*gethostbyaddr( socklen_t\~size;
-.BI "                                             const void " addr [ size ],
-.BI "                                             socklen_t " size ", int " type );
-.P
-.BI "[[deprecated]] void herror(const char *" s );
-.BI "[[deprecated]] const char *hstrerror(int " err );
-.P
-/* System V/POSIX extension */
-.B struct hostent *gethostent(void);
-.P
-/* GNU extensions */
-.B [[deprecated]]
-.BI "struct hostent *gethostbyname2(const char *" name ", int " af );
-.P
-.BR int\~gethostent_r( size_t\~bufsize;
-.BI "                 struct hostent *restrict " ret ,
-.BI "                 char " buf "[restrict " bufsize "], size_t " bufsize ,
-.BI "                 struct hostent **restrict " result ,
-.BI "                 int *restrict " h_errnop );
-.P
-.B [[deprecated]]
-.BR int\~gethostbyaddr_r( socklen_t\~size,\~size_t\~bufsize;
-.BI "                 const void " addr "[restrict " size "], socklen_t " size ,
-.BI "                 int " type ,
-.BI "                 struct hostent *restrict " ret ,
-.BI "                 char " buf "[restrict " bufsize "], size_t " bufsize ,
-.BI "                 struct hostent **restrict " result ,
-.BI "                 int *restrict " h_errnop );
-.B [[deprecated]]
-.BR int\~gethostbyname_r( size_t\~bufsize;
-.BI "                 const char *restrict " name ,
-.BI "                 struct hostent *restrict " ret ,
-.BI "                 char " buf "[restrict " bufsize "], size_t " bufsize ,
-.BI "                 struct hostent **restrict " result ,
-.BI "                 int *restrict " h_errnop );
-.B [[deprecated]]
-.BR int\~gethostbyname2_r( size_t\~bufsize;
-.BI "                 const char *restrict " name ", int " af,
-.BI "                 struct hostent *restrict " ret ,
-.BI "                 char " buf "[restrict " bufsize "], size_t " bufsize ,
-.BI "                 struct hostent **restrict " result ,
-.BI "                 int *restrict " h_errnop );
 .fi
+.P
+.SY void\~sethostent(
+.BI int\~ stayopen );
+.YS
+.SY void\~endhostent(
+.B void);
+.YS
+.P
+.B [[deprecated]]\~extern\~int\~h_errno;
+.P
+.SY [[deprecated]]\~struct\~hostent\~*gethostbyname(
+.BI const\~char\~* name );
+.YS
+.SY [[deprecated]]\~struct\~hostent\~*gethostbyaddr(
+socklen_t\~size;
+.br
+.BI const\~void\~ addr [ size ],
+.BI socklen_t\~ size ,
+.BI int\~ type );
+.YS
+.P
+.SY [[deprecated]]\~void\~herror(
+.BI const\~char\~* s );
+.YS
+.SY [[deprecated]]\~const\~char\~*hstrerror(
+.BI int\~ err );
+.YS
+.P
+.nf
+/* System V/POSIX extension */
+.fi
+.SY struct\~hostent\~*gethostent(
+.B void);
+.YS
+.P
+.nf
+/* GNU extensions */
+.fi
+.B [[deprecated]]
+.br
+.SY struct\~hostent\~*gethostbyname2(
+.BI const\~char\~* name ,
+.BI int\~ af );
+.YS
+.P
+.SY int\~gethostent_r(
+size_t\~bufsize;
+.br
+.BI struct\~hostent\~*restrict\~ ret ,
+.br
+.BI char\~ buf [restrict\~ bufsize ],
+.BI size_t\~ bufsize ,
+.br
+.BI struct\~hostent\~**restrict\~ result ,
+.BI int\~*restrict\~ h_errnop );
+.YS .
+.P
+.B [[deprecated]]
+.br
+.SY int\~gethostbyaddr_r(
+socklen_t\~size,
+size_t\~bufsize;
+.br
+.BI const\~void\~ addr [restrict\~ size ],
+.BI socklen_t\~ size ,
+.br
+.BI int\~ type ,
+.br
+.BI struct\~hostent\~*restrict\~ ret ,
+.br
+.BI char\~ buf [restrict\~ bufsize ],
+.BI size_t\~ bufsize ,
+.br
+.BI struct\~hostent\~**restrict\~ result ,
+.BI int\~*restrict\~ h_errnop );
+.YS .
+.B [[deprecated]]
+.br
+.SY int\~gethostbyname_r(
+size_t\~bufsize;
+.br
+.BI const\~char\~*restrict\~ name ,
+.br
+.BI struct\~hostent\~*restrict\~ ret ,
+.br
+.BI char\~ buf [restrict\~ bufsize ],
+.BI size_t\~ bufsize ,
+.br
+.BI struct\~hostent\~**restrict\~ result ,
+.BI int\~*restrict\~ h_errnop );
+.YS .
+.B [[deprecated]]
+.br
+.SY int\~gethostbyname2_r(
+size_t\~bufsize;
+.br
+.BI const\~char\~*restrict\~ name ,
+.BI int\~ af,
+.br
+.BI struct\~hostent\~*restrict\~ ret ,
+.br
+.BI char\~ buf [restrict\~ bufsize ],
+.BI size_t\~ bufsize ,
+.br
+.BI struct\~hostent\~**restrict\~ result ,
+.BI int\~*restrict\~ h_errnop );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -14,9 +14,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_MDWE, unsigned long " mask ", 0L, 0L, 0L);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_MDWE,
+.BI unsigned\~long\~ mask ,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Set the calling process' Memory-Deny-Write-Execute protection mask.
 Once protection bits are set,

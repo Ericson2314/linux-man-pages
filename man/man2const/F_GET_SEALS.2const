@@ -14,10 +14,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <fcntl.h>
-.P
-.BI "int fcntl(int " fd ", F_ADD_SEALS, int " arg );
-.BI "int fcntl(int " fd ", F_GET_SEALS);"
 .fi
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_ADD_SEALS,
+.BI int\~ arg );
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_GET_SEALS);
+.YS
 .SH DESCRIPTION
 File seals limit the set of allowed operations on a given file.
 For each seal that is set on a file,

@@ -16,10 +16,18 @@ Standard C library
 .nf
 .BR "#include <linux/fs.h>" "  /* Definition of " FICLONE* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " dest_fd ", FICLONERANGE, struct file_clone_range *" arg );
-.BI "int ioctl(int " dest_fd ", FICLONE, int " src_fd );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ dest_fd ,
+.B FICLONERANGE,
+.BI struct\~file_clone_range\~* arg );
+.YS
+.SY int\~ioctl(
+.BI int\~ dest_fd ,
+.B FICLONE,
+.BI int\~ src_fd );
+.YS
 .SH DESCRIPTION
 If a filesystem supports files sharing physical storage between multiple
 files ("reflink"), this

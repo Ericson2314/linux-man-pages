@@ -12,17 +12,32 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/socket.h>
-.P
-.BR ssize_t\~send( size_t\~size;
-.BI "               int " sockfd ", const void " buf [ size "], size_t " size \
-", int " flags );
-.BR ssize_t\~sendto( size_t\~size;
-.BI "               int " sockfd ", const void " buf [ size "], size_t " size \
-", int " flags ,
-.BI "               const struct sockaddr *" dest_addr ", socklen_t " addrlen );
-.BI "ssize_t sendmsg(int " sockfd ", const struct msghdr *" msg \
-", int " flags );
 .fi
+.P
+.SY ssize_t\~send(
+size_t\~size;
+.br
+.BI int\~ sockfd ,
+.BI const\~void\~ buf [ size ],
+.BI size_t\~ size ,
+.BI int\~ flags );
+.YS .
+.SY ssize_t\~sendto(
+size_t\~size;
+.br
+.BI int\~ sockfd ,
+.BI const\~void\~ buf [ size ],
+.BI size_t\~ size ,
+.BI int\~ flags ,
+.br
+.BI const\~struct\~sockaddr\~* dest_addr ,
+.BI socklen_t\~ addrlen );
+.YS .
+.SY ssize_t\~sendmsg(
+.BI int\~ sockfd ,
+.BI const\~struct\~msghdr\~* msg ,
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 The system calls
 .BR send (),

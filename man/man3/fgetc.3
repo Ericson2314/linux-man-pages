@@ -13,12 +13,19 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BI "int fgetc(FILE *" stream );
-.B "int getchar(void);"
-.P
-.BI "int ungetc(int " c ", FILE *" stream );
 .fi
+.P
+.SY int\~fgetc(
+.BI FILE\~* stream );
+.YS
+.SY int\~getchar(
+.B void);
+.YS
+.P
+.SY int\~ungetc(
+.BI int\~ c ,
+.BI FILE\~* stream );
+.YS
 .SH DESCRIPTION
 .BR fgetc ()
 reads the next character from

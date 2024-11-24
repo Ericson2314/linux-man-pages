@@ -15,14 +15,24 @@ Standard C library
 .BR "#include <linux/module.h>" "    /* Definition of " MODULE_* " constants */"
 .BR "#include <sys/syscall.h>" "     /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BR int\~syscall( unsigned\~long\~size;
-.B  "            SYS_init_module,"
-.BI "            void " module_image [ size "], unsigned long " size ,
-.BI "            const char *" param_values );
-.BI "int syscall(SYS_finit_module, int " fd ,
-.BI "            const char *" param_values ", int " flags );
 .fi
+.P
+.SY int\~syscall(
+unsigned\~long\~size;
+.br
+.B SYS_init_module,
+.BI void\~ module_image [ size ],
+.BI unsigned\~long\~ size ,
+.br
+.BI const\~char\~* param_values );
+.YS
+.SY int\~syscall(
+.B SYS_finit_module,
+.BI int\~ fd ,
+.br
+.BI const\~char\~* param_values ,
+.BI int\~ flags );
+.YS
 .P
 .IR Note :
 glibc provides no wrappers for these system calls,

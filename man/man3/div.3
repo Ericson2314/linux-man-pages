@@ -14,15 +14,29 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "div_t div(int " numerator ", int " denominator );
-.BI "ldiv_t ldiv(long " numerator ", long " denominator );
-.BI "lldiv_t lldiv(long long " numerator ", long long " denominator );
-.P
-.B #include <inttypes.h>
-.P
-.BI "imaxdiv_t imaxdiv(intmax_t " numerator ", intmax_t " denominator );
 .fi
+.P
+.SY div_t\~div(
+.BI int\~ numerator ,
+.BI int\~ denominator );
+.YS .
+.SY ldiv_t\~ldiv(
+.BI long\~ numerator ,
+.BI long\~ denominator );
+.YS .
+.SY lldiv_t\~lldiv(
+.BI long\~long\~ numerator ,
+.BI long\~long\~ denominator );
+.YS .
+.P
+.nf
+.B #include <inttypes.h>
+.fi
+.P
+.SY imaxdiv_t\~imaxdiv(
+.BI intmax_t\~ numerator ,
+.BI intmax_t\~ denominator );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

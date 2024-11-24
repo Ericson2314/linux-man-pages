@@ -13,10 +13,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B "#include <unistd.h>"
-.P
-.BI "pid_t tcgetpgrp(int " fd );
-.BI "int tcsetpgrp(int " fd ", pid_t " pgrp );
 .fi
+.P
+.SY pid_t\~tcgetpgrp(
+.BI int\~ fd );
+.YS
+.SY int\~tcsetpgrp(
+.BI int\~ fd ,
+.BI pid_t\~ pgrp );
+.YS
 .SH DESCRIPTION
 The function
 .BR tcgetpgrp ()

@@ -72,10 +72,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/ptrace.h>
-.P
-.BI "long ptrace(enum __ptrace_request " op ", pid_t " pid ,
-.BI "            void *" addr ", void *" data );
 .fi
+.P
+.SY long\~ptrace(
+.BI enum\~__ptrace_request\~ op ,
+.BI pid_t\~ pid ,
+.BI void\~* addr ,
+.BI void\~* data );
+.YS
 .SH DESCRIPTION
 The
 .BR ptrace ()

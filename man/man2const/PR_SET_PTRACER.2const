@@ -15,9 +15,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_PTRACER, long " pid );
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_PTRACER,
+.BI long\~ pid );
+.YS
 .SH DESCRIPTION
 This is meaningful only when the Yama LSM is enabled and in mode 1
 ("restricted ptrace", visible via

@@ -13,12 +13,18 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <inttypes.h>
-.P
-.BI "intmax_t strtoimax(const char *restrict " nptr ", char **restrict " endptr ,
-.BI "                   int " base );
-.BI "uintmax_t strtoumax(const char *restrict " nptr ", char **restrict " endptr ,
-.BI "                   int " base );
 .fi
+.P
+.SY intmax_t\~strtoimax(
+.BI const\~char\~*restrict\~ nptr ,
+.BI char\~**restrict\~ endptr ,
+.BI int\~ base );
+.YS .
+.SY uintmax_t\~strtoumax(
+.BI const\~char\~*restrict\~ nptr ,
+.BI char\~**restrict\~ endptr ,
+.BI int\~ base );
+.YS
 .SH DESCRIPTION
 These functions are just like
 .BR strtol (3)

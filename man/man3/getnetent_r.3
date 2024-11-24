@@ -13,26 +13,47 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <netdb.h>
-.P
-.BR int\~getnetent_r( size_t\~size;
-.BI "                struct netent *restrict " result_buf ,
-.BI "                char " buf "[restrict " size "], size_t " size ,
-.BI "                struct netent **restrict " result ,
-.BI "                int *restrict " h_errnop );
-.BR int\~getnetbyname_r( size_t\~size;
-.BI "                const char *restrict " name ,
-.BI "                struct netent *restrict " result_buf ,
-.BI "                char " buf "[restrict " size "], size_t " size ,
-.BI "                struct netent **restrict " result ,
-.BI "                int *restrict " h_errnop );
-.BR int\~getnetbyaddr_r( size_t\~size;
-.BI "                uint32_t " net ", int " type ,
-.BI "                struct netent *restrict " result_buf ,
-.BI "                char " buf "[restrict " size "], size_t " size ,
-.BI "                struct netent **restrict " result ,
-.BI "                int *restrict " h_errnop );
-.P
 .fi
+.P
+.SY int\~getnetent_r(
+size_t\~size;
+.br
+.BI struct\~netent\~*restrict\~ result_buf ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~netent\~**restrict\~ result ,
+.BI int\~*restrict\~ h_errnop );
+.YS .
+.SY int\~getnetbyname_r(
+size_t\~size;
+.br
+.BI const\~char\~*restrict\~ name ,
+.br
+.BI struct\~netent\~*restrict\~ result_buf ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~netent\~**restrict\~ result ,
+.BI int\~*restrict\~ h_errnop );
+.YS .
+.SY int\~getnetbyaddr_r(
+size_t\~size;
+.br
+.BI uint32_t\~ net ,
+.BI int\~ type ,
+.br
+.BI struct\~netent\~*restrict\~ result_buf ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~netent\~**restrict\~ result ,
+.BI int\~*restrict\~ h_errnop );
+.YS
+.P
 .RS -4
 Feature Test Macro Requirements for glibc (see
 .BR feature_test_macros (7)):

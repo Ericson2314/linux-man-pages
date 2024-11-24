@@ -17,9 +17,13 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_keyctl, KEYCTL_INVALIDATE, key_serial_t " key );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_keyctl,
+.B KEYCTL_INVALIDATE,
+.BI key_serial_t\~ key );
+.YS
 .SH DESCRIPTION
 Mark a key as invalid.
 .P

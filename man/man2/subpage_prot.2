@@ -13,10 +13,14 @@ Standard C library
 .nf
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_subpage_prot, unsigned long " addr ", unsigned long " size ,
-.BI "            uint32_t *" map );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_subpage_prot,
+.BI unsigned\~long\~ addr ,
+.BI unsigned\~long\~ size ,
+.BI uint32_t\~* map );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

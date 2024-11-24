@@ -17,13 +17,22 @@ management of thread-specific data
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "int pthread_key_create(pthread_key_t *" key ,
-.BI "                       typeof(void (void *)) *" destr_function ;
-.BI "int pthread_key_delete(pthread_key_t " key );
-.BI "int pthread_setspecific(pthread_key_t " key ", const void *" pointer );
-.BI "void * pthread_getspecific(pthread_key_t " key );
 .fi
+.P
+.SY int\~pthread_key_create(
+.BI pthread_key_t\~* key ,
+.BI typeof(void\~(void\~*))\~* destr_function );
+.YS .
+.SY int\~pthread_key_delete(
+.BI pthread_key_t\~ key );
+.YS .
+.SY int\~pthread_setspecific(
+.BI pthread_key_t\~ key ,
+.BI const\~void\~* pointer );
+.YS
+.SY void\~*pthread_getspecific(
+.BI pthread_key_t\~ key );
+.YS
 .
 .
 .SH DESCRIPTION

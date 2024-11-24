@@ -15,9 +15,13 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_CAP_AMBIENT, long " op ", ...);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_CAP_AMBIENT,
+.BI long\~ op ,
+.B ...);
+.YS
 .SH DESCRIPTION
 Reads or changes the ambient capability set of the calling thread,
 according to the value of

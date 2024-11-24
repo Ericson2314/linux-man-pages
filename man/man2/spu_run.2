@@ -14,10 +14,14 @@ Standard C library
 .BR "#include <sys/spu.h>" "          /* Definition of " SPU_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_spu_run, int " fd ", uint32_t *" npc \
-", uint32_t *" event );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_spu_run,
+.BI int\~ fd ,
+.BI uint32_t\~* npc ,
+.BI uint32_t\~* event );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

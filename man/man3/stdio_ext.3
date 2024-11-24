@@ -16,18 +16,39 @@ Standard C library
 .nf
 .B #include <stdio.h>
 .B #include <stdio_ext.h>
-.P
-.BI "size_t __fbufsize(FILE *" stream );
-.BI "size_t __fpending(FILE *" stream );
-.BI "int __flbf(FILE *" stream );
-.BI "int __freadable(FILE *" stream );
-.BI "int __fwritable(FILE *" stream );
-.BI "int __freading(FILE *" stream );
-.BI "int __fwriting(FILE *" stream );
-.BI "int __fsetlocking(FILE *" stream ", int " type );
-.B "void _flushlbf(void);"
-.BI "void __fpurge(FILE *" stream );
 .fi
+.P
+.SY size_t\~__fbufsize(
+.BI FILE\~* stream );
+.YS
+.SY size_t\~__fpending(
+.BI FILE\~* stream );
+.YS
+.SY int\~__flbf(
+.BI FILE\~* stream );
+.YS
+.SY int\~__freadable(
+.BI FILE\~* stream );
+.YS
+.SY int\~__fwritable(
+.BI FILE\~* stream );
+.YS
+.SY int\~__freading(
+.BI FILE\~* stream );
+.YS
+.SY int\~__fwriting(
+.BI FILE\~* stream );
+.YS
+.SY int\~__fsetlocking(
+.BI FILE\~* stream ,
+.BI int\~ type );
+.YS
+.SY void\~_flushlbf(
+.B void);
+.YS
+.SY void\~__fpurge(
+.BI FILE\~* stream );
+.YS
 .SH DESCRIPTION
 Solaris introduced routines to allow portable access to the
 internals of the

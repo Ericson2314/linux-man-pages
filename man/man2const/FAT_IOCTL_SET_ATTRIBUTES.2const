@@ -16,10 +16,18 @@ Standard C library
 .BR "#include <linux/msdos_fs.h>" "  /* Definition of " FAT_* " and"
 .RB "                                " ATTR_* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", FAT_IOCTL_GET_ATTRIBUTES, uint32_t *" attr );
-.BI "int ioctl(int " fd ", FAT_IOCTL_SET_ATTRIBUTES, uint32_t *" attr );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B FAT_IOCTL_GET_ATTRIBUTES,
+.BI uint32_t\~* attr );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B FAT_IOCTL_SET_ATTRIBUTES,
+.BI uint32_t\~* attr );
+.YS
 .SH DESCRIPTION
 Files and directories in the FAT filesystem possess an attribute bit mask that
 can be read with

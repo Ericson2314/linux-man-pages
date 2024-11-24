@@ -14,11 +14,17 @@ Standard C library
 .BR "#include <sys/mman.h>" "    /* Definition of " MAP_* " and " PROT_* " constants */"
 .BR "#include <sys/syscall.h>" " /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "void *syscall(SYS_mmap2, unsigned long " addr ", unsigned long " length ,
-.BI "              unsigned long " prot ", unsigned long " flags ,
-.BI "              unsigned long " fd ", unsigned long " pgoffset );
 .fi
+.P
+.SY void\~*syscall(
+.B SYS_mmap2,
+.BI unsigned\~long\~ addr ,
+.BI unsigned\~long\~ length ,
+.BI unsigned\~long\~ prot ,
+.BI unsigned\~long\~ flags ,
+.BI unsigned\~long\~ fd ,
+.BI unsigned\~long\~ pgoffset );
+.YS
 .SH DESCRIPTION
 This is probably not the system call that you are interested in;
 instead, see

@@ -13,10 +13,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .BR #include\~<string.h> "  // see memory.h(3head)"
-.P
-.BR int\~memcmp( size_t\~n;
-.BI "           const void " s1 [ n "], const void " s2 [ n "], size_t " n );
 .fi
+.P
+.SY int\~memcmp(
+size_t\~n;
+.br
+.BI const\~void\~ s1 [ n ],
+.BI const\~void\~ s2 [ n ],
+.BI size_t\~ n );
+.YS
 .SH DESCRIPTION
 The
 .BR memcmp ()

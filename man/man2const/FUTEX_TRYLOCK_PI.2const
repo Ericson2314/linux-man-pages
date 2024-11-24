@@ -15,9 +15,13 @@ Standard C library
 .BR "#include <linux/futex.h>" "  /* Definition of " FUTEX_* " constants */"
 .BR "#include <sys/syscall.h>" "  /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_futex, uint32_t *" uaddr ", FUTEX_TRYLOCK_PI);"
 .fi
+.P
+.SY long\~syscall(
+.B SYS_futex,
+.BI uint32_t\~* uaddr ,
+.B FUTEX_TRYLOCK_PI);
+.YS
 .SH DESCRIPTION
 This operation tries to acquire the lock at
 .IR uaddr .

@@ -18,14 +18,22 @@ Password hashing library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "char *crypt(const char *" key ", const char *" salt );
-.P
-.B #include <crypt.h>
-.P
-.BI "char *crypt_r(const char *" key ", const char *" salt ,
-.BI "              struct crypt_data *restrict " data );
 .fi
+.P
+.SY char\~*crypt(
+.BI const\~char\~* key ,
+.BI const\~char\~* salt );
+.YS .
+.P
+.nf
+.B #include <crypt.h>
+.fi
+.P
+.SY char\~*crypt_r(
+.BI const\~char\~* key ,
+.BI const\~char\~* salt ,
+.BI struct\~crypt_data\~*restrict\~ data );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

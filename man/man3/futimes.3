@@ -13,10 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/time.h>
-.P
-.BI "int futimes(int " fd ", const struct timeval " tv [2]);
-.BI "int lutimes(const char *" path ", const struct timeval " tv [2]);
 .fi
+.P
+.SY int\~futimes(
+.BI int\~ fd ,
+.BI const\~struct\~timeval\~ tv [2]);
+.YS
+.SY int\~lutimes(
+.BI const\~char\~* path ,
+.BI const\~struct\~timeval\~ tv [2]);
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

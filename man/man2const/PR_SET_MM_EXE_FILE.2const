@@ -16,9 +16,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_MM, PR_SET_MM_EXE_FILE, long " fd ", 0L, 0L);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_MM,
+.B PR_SET_MM_EXE_FILE,
+.BI long\~ fd ,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Supersede the
 .IR /proc/ pid /exe

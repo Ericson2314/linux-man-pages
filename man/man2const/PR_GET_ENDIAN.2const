@@ -15,9 +15,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_GET_ENDIAN, int *" endianness );
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_ENDIAN,
+.BI int\~* endianness );
+.YS
 .SH DESCRIPTION
 Return the endianness of the calling process,
 in the location pointed to by

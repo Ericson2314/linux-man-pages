@@ -15,9 +15,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_FPEMU, long " fpemu );
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_FPEMU,
+.BI long\~ fpemu );
+.YS
 .SH DESCRIPTION
 Set floating-point emulation control bits to
 .IR fpemu .

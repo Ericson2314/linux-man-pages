@@ -14,12 +14,16 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <link.h>
-.P
-.B int dl_iterate_phdr(
-.BI "         typeof(int (struct dl_phdr_info *" info ", size_t " size ", void *" data ))
-.BI "             *" callback ,
-.BI "         void *" data );
 .fi
+.P
+.SY int\~dl_iterate_phdr(
+.BI typeof(int\~(struct\~dl_phdr_info\~* info ,\~size_t\~ size ,
+.BI \~\~\~\~\~\~\~\~\~\~\~\~void\~* data ))
+.br
+.BI \~\~\~\~* callback ,
+.br
+.BI void\~* data );
+.YS
 .SH DESCRIPTION
 The
 .BR dl_iterate_phdr ()

@@ -14,11 +14,15 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_UNBLOCK_SOURCE,
-.BI "               const\~struct\~ip_mreq_source\~*" src ,
-.B "               sizeof(struct\~ip_mreq_source));"
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_UNBLOCK_SOURCE,
+.BI const\~struct\~ip_mreq_source\~* src ,
+.B sizeof(struct\~ip_mreq_source));
+.YS
 .SH DESCRIPTION
 Unblock previously blocked multicast source.
 .P

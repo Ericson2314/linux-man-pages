@@ -14,10 +14,12 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <grp.h>
-.P
-.BI "int putgrent(const struct group *restrict " grp \
-", FILE *restrict " stream );
 .fi
+.P
+.SY int\~putgrent(
+.BI const\~struct\~group\~*restrict\~ grp ,
+.BI FILE\~*restrict\~ stream );
+.YS
 .SH DESCRIPTION
 The
 .BR putgrent ()

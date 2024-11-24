@@ -13,9 +13,13 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <semaphore.h>
-.P
-.BI "int sem_init(sem_t *" sem ", int " pshared ", unsigned int " value );
 .fi
+.P
+.SY int\~sem_init(
+.BI sem_t\~* sem ,
+.BI int\~ pshared ,
+.BI unsigned\~int\~ value );
+.YS
 .SH DESCRIPTION
 .BR sem_init ()
 initializes the unnamed semaphore at the address pointed to by

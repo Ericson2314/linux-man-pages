@@ -13,14 +13,27 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BI "int fputc(int " c ", FILE *" stream );
-.BI "int putc(int " c ", FILE *" stream );
-.BI "int putchar(int " c );
-.P
-.BI "int fputs(const char *restrict " s ", FILE *restrict " stream );
-.BI "int puts(const char *" s );
 .fi
+.P
+.SY int\~fputc(
+.BI int\~ c ,
+.BI FILE\~* stream );
+.YS .
+.SY int\~putc(
+.BI int\~ c ,
+.BI FILE\~* stream );
+.YS .
+.SY int\~putchar(
+.BI int\~ c );
+.YS .
+.P
+.SY int\~fputs(
+.BI const\~char\~*restrict\~ s ,
+.BI FILE\~*restrict\~ stream );
+.YS .
+.SY int\~puts(
+.BI const\~char\~* s );
+.YS
 .SH DESCRIPTION
 .BR fputc ()
 writes the character

@@ -17,10 +17,14 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_keyctl, KEYCTL_SET_TIMEOUT, key_serial_t " key \
-", time_t " t );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_keyctl,
+.B KEYCTL_SET_TIMEOUT,
+.BI key_serial_t\~ key ,
+.BI time_t\~ t );
+.YS
 .SH DESCRIPTION
 Set a timeout on a key.
 .P

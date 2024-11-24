@@ -14,10 +14,18 @@ Standard C library
 .BR "#include <asm/prctl.h>" "        /* Definition of " ARCH_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_arch_prctl, int " op ", unsigned long " addr );
-.BI "int syscall(SYS_arch_prctl, int " op ", unsigned long *" addr );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_arch_prctl,
+.BI int\~ op ,
+.BI unsigned\~long\~ addr );
+.YS
+.SY int\~syscall(
+.B SYS_arch_prctl,
+.BI int\~ op ,
+.BI unsigned\~long\~* addr );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

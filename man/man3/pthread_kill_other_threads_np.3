@@ -12,9 +12,11 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.B void pthread_kill_other_threads_np(void);
 .fi
+.P
+.SY void\~pthread_kill_other_threads_np(
+.B void);
+.YS
 .SH DESCRIPTION
 .BR pthread_kill_other_threads_np ()
 has an effect only in the LinuxThreads threading implementation.

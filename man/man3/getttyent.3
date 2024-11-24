@@ -13,13 +13,21 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B "#include <ttyent.h>"
-.P
-.B "struct ttyent *getttyent(void);"
-.BI "struct ttyent *getttynam(const char *" name );
-.P
-.B "int setttyent(void);"
-.B "int endttyent(void);"
 .fi
+.P
+.SY struct\~ttyent\~*getttyent(
+.B void);
+.YS
+.SY struct\~ttyent\~*getttynam(
+.BI const\~char\~* name );
+.YS
+.P
+.SY int\~setttyent(
+.B void);
+.YS
+.SY int\~endttyent(
+.B void);
+.YS
 .SH DESCRIPTION
 These functions provide an interface to the file
 .B _PATH_TTYS

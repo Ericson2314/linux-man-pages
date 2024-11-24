@@ -17,10 +17,20 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " TIOC*CLKTRMIOS " constants */"
 .B #include <sys/ioctl.h>
+.fi
 .P
-.BI "int ioctl(int " fd ", TIOCGLCKTRMIOS, struct termios *" argp );
-.BI "int ioctl(int " fd ", TIOCSLCKTRMIOS, const struct termios *" argp );
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCGLCKTRMIOS,
+.BI struct\~termios\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCSLCKTRMIOS,
+.BI const\~struct\~termios\~* argp );
+.YS
 .P
+.nf
 .B #include <asm/termbits.h>
 .P
 .B struct termios;

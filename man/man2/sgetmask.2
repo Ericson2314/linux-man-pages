@@ -13,10 +13,16 @@ Standard C library
 .nf
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.B [[deprecated]] long syscall(SYS_sgetmask, void);
-.BI "[[deprecated]] long syscall(SYS_ssetmask, long " newmask );
 .fi
+.P
+.SY [[deprecated]]\~long\~syscall(
+.B SYS_sgetmask,
+.B void);
+.YS
+.SY [[deprecated]]\~long\~syscall(
+.B SYS_ssetmask,
+.BI long\~ newmask );
+.YS
 .SH DESCRIPTION
 These system calls are obsolete.
 .IR "Do not use them" ;

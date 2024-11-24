@@ -14,10 +14,13 @@ Standard C library
 .nf
 .BR "#define _XOPEN_SOURCE" "       /* See feature_test_macros(7) */"
 .B #include <time.h>
-.P
-.BI "char *strptime(const char *restrict " s ", const char *restrict " format ,
-.BI "               struct tm *restrict " tm );
 .fi
+.P
+.SY char\~*strptime(
+.BI const\~char\~*restrict\~ s ,
+.BI const\~char\~*restrict\~ format ,
+.BI struct\~tm\~*restrict\~ tm );
+.YS
 .SH DESCRIPTION
 The
 .BR strptime ()

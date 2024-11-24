@@ -14,12 +14,16 @@ Standard C library
 .nf
 .BR "#include <linux/fcntl.h>" "      /* Definition of " AT_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int execveat(int " dirfd ", const char *" path ,
-.BI "             char *const _Nullable " argv [],
-.BI "             char *const _Nullable " envp [],
-.BI "             int " flags );
 .fi
+.P
+.SY int\~execveat(
+.BI int\~ dirfd ,
+.BI const\~char\~* path ,
+.br
+.BI char\~*const\~_Nullable\~ argv [],
+.BI char\~*const\~_Nullable\~ envp [],
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 .\" commit 51f39a1f0cea1cacf8c787f652f26dfee9611874
 The

@@ -9,12 +9,17 @@ query_module \- query the kernel for various bits pertaining to modules
 .SH SYNOPSIS
 .nf
 .B #include <linux/module.h>
-.P
-.BR [[deprecated]]\~int\~query_module( size_t\~bufsize;
-.BI "                                const char *" name ", int " which ,
-.BI "                                void " buf [ bufsize "], size_t " bufsize ,
-.BI "                                size_t *" ret );
 .fi
+.P
+.SY [[deprecated]]\~int\~query_module(
+size_t\~bufsize;
+.br
+.BI const\~char\~* name ,
+.BI int\~ which ,
+.BI void\~ buf [ bufsize ],
+.BI size_t\~ bufsize ,
+.BI size_t\~* ret );
+.YS
 .SH DESCRIPTION
 .IR Note :
 This system call is present only before Linux 2.6.

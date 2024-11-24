@@ -15,9 +15,11 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_GET_SECCOMP);
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_SECCOMP);
+.YS
 .SH DESCRIPTION
 Return the secure computing mode of the calling thread.
 .P

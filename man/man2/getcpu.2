@@ -13,9 +13,12 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <sched.h>
-.P
-.BI "int getcpu(unsigned int *_Nullable " cpu ", unsigned int *_Nullable " node );
 .fi
+.P
+.SY int\~getcpu(
+.BI unsigned\~int\~*_Nullable\~ cpu ,
+.BI unsigned\~int\~*_Nullable\~ node );
+.YS
 .SH DESCRIPTION
 The
 .BR getcpu ()

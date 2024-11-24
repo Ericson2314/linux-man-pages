@@ -21,9 +21,13 @@ ioctls for console terminal and virtual consoles
 .nf
 .BR "#include <linux/vt.h>" "  /* Definition of " VT_* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", unsigned long " op ", void *" argp );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.BI unsigned\~long\~ op ,
+.BI void\~* argp );
+.YS
 .SH DESCRIPTION
 The following Linux-specific
 .BR ioctl (2)

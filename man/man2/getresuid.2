@@ -14,10 +14,18 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <unistd.h>
-.P
-.BI "int getresuid(uid_t *" ruid ", uid_t *" euid ", uid_t *" suid );
-.BI "int getresgid(gid_t *" rgid ", gid_t *" egid ", gid_t *" sgid );
 .fi
+.P
+.SY int\~getresuid(
+.BI uid_t\~* ruid ,
+.BI uid_t\~* euid ,
+.BI uid_t\~* suid );
+.YS
+.SY int\~getresgid(
+.BI gid_t\~* rgid ,
+.BI gid_t\~* egid ,
+.BI gid_t\~* sgid );
+.YS
 .SH DESCRIPTION
 .BR getresuid ()
 returns the real UID, the effective UID, and the saved set-user-ID

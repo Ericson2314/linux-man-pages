@@ -34,11 +34,27 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <error.h>
+.fi
 .P
-.BI "void error(int " status ", int " errnum ", const char *" format ", ...);"
-.BI "void error_at_line(int " status ", int " errnum ", const char *" file ,
-.BI "                   unsigned int " line ", const char *" format ", ...);"
+.SY void\~error(
+.BI int\~ status ,
+.BI int\~ errnum ,
+.br
+.BI const\~char\~* format ,
+.B ...);
+.YS .
+.SY void\~error_at_line(
+.BI int\~ status ,
+.BI int\~ errnum ,
+.br
+.BI const\~char\~* file ,
+.BI unsigned\~int\~ line ,
+.br
+.BI const\~char\~* format ,
+.B ...);
+.YS
 .P
+.nf
 .BI "extern unsigned int " error_message_count ;
 .BI "extern int " error_one_per_line ;
 .P

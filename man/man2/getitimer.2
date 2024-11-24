@@ -15,11 +15,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/time.h>
-.P
-.BI "int getitimer(int " which ", struct itimerval *" curr_value );
-.BI "int setitimer(int " which ", const struct itimerval *restrict " new_value ,
-.BI "              struct itimerval *_Nullable restrict " old_value );
 .fi
+.P
+.SY int\~getitimer(
+.BI int\~ which ,
+.BI struct\~itimerval\~* curr_value );
+.YS
+.SY int\~setitimer(
+.BI int\~ which ,
+.BI const\~struct\~itimerval\~*restrict\~ new_value ,
+.BI struct\~itimerval\~*_Nullable\~restrict\~ old_value );
+.YS
 .SH DESCRIPTION
 These system calls provide access to interval timers, that is,
 timers that initially expire at some point in the future,

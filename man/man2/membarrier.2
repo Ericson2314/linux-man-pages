@@ -11,15 +11,18 @@ Standard C library
 .RI ( libc ,\~ \-lc )
 .SH SYNOPSIS
 .nf
-.P
 .BR "#include <linux/membarrier.h>" \
 " /* Definition of " MEMBARRIER_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_membarrier, int " cmd ", unsigned int " flags \
-", int " cpu_id );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_membarrier,
+.BI int\~ cmd ,
+.BI unsigned\~int\~ flags ,
+.BI int\~ cpu_id );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

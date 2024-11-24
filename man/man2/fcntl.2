@@ -18,9 +18,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <fcntl.h>
-.P
-.BI "int fcntl(int " fd ", int " op ", ...);"
 .fi
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.BI int\~ op ,
+.B ...);
+.YS
 .SH DESCRIPTION
 .BR fcntl ()
 performs one of the operations described below on the open file descriptor

@@ -13,14 +13,21 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <mcheck.h>
-.P
-.BI "int mcheck(typeof(void (enum mcheck_status " mstatus ")) *" f );
-.B  "int mcheck_pedantic("
-.BI "           typeof(void (enum mcheck_status " mstatus ")) *" f );
-.B void mcheck_check_all(void);
-.P
-.BI "enum mcheck_status mprobe(void *" ptr );
 .fi
+.P
+.SY int\~mcheck(
+.BI typeof(void\~(enum\~mcheck_status\~ mstatus ))\~* f );
+.YS .
+.SY int\~mcheck_pedantic(
+.BI typeof(void\~(enum\~mcheck_status\~ mstatus ))\~* f );
+.YS
+.SY void\~mcheck_check_all(
+.B void);
+.YS
+.P
+.SY enum\~mcheck_status\~mprobe(
+.BI void\~* ptr );
+.YS
 .SH DESCRIPTION
 The
 .BR mcheck ()

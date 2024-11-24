@@ -15,9 +15,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_TIMERSLACK, unsigned long " slack );
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_TIMERSLACK,
+.BI unsigned\~long\~ slack );
+.YS
 .SH DESCRIPTION
 Each thread has two associated timer slack values:
 a "default" value, and a "current" value.

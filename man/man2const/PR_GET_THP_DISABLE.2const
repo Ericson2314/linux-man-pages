@@ -15,9 +15,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_GET_THP_DISABLE, 0L, 0L, 0L, 0L);
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_THP_DISABLE,
+.B 0L,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Return a value whose bits indicate how THP-disable is configured
 for the calling thread.

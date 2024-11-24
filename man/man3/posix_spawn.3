@@ -12,18 +12,28 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <spawn.h>
-.P
-.BI "int posix_spawn(pid_t *restrict " pid ", const char *restrict " path ,
-.BI "                const posix_spawn_file_actions_t *restrict " file_actions ,
-.BI "                const posix_spawnattr_t *restrict " attrp ,
-.BI "                char *const " argv [restrict],
-.BI "                char *const " envp [restrict]);
-.BI "int posix_spawnp(pid_t *restrict " pid ", const char *restrict " file ,
-.BI "                const posix_spawn_file_actions_t *restrict " file_actions ,
-.BI "                const posix_spawnattr_t *restrict " attrp ,
-.BI "                char *const " argv [restrict],
-.BI "                char *const " envp [restrict]);
 .fi
+.P
+.SY int\~posix_spawn(
+.BI pid_t\~*restrict\~ pid ,
+.BI const\~char\~*restrict\~ path ,
+.br
+.BI const\~posix_spawn_file_actions_t\~*restrict\~ file_actions ,
+.BI const\~posix_spawnattr_t\~*restrict\~ attrp ,
+.br
+.BI char\~*const\~ argv [restrict],
+.BI char\~*const\~ envp [restrict]);
+.YS .
+.SY int\~posix_spawnp(
+.BI pid_t\~*restrict\~ pid ,
+.BI const\~char\~*restrict\~ file ,
+.br
+.BI const\~posix_spawn_file_actions_t\~*restrict\~ file_actions ,
+.BI const\~posix_spawnattr_t\~*restrict\~ attrp ,
+.br
+.BI char\~*const\~ argv [restrict],
+.BI char\~*const\~ envp [restrict]);
+.YS
 .SH DESCRIPTION
 The
 .BR posix_spawn ()

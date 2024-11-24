@@ -13,13 +13,21 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BI "FILE *open_memstream(char **" ptr ", size_t *" sizeloc );
-.P
-.B #include <wchar.h>
-.P
-.BI "FILE *open_wmemstream(wchar_t **" ptr ", size_t *" sizeloc );
 .fi
+.P
+.SY FILE\~*open_memstream(
+.BI char\~** ptr ,
+.BI size_t\~* sizeloc );
+.YS .
+.P
+.nf
+.B #include <wchar.h>
+.fi
+.P
+.SY FILE\~*open_wmemstream(
+.BI wchar_t\~** ptr ,
+.BI size_t\~* sizeloc );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

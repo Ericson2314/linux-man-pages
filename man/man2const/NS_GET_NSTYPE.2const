@@ -12,9 +12,12 @@ discovering the namespace type
 .nf
 .BR "#include <linux/nsfs.h>" "  /* Definition of " NS_GET_NSTYPE " */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", NS_GET_NSTYPE);"
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B NS_GET_NSTYPE);
+.YS
 .SH DESCRIPTION
 The
 .B NS_GET_NSTYPE

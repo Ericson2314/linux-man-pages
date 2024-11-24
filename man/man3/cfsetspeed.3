@@ -15,18 +15,33 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <termios.h>
+.fi
 .P
-.BI "speed_t cfgetispeed(const struct termios *" termios_p );
-.BI "speed_t cfgetospeed(const struct termios *" termios_p );
+.SY speed_t\~cfgetispeed(
+.BI const\~struct\~termios\~* termios_p );
+.YS .
+.SY speed_t\~cfgetospeed(
+.BI const\~struct\~termios\~* termios_p );
+.YS .
 .P
-.BI "int cfsetispeed(struct termios *" termios_p ", speed_t " speed );
-.BI "int cfsetospeed(struct termios *" termios_p ", speed_t " speed );
+.SY int\~cfsetispeed(
+.BI struct\~termios\~* termios_p ,
+.BI speed_t\~ speed );
+.YS .
+.SY int\~cfsetospeed(
+.BI struct\~termios\~* termios_p ,
+.BI speed_t\~ speed );
+.YS .
 .P
+.nf
 .BR #define\~_DEFAULT_SOURCE "  /* See feature_test_macros(7) */"
 .B #include <termios.h>
-.P
-.BI "int cfsetspeed(struct termios *" termios_p ", speed_t " speed );
 .fi
+.P
+.SY int\~cfsetspeed(
+.BI struct\~termios\~* termios_p ,
+.BI speed_t\~ speed );
+.YS
 .SH DESCRIPTION
 The baud rate functions are provided
 for getting and setting

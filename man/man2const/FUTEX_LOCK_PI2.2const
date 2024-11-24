@@ -15,10 +15,16 @@ Standard C library
 .BR "#include <linux/futex.h>" "  /* Definition of " FUTEX_* " constants */"
 .BR "#include <sys/syscall.h>" "  /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_futex, uint32_t *" uaddr ", FUTEX_LOCK_PI2, 0,"
-.BI "             const struct timespec *" timeout );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_futex,
+.BI uint32_t\~* uaddr ,
+.B FUTEX_LOCK_PI2,
+.B 0,
+.br
+.BI const\~struct\~timespec\~* timeout );
+.YS
 .SH DESCRIPTION
 This operation is the same as
 .BR FUTEX_LOCK_PI (2const),

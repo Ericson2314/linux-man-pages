@@ -13,12 +13,16 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "int pthread_attr_setstacksize(pthread_attr_t *" attr \
-", size_t " stacksize );
-.BI "int pthread_attr_getstacksize(const pthread_attr_t *restrict " attr ,
-.BI "                              size_t *restrict " stacksize );
 .fi
+.P
+.SY int\~pthread_attr_setstacksize(
+.BI pthread_attr_t\~* attr ,
+.BI size_t\~ stacksize );
+.YS
+.SY int\~pthread_attr_getstacksize(
+.BI const\~pthread_attr_t\~*restrict\~ attr ,
+.BI size_t\~*restrict\~ stacksize );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_attr_setstacksize ()

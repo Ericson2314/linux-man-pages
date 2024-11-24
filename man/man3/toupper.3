@@ -14,13 +14,23 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <ctype.h>
-.P
-.BI "int toupper(int " "c" );
-.BI "int tolower(int " "c" );
-.P
-.BI "int toupper_l(int " c ", locale_t " locale );
-.BI "int tolower_l(int " c ", locale_t " locale );
 .fi
+.P
+.SY int\~toupper(
+.BI int\~ c );
+.YS
+.SY int\~tolower(
+.BI int\~ c );
+.YS
+.P
+.SY int\~toupper_l(
+.BI int\~ c ,
+.BI locale_t\~ locale );
+.YS .
+.SY int\~tolower_l(
+.BI int\~ c ,
+.BI locale_t\~ locale );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

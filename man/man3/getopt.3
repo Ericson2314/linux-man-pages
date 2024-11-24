@@ -15,12 +15,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
+.fi
 .P
-.BI "int getopt(int " argc ", char *" argv [],
-.BI "           const char *" optstring );
+.SY int\~getopt(
+.BI int\~ argc ,
+.BI char\~* argv [],
+.BI const\~char\~* optstring );
+.YS .
 .P
-.BI "extern char *" optarg ;
-.BI "extern int " optind ", " opterr ", " optopt ;
+.nf
+.BI extern\~char\~* optarg ;
+.BI extern\~int\~ optind ,\~ opterr ,\~ optopt ;
 .fi
 .P
 .RS -4

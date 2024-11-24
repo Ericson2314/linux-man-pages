@@ -15,9 +15,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_GET_FPEXC, unsigned int *" mode );
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_FPEXC,
+.BI unsigned\~int\~* mode );
+.YS
 .SH DESCRIPTION
 Return floating-point exception mode,
 in the location pointed to by

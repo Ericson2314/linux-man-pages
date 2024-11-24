@@ -13,10 +13,16 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <utmpx.h>
-.P
-.BI "void getutmp(const struct utmpx *" ux ", struct utmp *" u );
-.BI "void getutmpx(const struct utmp *" u ", struct utmpx *" ux );
 .fi
+.P
+.SY void\~getutmp(
+.BI const\~struct\~utmpx\~* ux ,
+.BI struct\~utmp\~* u );
+.YS .
+.SY void\~getutmpx(
+.BI const\~struct\~utmp\~* u ,
+.BI struct\~utmpx\~* ux );
+.YS
 .SH DESCRIPTION
 The
 .BR getutmp ()

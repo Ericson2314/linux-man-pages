@@ -12,10 +12,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/resource.h>
-.P
-.BI "int getpriority(int " which ", id_t " who );
-.BI "int setpriority(int " which ", id_t " who ", int " prio );
 .fi
+.P
+.SY int\~getpriority(
+.BI int\~ which ,
+.BI id_t\~ who );
+.YS
+.SY int\~setpriority(
+.BI int\~ which ,
+.BI id_t\~ who ,
+.BI int\~ prio );
+.YS
 .SH DESCRIPTION
 The scheduling priority of the process, process group, or user, as
 indicated by

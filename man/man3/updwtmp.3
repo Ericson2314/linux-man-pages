@@ -13,11 +13,17 @@ System utilities library
 .SH SYNOPSIS
 .nf
 .B #include <utmp.h>
-.P
-.BI "void updwtmp(const char *" wtmp_path ", const struct utmp *" ut );
-.BI "void logwtmp(const char *" line ", const char *" user \
-", const char *" host );
 .fi
+.P
+.SY void\~updwtmp(
+.BI const\~char\~* wtmp_path ,
+.BI const\~struct\~utmp\~* ut );
+.YS
+.SY void\~logwtmp(
+.BI const\~char\~* line ,
+.BI const\~char\~* user ,
+.BI const\~char\~* host );
+.YS
 .SH DESCRIPTION
 .BR updwtmp ()
 appends the utmp structure

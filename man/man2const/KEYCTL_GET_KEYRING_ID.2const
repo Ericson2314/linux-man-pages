@@ -17,10 +17,14 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_keyctl, KEYCTL_GET_KEYRING_ID, key_serial_t " key ,
-.BI "             int " arg3 );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_keyctl,
+.B KEYCTL_GET_KEYRING_ID,
+.BI key_serial_t\~ key ,
+.BI int\~ arg3 );
+.YS
 .SH DESCRIPTION
 Map a special key ID to a real key ID for this process.
 .P

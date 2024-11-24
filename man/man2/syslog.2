@@ -16,14 +16,25 @@ Standard C library
 .nf
 .BR "#include <sys/syscall.h>" "     /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
+.fi
 .P
-.BI "int syscall(SYS_syslog, int " type ", char *" bufp ", int " size );
+.SY int\~syscall(
+.B SYS_syslog,
+.BI int\~ type ,
+.BI char\~* bufp ,
+.BI int\~ size );
+.YS
 .P
+.nf
 /* The glibc interface */
 .B #include <sys/klog.h>
-.P
-.BI "int klogctl(int " type ", char *" bufp ", int " size );
 .fi
+.P
+.SY int\~klogctl(
+.BI int\~ type ,
+.BI char\~* bufp ,
+.BI int\~ size );
+.YS
 .SH DESCRIPTION
 .IR Note :
 Probably, you are looking for the C library function

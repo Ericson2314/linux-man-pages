@@ -15,10 +15,14 @@ Standard C library
 .B #define _REGEX_RE_COMP
 .B #include <sys/types.h>
 .B #include <regex.h>
-.P
-.BI "[[deprecated]] char *re_comp(const char *" regex );
-.BI "[[deprecated]] int re_exec(const char *" string );
 .fi
+.P
+.SY [[deprecated]]\~char\~*re_comp(
+.BI const\~char\~* regex );
+.YS
+.SY [[deprecated]]\~int\~re_exec(
+.BI const\~char\~* string );
+.YS
 .SH DESCRIPTION
 .BR re_comp ()
 is used to compile the null-terminated regular expression pointed to by

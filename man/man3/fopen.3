@@ -13,12 +13,21 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BI "FILE *fopen(const char *restrict " path ", const char *restrict " mode );
-.BI "FILE *fdopen(int " fd ", const char *" mode );
-.BI "FILE *freopen(const char *restrict " path ", const char *restrict " mode ,
-.BI "              FILE *restrict " stream );
 .fi
+.P
+.SY FILE\~*fopen(
+.BI const\~char\~*restrict\~ path ,
+.BI const\~char\~*restrict\~ mode );
+.YS .
+.SY FILE\~*fdopen(
+.BI int\~ fd ,
+.BI const\~char\~* mode );
+.YS .
+.SY FILE\~*freopen(
+.BI const\~char\~*restrict\~ path ,
+.BI const\~char\~*restrict\~ mode ,
+.BI FILE\~*restrict\~ stream );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

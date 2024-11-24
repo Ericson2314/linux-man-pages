@@ -13,13 +13,21 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BR char\~*getcwd( size_t\~size;
-.BI "             char " buf [ size "], size_t " size );
-.B "char *get_current_dir_name(void);"
-.P
-.BI "[[deprecated]] char *getwd(char " buf [PATH_MAX]);
 .fi
+.P
+.SY char\~*getcwd(
+size_t\~size;
+.br
+.BI char\~ buf [ size ],
+.BI size_t\~ size );
+.YS
+.SY char\~*get_current_dir_name(
+.B void);
+.YS
+.P
+.SY [[deprecated]]\~char\~*getwd(
+.BI char\~ buf [PATH_MAX]);
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -14,15 +14,27 @@ Math library
 .SH SYNOPSIS
 .nf
 .B #include <math.h>
-.P
-.BI "long lround(double " x );
-.BI "long lroundf(float " x );
-.BI "long lroundl(long double " x );
-.P
-.BI "long long llround(double " x );
-.BI "long long llroundf(float " x );
-.BI "long long llroundl(long double " x );
 .fi
+.P
+.SY long\~lround(
+.BI double\~ x );
+.YS
+.SY long\~lroundf(
+.BI float\~ x );
+.YS
+.SY long\~lroundl(
+.BI long\~double\~ x );
+.YS
+.P
+.SY long\~long\~llround(
+.BI double\~ x );
+.YS
+.SY long\~long\~llroundf(
+.BI float\~ x );
+.YS
+.SY long\~long\~llroundl(
+.BI long\~double\~ x );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

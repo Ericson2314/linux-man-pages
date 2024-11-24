@@ -16,15 +16,33 @@ Standard C library
 .B #include <sys/types.h>
 .B #include <sys/socket.h>
 .B #include <netdb.h>
-.P
-.BI "[[deprecated]] struct hostent *getipnodebyname(const char *" name ", int " af ,
-.BI "                                            int " flags ", int *" error_num );
-.BR [[deprecated]]\~struct\~hostent\~*getipnodebyaddr( size_t\~size;
-.BI "                                            const void " addr [ size ],
-.BI "                                            size_t " size ", int " af ,
-.BI "                                            int *" "error_num" );
-.BI "[[deprecated]] void freehostent(struct hostent *" "ip" );
 .fi
+.P
+.B [[deprecated]]
+.br
+.SY struct\~hostent\~*getipnodebyname(
+.BI const\~char\~* name ,
+.br
+.BI int\~ af ,
+.BI int\~ flags ,
+.BI int\~* error_num );
+.YS
+.B [[deprecated]]
+.br
+.SY struct\~hostent\~*getipnodebyaddr(
+size_t\~size;
+.br
+.BI const\~void\~ addr [ size ],
+.BI size_t\~ size ,
+.br
+.BI int\~ af ,
+.BI int\~* error_num );
+.YS
+.B [[deprecated]]
+.br
+.SY void\~freehostent(
+.BI struct\~hostent\~* ip );
+.YS
 .SH DESCRIPTION
 These functions are deprecated (and unavailable in glibc).
 Use

@@ -14,10 +14,16 @@ Standard C library
 .nf
 .B #include <stdio.h>
 .B #include <wchar.h>
-.P
-.BI "wint_t fputwc(wchar_t " wc ", FILE *" stream );
-.BI "wint_t putwc(wchar_t " wc ", FILE *" stream );
 .fi
+.P
+.SY wint_t\~fputwc(
+.BI wchar_t\~ wc ,
+.BI FILE\~* stream );
+.YS
+.SY wint_t\~putwc(
+.BI wchar_t\~ wc ,
+.BI FILE\~* stream );
+.YS
 .SH DESCRIPTION
 The
 .BR fputwc ()

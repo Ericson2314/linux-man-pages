@@ -11,10 +11,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <linux/nfsd/syscall.h>
-.P
-.BI "long nfsservctl(int " cmd ", struct nfsctl_arg *" argp ,
-.BI "                union nfsctl_res *" resp );
 .fi
+.P
+.SY long\~nfsservctl(
+.BI int\~ cmd ,
+.BI struct\~nfsctl_arg\~* argp ,
+.BI union\~nfsctl_res\~* resp );
+.YS
 .SH DESCRIPTION
 .IR Note :
 Since Linux 3.1, this system call no longer exists.

@@ -15,9 +15,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_FPEXC, unsigned long " mode );
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_FPEXC,
+.BI unsigned\~long\~ mode );
+.YS
 .SH DESCRIPTION
 Set floating-point exception mode to
 .IR mode ,

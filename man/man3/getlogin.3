@@ -13,15 +13,25 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.B "char *getlogin(void);"
-.BR int\~getlogin_r( size_t\~bufsize;
-.BI "               char " buf [ bufsize "], size_t " bufsize );
-.P
-.B #include <stdio.h>
-.P
-.BI "char *cuserid(char *" string );
 .fi
+.P
+.SY char\~*getlogin(
+.B void);
+.YS
+.SY int\~getlogin_r(
+size_t\~bufsize;
+.br
+.BI char\~ buf [ bufsize ],
+.BI size_t\~ bufsize );
+.YS
+.P
+.nf
+.B #include <stdio.h>
+.fi
+.P
+.SY char\~*cuserid(
+.BI char\~* string );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

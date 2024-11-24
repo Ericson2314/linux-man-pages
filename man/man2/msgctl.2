@@ -14,9 +14,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/msg.h>
-.P
-.BI "int msgctl(int " msqid ", int " op ", struct msqid_ds *" buf );
 .fi
+.P
+.SY int\~msgctl(
+.BI int\~ msqid ,
+.BI int\~ op ,
+.BI struct\~msqid_ds\~* buf );
+.YS
 .SH DESCRIPTION
 .BR msgctl ()
 performs the control operation specified by

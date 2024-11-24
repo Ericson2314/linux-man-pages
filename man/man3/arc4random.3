@@ -13,12 +13,20 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.B uint32_t arc4random(void);
-.BI "uint32_t arc4random_uniform(uint32_t " upper_bound );
-.BR void\~arc4random_buf( size_t\~n;
-.BI "                    void " buf [ n "], size_t " n );
 .fi
+.P
+.SY uint32_t\~arc4random(
+.B void);
+.YS
+.SY uint32_t\~arc4random_uniform(
+.BI uint32_t\~ upper_bound );
+.YS
+.SY void\~arc4random_buf(
+size_t\~n;
+.br
+.BI void\~ buf [ n ],
+.BI size_t\~ n );
+.YS
 .SH DESCRIPTION
 These functions give cryptographically-secure pseudorandom numbers.
 .P

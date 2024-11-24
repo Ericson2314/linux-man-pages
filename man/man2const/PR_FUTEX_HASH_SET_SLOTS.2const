@@ -14,10 +14,14 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_FUTEX_HASH, PR_FUTEX_HASH_SET_SLOTS,
-.BI "          unsigned long " size ", unsigned long " flags );
 .fi
+.P
+.SY int\~prctl(
+.B PR_FUTEX_HASH,
+.B PR_FUTEX_HASH_SET_SLOTS,
+.BI unsigned\~long\~ size ,
+.BI unsigned\~long\~ flags );
+.YS
 .SH DESCRIPTION
 Set the number of slots to use for the private hash.
 .TP

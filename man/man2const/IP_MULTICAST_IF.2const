@@ -14,12 +14,24 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_MULTICAST_IF,
-.BI "               const\~void\~" val [ size ],\~size_t\~ size );
-.BI int\~getsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_MULTICAST_IF,
-.BI "               struct\~in_addr\~*" val ,\~sizeof(struct\~in_addr));
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_MULTICAST_IF,
+.br
+.BI const\~void\~ val [ size ],
+.BI size_t\~ size );
+.YS
+.SY int\~getsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_MULTICAST_IF,
+.br
+.BI struct\~in_addr\~* val ,
+.B sizeof(struct\~in_addr));
+.YS
 .SH DESCRIPTION
 Set the local device for a multicast socket.
 .P

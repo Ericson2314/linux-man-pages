@@ -13,11 +13,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <signal.h>
-.P
-.BI "[[deprecated]] int sigpause(int " sigmask ");  /* BSD (but see VERSIONS) */"
-.P
-.BI "[[deprecated]] int sigpause(int " sig ");      /* POSIX.1 / SysV / UNIX 95 */"
 .fi
+.P
+.B [[deprecated]]
+.SY int\~sigpause(
+.BI int\~ sigmask ); "\~\~\f[R]/* BSD (but see VERSIONS) */\f[]"
+.YS
+.P
+.B [[deprecated]]
+.SY int\~sigpause(
+.BI int\~ sig ); "\~\~\f[R]/* POSIX.1 / SysV / UNIX 95 */\f[]"
+.YS
 .SH DESCRIPTION
 Don't use this function.
 Use

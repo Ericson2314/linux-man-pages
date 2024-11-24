@@ -14,10 +14,14 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .BR #include\~<string.h> "  // see memory.h(3head)"
-.P
-.BR void\~*memfrob( size_t\~n;
-.BI "              void " s [ n "], size_t " n );
 .fi
+.P
+.SY void\~*memfrob(
+size_t\~n;
+.br
+.BI void\~ s [ n ],
+.BI size_t\~ n );
+.YS
 .SH DESCRIPTION
 The
 .BR memfrob ()

@@ -17,10 +17,15 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_keyctl, KEYCTL_RESTRICT_KEYRING, key_serial_t " keyring ,
-.BI "             const char *_Nullable " type ", const char *" restriction );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_keyctl,
+.B KEYCTL_RESTRICT_KEYRING,
+.BI key_serial_t\~ keyring ,
+.BI const\~char\~*_Nullable\~ type ,
+.BI const\~char\~* restriction );
+.YS
 .SH DESCRIPTION
 Apply a key-linking restriction to the keyring with the ID provided in
 .IR keyring .

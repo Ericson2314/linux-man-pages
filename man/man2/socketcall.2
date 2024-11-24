@@ -15,9 +15,13 @@ Standard C library
 .BR "#include <linux/net.h>" "        /* Definition of " SYS_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_socketcall " */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_socketcall, int " call ", unsigned long *" args );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_socketcall,
+.BI int\~ call ,
+.BI unsigned\~long\~* args );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

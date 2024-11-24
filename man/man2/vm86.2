@@ -13,10 +13,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/vm86.h>
-.P
-.BI "int vm86old(struct vm86_struct *" info );
-.BI "int vm86(unsigned long " fn ", struct vm86plus_struct *" v86 );
 .fi
+.P
+.SY int\~vm86old(
+.BI struct\~vm86_struct\~* info );
+.YS
+.SY int\~vm86(
+.BI unsigned\~long\~ fn ,
+.BI struct\~vm86plus_struct\~* v86 );
+.YS
 .SH DESCRIPTION
 The system call
 .BR vm86 ()

@@ -26,9 +26,11 @@ Standard C library
 .nf
 .B #define _GNU_SOURCE
 .B #include <sched.h>
-.P
-.BI "int unshare(int " flags );
 .fi
+.P
+.SY int\~unshare(
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 .BR unshare ()
 allows a process (or thread) to disassociate parts of its execution

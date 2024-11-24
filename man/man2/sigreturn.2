@@ -10,9 +10,9 @@ sigreturn, rt_sigreturn \- return from signal handler and cleanup stack frame
 Standard C library
 .RI ( libc ,\~ \-lc )
 .SH SYNOPSIS
-.nf
-.B int sigreturn(...);
-.fi
+.SY int\~sigreturn(
+.B ...);
+.YS
 .SH DESCRIPTION
 If the Linux kernel determines that an unblocked
 signal is pending for a process, then,

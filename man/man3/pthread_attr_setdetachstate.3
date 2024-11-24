@@ -13,12 +13,16 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "int pthread_attr_setdetachstate(pthread_attr_t *" attr \
-", int " detachstate );
-.BI "int pthread_attr_getdetachstate(const pthread_attr_t *" attr ,
-.BI "                                int *" detachstate );
 .fi
+.P
+.SY int\~pthread_attr_setdetachstate(
+.BI pthread_attr_t\~* attr ,
+.BI int\~ detachstate );
+.YS
+.SY int\~pthread_attr_getdetachstate(
+.BI const\~pthread_attr_t\~* attr ,
+.BI int\~* detachstate );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_attr_setdetachstate ()

@@ -17,42 +17,89 @@ Standard C library
 .nf
 /* General shadow password file API */
 .B #include <shadow.h>
+.fi
 .P
-.BI "struct spwd *getspnam(const char *" name );
-.B struct spwd *getspent(void);
+.SY struct\~spwd\~*getspnam(
+.BI const\~char\~* name );
+.YS
+.SY struct\~spwd\~*getspent(
+.B void);
+.YS
 .P
-.B void setspent(void);
-.B void endspent(void);
+.SY void\~setspent(
+.B void);
+.YS
+.SY void\~endspent(
+.B void);
+.YS
 .P
-.BI "struct spwd *fgetspent(FILE *" stream );
-.BI "struct spwd *sgetspent(const char *" s );
+.SY struct\~spwd\~*fgetspent(
+.BI FILE\~* stream );
+.YS
+.SY struct\~spwd\~*sgetspent(
+.BI const\~char\~* s );
+.YS
 .P
-.BI "int putspent(const struct spwd *" p ", FILE *" stream );
+.SY int\~putspent(
+.BI const\~struct\~spwd\~* p ,
+.BI FILE\~* stream );
+.YS .
 .P
-.B int lckpwdf(void);
-.B int ulckpwdf(void);
+.SY int\~lckpwdf(
+.B void);
+.YS .
+.SY int\~ulckpwdf(
+.B void);
+.YS .
 .P
+.nf
 /* GNU extension */
 .B #include <shadow.h>
-.P
-.BR int\~getspent_r( size_t\~size;
-.BI "               struct spwd *" spbuf ,
-.BI "               char " buf [ size "], size_t " size ,
-.BI "               struct spwd **" spbufp );
-.BR int\~getspnam_r( size_t\~size;
-.BI "               const char *" name ", struct spwd *" spbuf ,
-.BI "               char " buf [ size "], size_t " size ,
-.BI "               struct spwd **" spbufp );
-.P
-.BR int\~fgetspent_r( size_t\~size;
-.BI "               FILE *" stream ", struct spwd *" spbuf ,
-.BI "               char " buf [ size "], size_t " size ,
-.BI "               struct spwd **" spbufp );
-.BR int\~sgetspent_r( size_t\~size;
-.BI "               const char *" s ", struct spwd *" spbuf ,
-.BI "               char " buf [ size "], size_t " size ,
-.BI "               struct spwd **" spbufp );
 .fi
+.P
+.SY int\~getspent_r(
+size_t\~size;
+.br
+.BI struct\~spwd\~* spbuf ,
+.br
+.BI char\~ buf [ size ],
+.BI size_t\~ size ,
+.BI struct\~spwd\~** spbufp );
+.YS .
+.SY int\~getspnam_r(
+size_t\~size;
+.br
+.BI const\~char\~* name ,
+.br
+.BI struct\~spwd\~* spbuf ,
+.br
+.BI char\~ buf [ size ],
+.BI size_t\~ size ,
+.BI struct\~spwd\~** spbufp );
+.YS .
+.P
+.SY int\~fgetspent_r(
+size_t\~size;
+.br
+.BI FILE\~* stream ,
+.br
+.BI struct\~spwd\~* spbuf ,
+.br
+.BI char\~ buf [ size ],
+.BI size_t\~ size ,
+.BI struct\~spwd\~** spbufp );
+.YS .
+.SY int\~sgetspent_r(
+size_t\~size;
+.br
+.BI const\~char\~* s ,
+.br
+.BI struct\~spwd\~* spbuf ,
+.br
+.BI char\~ buf [ size ],
+.BI size_t\~ size ,
+.BI struct\~spwd\~** spbufp );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

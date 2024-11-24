@@ -15,10 +15,13 @@ Dynamic linking library
 .B #define _GNU_SOURCE
 .B #include <link.h>
 .B #include <dlfcn.h>
-.P
-.BR "int dlinfo(void *restrict " handle ", int " request \
-", void *restrict " info );
 .fi
+.P
+.SY int\~dlinfo(
+.BI void\~*restrict\~ handle ,
+.BI int\~ request ,
+.BI void\~*restrict\~ info );
+.YS
 .SH DESCRIPTION
 The
 .BR dlinfo ()

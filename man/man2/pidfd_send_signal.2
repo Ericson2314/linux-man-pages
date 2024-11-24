@@ -15,10 +15,15 @@ Standard C library
 .BR "#include <signal.h>" "           /* Definition of " SI_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_pidfd_send_signal, int " pidfd ", int " sig ,
-.BI "            siginfo_t *_Nullable " info ", unsigned int " flags );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_pidfd_send_signal,
+.BI int\~ pidfd ,
+.BI int\~ sig ,
+.BI siginfo_t\~*_Nullable\~ info ,
+.BI unsigned\~int\~ flags );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

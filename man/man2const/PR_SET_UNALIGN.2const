@@ -16,9 +16,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_UNALIGN, unsigned long " flag );
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_UNALIGN,
+.BI unsigned\~long\~ flag );
+.YS
 .SH DESCRIPTION
 Set unaligned access control bits to
 .IR flag .

@@ -14,11 +14,17 @@ Standard C library
 .BR "#include <linux/aio_abi.h>" "    /* Definition of " *io_* " types */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_io_getevents, aio_context_t " ctx_id ,
-.BI "            long " min_nr ", long " nr ", struct io_event *" events ,
-.BI "            struct timespec *" timeout );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_io_getevents,
+.BI aio_context_t\~ ctx_id ,
+.br
+.BI long\~ min_nr ,
+.BI long\~ nr ,
+.BI struct\~io_event\~* events ,
+.BI struct\~timespec\~* timeout );
+.YS
 .SH DESCRIPTION
 .IR Note :
 you probably want to use the

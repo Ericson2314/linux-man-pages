@@ -14,10 +14,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BR ssize_t\~write( size_t\~count;
-.BI "              int " fd ", const void " buf [ count "], size_t " count );
 .fi
+.P
+.SY ssize_t\~write(
+size_t\~count;
+.br
+.BI int\~ fd ,
+.BI const\~void\~ buf [ count ],
+.BI size_t\~ count );
+.YS
 .SH DESCRIPTION
 .BR write ()
 writes up to

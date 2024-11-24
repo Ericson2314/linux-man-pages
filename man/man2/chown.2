@@ -14,17 +14,37 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
+.fi
 .P
-.BI "int chown(const char *" path ", uid_t " owner ", gid_t " group );
-.BI "int fchown(int " fd ", uid_t " owner ", gid_t " group );
-.BI "int lchown(const char *" path ", uid_t " owner ", gid_t " group );
+.SY int\~chown(
+.BI const\~char\~* path ,
+.BI uid_t\~ owner ,
+.BI gid_t\~ group );
+.YS .
+.SY int\~fchown(
+.BI int\~ fd ,
+.BI uid_t\~ owner ,
+.BI gid_t\~ group );
+.YS .
+.SY int\~lchown(
+.BI const\~char\~* path ,
+.BI uid_t\~ owner ,
+.BI gid_t\~ group );
+.YS
 .P
+.nf
 .BR "#include <fcntl.h>           " "/* Definition of AT_* constants */"
 .B #include <unistd.h>
-.P
-.BI "int fchownat(int " dirfd ", const char *" path ,
-.BI "             uid_t " owner ", gid_t " group ", int " flags );
 .fi
+.P
+.SY int\~fchownat(
+.BI int\~ dirfd ,
+.BI const\~char\~* path ,
+.br
+.BI uid_t\~ owner ,
+.BI gid_t\~ group ,
+.BI int\~ flags );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

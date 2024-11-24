@@ -12,9 +12,12 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <signal.h>
-.P
-.BI "int pthread_kill(pthread_t " thread ", int " sig );
 .fi
+.P
+.SY int\~pthread_kill(
+.BI pthread_t\~ thread ,
+.BI int\~ sig );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

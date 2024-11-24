@@ -13,17 +13,35 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/xattr.h>
-.P
-.BR ssize_t\~getxattr( size_t\~size;
-.BI "                 const char *" path ", const char *" name ,
-.BI "                 void " value [ size "], size_t " size );
-.BR ssize_t\~lgetxattr( size_t\~size;
-.BI "                 const char *" path ", const char *" name ,
-.BI "                 void " value [ size "], size_t " size );
-.BR ssize_t\~fgetxattr( size_t\~size;
-.BI "                 int " fd ", const char *" name ,
-.BI "                 void " value [ size "], size_t " size );
 .fi
+.P
+.SY ssize_t\~getxattr(
+size_t\~size;
+.br
+.BI const\~char\~* path ,
+.BI const\~char\~* name ,
+.br
+.BI void\~ value [ size ],
+.BI size_t\~ size );
+.YS .
+.SY ssize_t\~lgetxattr(
+size_t\~size;
+.br
+.BI const\~char\~* path ,
+.BI const\~char\~* name ,
+.br
+.BI void\~ value [ size ],
+.BI size_t\~ size );
+.YS .
+.SY ssize_t\~fgetxattr(
+size_t\~size;
+.br
+.BI int\~ fd ,
+.BI const\~char\~* name ,
+.br
+.BI void\~ value [ size ],
+.BI size_t\~ size );
+.YS
 .SH DESCRIPTION
 Extended attributes are
 .IR name : value

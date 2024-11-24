@@ -17,10 +17,14 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_keyctl, KEYCTL_UNLINK, key_serial_t " key ,
-.BI "             key_serial_t " keyring );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_keyctl,
+.B KEYCTL_UNLINK,
+.BI key_serial_t\~ key ,
+.BI key_serial_t\~ keyring );
+.YS
 .SH DESCRIPTION
 Unlink a key from a keyring.
 .P

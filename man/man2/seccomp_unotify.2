@@ -14,20 +14,38 @@ Standard C library
 .B #include <linux/seccomp.h>
 .B #include <linux/filter.h>
 .B #include <linux/audit.h>
-.P
-.BI "int seccomp(unsigned int " operation ", unsigned int " flags \
-", void *" args );
-.P
-.B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", SECCOMP_IOCTL_NOTIF_RECV,"
-.BI "          struct seccomp_notif *" req );
-.BI "int ioctl(int " fd ", SECCOMP_IOCTL_NOTIF_SEND,"
-.BI "          struct seccomp_notif_resp *" resp );
-.BI "int ioctl(int " fd ", SECCOMP_IOCTL_NOTIF_ID_VALID, __u64 *" id );
-.BI "int ioctl(int " fd ", SECCOMP_IOCTL_NOTIF_ADDFD,"
-.BI "          struct seccomp_notif_addfd *" addfd );
 .fi
+.P
+.SY int\~seccomp(
+.BI unsigned\~int\~ operation ,
+.BI unsigned\~int\~ flags ,
+.BI void\~* args );
+.YS .
+.P
+.nf
+.B #include <sys/ioctl.h>
+.fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B SECCOMP_IOCTL_NOTIF_RECV,
+.BI struct\~seccomp_notif\~* req );
+.YS .
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B SECCOMP_IOCTL_NOTIF_SEND,
+.BI struct\~seccomp_notif_resp\~* resp );
+.YS .
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B SECCOMP_IOCTL_NOTIF_ID_VALID,
+.BI __u64\~* id );
+.YS .
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B SECCOMP_IOCTL_NOTIF_ADDFD,
+.BI struct\~seccomp_notif_addfd\~* addfd );
+.YS
 .SH DESCRIPTION
 This page describes the user-space notification mechanism provided by the
 Secure Computing (seccomp) facility.

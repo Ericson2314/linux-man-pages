@@ -13,11 +13,14 @@ Linux Key Management Utilities
 .SH SYNOPSIS
 .nf
 .B #include <keyutils.h>
-.P
-.BI "key_serial_t request_key(const char *" type ", const char *" description ,
-.BI "                         const char *_Nullable " callout_info ,
-.BI "                         key_serial_t " dest_keyring );
 .fi
+.P
+.SY key_serial_t\~request_key(
+.BI const\~char\~* type ,
+.BI const\~char\~* description ,
+.BI const\~char\~*_Nullable\~ callout_info ,
+.BI key_serial_t\~ dest_keyring );
+.YS
 .SH DESCRIPTION
 .BR request_key ()
 attempts to find a key of the given

@@ -15,9 +15,12 @@ Standard C library
 .B #include <signal.h>
 .P
 .B "typedef typeof(void (int))  *sighandler_t;"
-.P
-.BI "sighandler_t bsd_signal(int " signum ", sighandler_t " handler );
 .fi
+.P
+.SY sighandler_t\~bsd_signal(
+.BI int\~ signum ,
+.BI sighandler_t\~ handler );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

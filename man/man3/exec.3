@@ -15,18 +15,49 @@ Standard C library
 .B #include <unistd.h>
 .P
 .B extern char **environ;
-.P
-.BI "int execl(const char *" path ", const char *" arg ", ..."
-.B  "                /*, (char *) NULL */);"
-.BI "int execlp(const char *" file ", const char *" arg ", ..."
-.B  "                /*, (char *) NULL */);"
-.BI "int execle(const char *" path ", const char *" arg ", ..."
-.BI "                /*, (char *) NULL, char *const " envp "[] */);"
-.BI "int execv(const char *" path ", char *const " argv "[]);"
-.BI "int execvp(const char *" file ", char *const " argv "[]);"
-.BI "int execvpe(const char *" file ", char *const " argv \
-"[], char *const " envp "[]);"
 .fi
+.P
+.SY int\~execl(
+.BI const\~char\~* path ,
+.BI const\~char\~* arg ,
+.B ...
+.br
+.RB /* ,
+.B (char\~*)\~NULL
+.RB */ );
+.YS .
+.SY int\~execlp(
+.BI const\~char\~* file ,
+.BI const\~char\~* arg ,
+.B ...
+.br
+.RB /* ,
+.B (char\~*)\~NULL
+.RB */ );
+.YS .
+.SY int\~execle(
+.BI const\~char\~* path ,
+.BI const\~char\~* arg ,
+.B ...
+.br
+.RB /* ,
+.B (char\~*)\~NULL,
+.BI char\~*const\~ envp []
+.RB */ );
+.YS .
+.SY int\~execv(
+.BI const\~char\~* path ,
+.BI char\~*const\~ argv []);
+.YS .
+.SY int\~execvp(
+.BI const\~char\~* file ,
+.BI char\~*const\~ argv []);
+.YS .
+.SY int\~execvpe(
+.BI const\~char\~* file ,
+.BI char\~*const\~ argv [],
+.BI char\~*const\~ envp []);
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

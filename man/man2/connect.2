@@ -19,10 +19,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/socket.h>
-.P
-.BI "int connect(int " sockfd ", const struct sockaddr *" addr ,
-.BI "            socklen_t " addrlen );
 .fi
+.P
+.SY int\~connect(
+.BI int\~ sockfd ,
+.BI const\~struct\~sockaddr\~* addr ,
+.BI socklen_t\~ addrlen );
+.YS
 .SH DESCRIPTION
 The
 .BR connect ()

@@ -11,9 +11,12 @@ Asynchronous I/O library
 .SH SYNOPSIS
 .nf
 .B #include <libaio.h>
-.P
-.BI long\~io_setup(unsigned\~int\~ n ", io_context_t\~*" ctx_idp );
 .fi
+.P
+.SY long\~io_setup(
+.BI unsigned\~int\~ n ,
+.BI io_context_t\~* ctx_idp );
+.YS
 .SH DESCRIPTION
 .BR io_setup ()
 creates an asynchronous I/O context suitable for concurrently processing

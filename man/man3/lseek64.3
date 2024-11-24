@@ -16,9 +16,14 @@ Standard C library
 .BR "#define _LARGEFILE64_SOURCE" "     /* See feature_test_macros(7) */"
 .B #include <sys/types.h>
 .B #include <unistd.h>
-.P
-.BI "[[deprecated]] off64_t lseek64(int " fd ", off64_t " offset ", int " whence );
 .fi
+.P
+.B [[deprecated]]
+.SY off64_t\~lseek64(
+.BI int\~ fd ,
+.BI off64_t\~ offset ,
+.BI int\~ whence );
+.YS
 .SH DESCRIPTION
 This function is equivalent to
 .BR lseek (2)

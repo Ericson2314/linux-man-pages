@@ -14,11 +14,20 @@ Math library
 .SH SYNOPSIS
 .nf
 .B #include <math.h>
-.P
-.BI "double frexp(double " x ", int *" e );
-.BI "float frexpf(float " x ", int *" e );
-.BI "long double frexpl(long double " x ", int *" e );
 .fi
+.P
+.SY double\~frexp(
+.BI double\~ x ,
+.BI int\~* e );
+.YS
+.SY float\~frexpf(
+.BI float\~ x ,
+.BI int\~* e );
+.YS
+.SY long\~double\~frexpl(
+.BI long\~double\~ x ,
+.BI int\~* e );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

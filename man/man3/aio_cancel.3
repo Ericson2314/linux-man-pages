@@ -13,9 +13,12 @@ Real-time library
 .SH SYNOPSIS
 .nf
 .B "#include <aio.h>"
-.P
-.BI "int aio_cancel(int " fd ", struct aiocb *" aiocbp );
 .fi
+.P
+.SY int\~aio_cancel(
+.BI int\~ fd ,
+.BI struct\~aiocb\~* aiocbp );
+.YS
 .SH DESCRIPTION
 The
 .BR aio_cancel ()

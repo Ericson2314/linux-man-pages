@@ -14,21 +14,36 @@ Password hashing library
 .nf
 .BR "#define _XOPEN_SOURCE" "       /* See feature_test_macros(7) */"
 .B #include <unistd.h>
+.fi
 .P
-.BI "[[deprecated]] void encrypt(char " block "[64], int " edflag );
+.SY [[deprecated]]\~void\~encrypt(
+.BI char\~ block [64],
+.BI int\~ edflag );
+.YS .
 .P
+.nf
 .BR "#define _XOPEN_SOURCE" "       /* See feature_test_macros(7) */"
 .B #include <stdlib.h>
+.fi
 .P
-.BI "[[deprecated]] void setkey(const char *" key );
+.SY [[deprecated]]\~void\~setkey(
+.BI const\~char\~* key );
+.YS .
 .P
+.nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <crypt.h>
-.P
-.BI "[[deprecated]] void setkey_r(const char *" key ", struct crypt_data *" data );
-.BI "[[deprecated]] void encrypt_r(char *" block ", int " edflag ,
-.BI "                              struct crypt_data *" data );
 .fi
+.P
+.SY [[deprecated]]\~void\~setkey_r(
+.BI const\~char\~* key ,
+.BI struct\~crypt_data\~* data );
+.YS .
+.SY [[deprecated]]\~void\~encrypt_r(
+.BI char\~* block ,
+.BI int\~ edflag ,
+.BI struct\~crypt_data\~* data );
+.YS
 .SH DESCRIPTION
 These functions encrypt and decrypt 64-bit messages.
 The

@@ -14,12 +14,16 @@ POSIX threads library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <pthread.h>
-.P
-.BI "int pthread_attr_setsigmask_np(pthread_attr_t *" attr ,
-.BI "                               const sigset_t *" sigmask );
-.BI "int pthread_attr_getsigmask_np(const pthread_attr_t *" attr ,
-.BI "                               sigset_t *" sigmask );
 .fi
+.P
+.SY int\~pthread_attr_setsigmask_np(
+.BI pthread_attr_t\~* attr ,
+.BI const\~sigset_t\~* sigmask );
+.YS
+.SY int\~pthread_attr_getsigmask_np(
+.BI const\~pthread_attr_t\~* attr ,
+.BI sigset_t\~* sigmask );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_attr_setsigmask_np ()

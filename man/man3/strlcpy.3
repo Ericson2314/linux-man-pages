@@ -13,14 +13,22 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <string.h>
-.P
-.BR size_t\~strlcpy( size_t\~dsize;
-.BI "               char\~" dst [restrict\~ dsize "], const\~char\~*restrict\~" src ,
-.BI "               size_t\~" dsize );
-.BR size_t\~strlcat( size_t\~dsize;
-.BI "               char\~" dst [restrict\~ dsize "], const\~char\~*restrict\~" src ,
-.BI "               size_t\~" dsize );
 .fi
+.P
+.SY size_t\~strlcpy(
+size_t\~dsize;
+.br
+.BI char\~ dst [restrict\~ dsize ],
+.BI const\~char\~*restrict\~ src ,
+.BI size_t\~ dsize );
+.YS
+.SY size_t\~strlcat(
+size_t\~dsize;
+.br
+.BI char\~ dst [restrict\~ dsize ],
+.BI const\~char\~*restrict\~ src ,
+.BI size_t\~ dsize );
+.YS
 .SH DESCRIPTION
 .BR strlcpy ()
 copies the string pointed to by

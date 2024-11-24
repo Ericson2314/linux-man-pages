@@ -14,10 +14,16 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <unistd.h>
-.P
-.BI "int euidaccess(const char *" path ", int " mode );
-.BI "int eaccess(const char *" path ", int " mode );
 .fi
+.P
+.SY int\~euidaccess(
+.BI const\~char\~* path ,
+.BI int\~ mode );
+.YS .
+.SY int\~eaccess(
+.BI const\~char\~* path ,
+.BI int\~ mode );
+.YS
 .SH DESCRIPTION
 Like
 .BR access (2),

@@ -14,10 +14,19 @@ Standard C library
 .BR "#include <linux/ioprio.h>    " "/* Definition of " IOPRIO_* " constants */"
 .BR "#include <sys/syscall.h>     " "/* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_ioprio_get, int " which ", int " who );
-.BI "int syscall(SYS_ioprio_set, int " which ", int " who ", int " ioprio );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_ioprio_get,
+.BI int\~ which ,
+.BI int\~ who );
+.YS
+.SY int\~syscall(
+.B SYS_ioprio_set,
+.BI int\~ which ,
+.BI int\~ who ,
+.BI int\~ ioprio );
+.YS
 .P
 .IR Note :
 glibc provides no wrappers for these system calls,

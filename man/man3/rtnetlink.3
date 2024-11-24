@@ -15,21 +15,38 @@ Standard C library
 .B #include <linux/netlink.h>
 .B #include <linux/rtnetlink.h>
 .B #include <sys/socket.h>
-.P
-.BI "rtnetlink_socket = socket(AF_NETLINK, int " socket_type \
-", NETLINK_ROUTE);"
-.P
-.BI "int RTA_OK(struct rtattr *" rta ", int " size );
-.P
-.BI "void *RTA_DATA(struct rtattr *" rta );
-.BI "unsigned int RTA_PAYLOAD(struct rtattr *" rta );
-.P
-.BI "struct rtattr *RTA_NEXT(struct rtattr *" rta \
-", unsigned int " size );
-.P
-.BI "unsigned int RTA_LENGTH(unsigned int " size );
-.BI "unsigned int RTA_SPACE(unsigned int "size );
 .fi
+.P
+.B rtnetlink_socket
+.SY =\~socket(
+.B AF_NETLINK,
+.BI int\~ socket_type ,
+.B NETLINK_ROUTE);
+.YS
+.P
+.SY int\~RTA_OK(
+.BI struct\~rtattr\~* rta ,
+.BI int\~ size );
+.YS .
+.P
+.SY void\~*RTA_DATA(
+.BI struct\~rtattr\~* rta );
+.YS .
+.SY unsigned\~int\~RTA_PAYLOAD(
+.BI struct\~rtattr\~* rta );
+.YS .
+.P
+.SY struct\~rtattr\~*RTA_NEXT(
+.BI struct\~rtattr\~* rta ,
+.BI unsigned\~int\~ size );
+.YS
+.P
+.SY unsigned\~int\~RTA_LENGTH(
+.BI unsigned\~int\~ size );
+.YS
+.SY unsigned\~int\~RTA_SPACE(
+.BI unsigned\~int\~ size );
+.YS
 .SH DESCRIPTION
 All
 .BR rtnetlink (7)

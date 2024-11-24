@@ -12,11 +12,15 @@ Standard C library
 .RI ( libc ,\~ \-lc )
 .SH SYNOPSIS
 .nf
-.B "#include <sys/sysinfo.h>"
-.P
-.B long get_phys_pages(void);
-.B long get_avphys_pages(void);
+.B #include <sys/sysinfo.h>
 .fi
+.P
+.SY long\~get_phys_pages(
+.B void);
+.YS
+.SY long\~get_avphys_pages(
+.B void);
+.YS
 .SH DESCRIPTION
 The function
 .BR get_phys_pages ()

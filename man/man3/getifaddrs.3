@@ -14,10 +14,14 @@ Standard C library
 .nf
 .B #include <sys/types.h>
 .B #include <ifaddrs.h>
-.P
-.BI "int getifaddrs(struct ifaddrs **" "ifap" );
-.BI "void freeifaddrs(struct ifaddrs *" "ifa" );
 .fi
+.P
+.SY int\~getifaddrs(
+.BI struct\~ifaddrs\~** ifap );
+.YS
+.SY void\~freeifaddrs(
+.BI struct\~ifaddrs\~* ifa );
+.YS
 .SH DESCRIPTION
 The
 .BR getifaddrs ()

@@ -12,11 +12,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/inotify.h>
+.fi
 .P
-.BI "int inotify_rm_watch(int " fd ", int " wd );
+.SY int\~inotify_rm_watch(
+.BI int\~ fd ,
+.BI int\~ wd );
+.YS
 .\" Before glibc 2.10, the second argument was types as uint32_t.
 .\" https://www.sourceware.org/bugzilla/show_bug.cgi?id=7040
-.fi
 .SH DESCRIPTION
 .BR inotify_rm_watch ()
 removes the watch associated with the watch descriptor

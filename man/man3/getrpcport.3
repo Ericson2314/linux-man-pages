@@ -14,10 +14,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B "#include <rpc/rpc.h>"
-.P
-.BI "int getrpcport(const char *" host ", unsigned long " prognum ,
-.BI "               unsigned long " versnum ", unsigned int " proto );
 .fi
+.P
+.SY int\~getrpcport(
+.BI const\~char\~* host ,
+.BI unsigned\~long\~ prognum ,
+.BI unsigned\~long\~ versnum ,
+.BI unsigned\~int\~ proto );
+.YS
 .SH DESCRIPTION
 .BR getrpcport ()
 returns the port number for version

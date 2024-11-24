@@ -14,9 +14,12 @@ Real-time library
 .nf
 .B #include <mqueue.h>
 .BR "#include <signal.h>           " "/* Definition of SIGEV_* constants */"
-.P
-.BI "int mq_notify(mqd_t " mqdes ", const struct sigevent *" sevp );
 .fi
+.P
+.SY int\~mq_notify(
+.BI mqd_t\~ mqdes ,
+.BI const\~struct\~sigevent\~* sevp );
+.YS
 .SH DESCRIPTION
 .BR mq_notify ()
 allows the calling process to register or unregister for delivery of

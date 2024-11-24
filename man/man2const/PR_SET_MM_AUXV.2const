@@ -16,10 +16,16 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_SET_MM, PR_SET_MM_AUXV,
-.BI "          unsigned long " addr ", unsigned long " size ", 0L);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_MM,
+.B PR_SET_MM_AUXV,
+.br
+.BI unsigned\~long\~ addr ,
+.BI unsigned\~long\~ size ,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Set a new auxiliary vector.
 .P

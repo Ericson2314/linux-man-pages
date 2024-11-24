@@ -14,19 +14,34 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/epoll.h>
-.P
-.BR int\~epoll_wait( int\~n;
-.BI "               int " epfd ", struct epoll_event " events [ n "], int " n ,
-.BI "               int " timeout );
-.BR int\~epoll_pwait( int\~n;
-.BI "               int " epfd ", struct epoll_event " events [ n "], int " n ,
-.BI "               int " timeout ,
-.BI "               const sigset_t *_Nullable " sigmask );
-.BR int\~epoll_pwait2( int\~n;
-.BI "               int " epfd ", struct epoll_event " events [ n "], int " n ,
-.BI "               const struct timespec *_Nullable " timeout ,
-.BI "               const sigset_t *_Nullable " sigmask );
 .fi
+.P
+.SY int\~epoll_wait(
+int\~n;
+.br
+.BI int\~ epfd ,
+.BI struct\~epoll_event\~ events [ n ],
+.BI int\~ n ,
+.BI int\~ timeout );
+.YS .
+.SY int\~epoll_pwait(
+int\~n;
+.br
+.BI int\~ epfd ,
+.BI struct\~epoll_event\~ events [ n ],
+.BI int\~ n ,
+.BI int\~ timeout ,
+.BI const\~sigset_t\~*_Nullable\~ sigmask );
+.YS .
+.SY int\~epoll_pwait2(
+int\~n;
+.br
+.BI int\~ epfd ,
+.BI struct\~epoll_event\~ events [ n ],
+.BI int\~ n ,
+.BI const\~struct\~timespec\~*_Nullable\~ timeout ,
+.BI const\~sigset_t\~*_Nullable\~ sigmask );
+.YS
 .SH DESCRIPTION
 The
 .BR epoll_wait ()

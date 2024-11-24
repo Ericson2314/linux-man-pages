@@ -13,9 +13,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/inotify.h>
-.P
-.BI "int inotify_add_watch(int " fd ", const char *" path ", uint32_t " mask );
 .fi
+.P
+.SY int\~inotify_add_watch(
+.BI int\~ fd ,
+.BI const\~char\~* path ,
+.BI uint32_t\~ mask );
+.YS
 .SH DESCRIPTION
 .BR inotify_add_watch ()
 adds a new watch, or modifies an existing watch,

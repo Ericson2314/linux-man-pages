@@ -13,12 +13,16 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "int pthread_attr_setinheritsched(pthread_attr_t *" attr ,
-.BI "                                 int " inheritsched );
-.BI "int pthread_attr_getinheritsched(const pthread_attr_t *restrict " attr ,
-.BI "                                 int *restrict " inheritsched );
 .fi
+.P
+.SY int\~pthread_attr_setinheritsched(
+.BI pthread_attr_t\~* attr ,
+.BI int\~ inheritsched );
+.YS
+.SY int\~pthread_attr_getinheritsched(
+.BI const\~pthread_attr_t\~*restrict\~ attr ,
+.BI int\~*restrict\~ inheritsched );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_attr_setinheritsched ()

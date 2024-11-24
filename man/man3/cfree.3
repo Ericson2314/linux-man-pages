@@ -12,23 +12,44 @@ Standard C library
 .RI ( libc ,\~ \-lc )
 .SH SYNOPSIS
 .nf
-.P
 .B "#include <stdlib.h>"
 .P
 /* In SunOS 4 */
-.BI "int cfree(void *" ptr );
-.P
-/* In glibc or FreeBSD libcompat */
-.BI "void cfree(void *" ptr );
-.P
-/* In SCO OpenServer */
-.BR void\~cfree( unsigned\~int\~n,\~unsigned\~int\~size;
-.BI "           char " ptr [ size " * " n "], unsigned int " n ", unsigned int " size );
-.P
-/* In Solaris watchmalloc.so.1 */
-.BR void\~cfree( size_t\~n,\~size_t\~size;
-.BI "           void " ptr [ size " * " n "], size_t " n ", size_t " size );
 .fi
+.SY int\~cfree(
+.BI void\~* ptr );
+.YS
+.P
+.nf
+/* In glibc or FreeBSD libcompat */
+.fi
+.SY void\~cfree(
+.BI void\~* ptr );
+.YS
+.P
+.nf
+/* In SCO OpenServer */
+.fi
+.SY void\~cfree(
+unsigned\~int\~n,
+unsigned\~int\~size;
+.br
+.BI char\~ ptr [ size \~*\~ n ],
+.BI unsigned\~int\~ n ,
+.BI unsigned\~int\~ size );
+.YS
+.P
+.nf
+/* In Solaris watchmalloc.so.1 */
+.fi
+.SY void\~cfree(
+size_t\~n,
+size_t\~size;
+.br
+.BI void\~ ptr [ size \~*\~ n ],
+.BI size_t\~ n ,
+.BI size_t\~ size );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

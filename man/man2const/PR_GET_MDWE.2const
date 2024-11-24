@@ -14,9 +14,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_GET_MDWE, 0L, 0L, 0L, 0L);
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_MDWE,
+.B 0L,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Return the Memory-Deny-Write-Execute protection mask
 of the calling process.

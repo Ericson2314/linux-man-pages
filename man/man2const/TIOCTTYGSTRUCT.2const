@@ -15,9 +15,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/ioctl.h>
+.fi
 .P
-.BI "int ioctl(int " fd ", TIOCTTYGSTRUCT, struct tty_struct *" argp );
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCTTYGSTRUCT,
+.BI struct\~tty_struct\~* argp );
+.YS
 .P
+.nf
 .B #include <linux/tty.h>
 .P
 .B struct tty_struct;

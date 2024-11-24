@@ -17,11 +17,16 @@ NUMA (Non-Uniform Memory Access) policy library
 .SH SYNOPSIS
 .nf
 .B #include <numaif.h>
-.P
-.BI "long move_pages(int " pid ", unsigned long " count ", void *" pages [ count ],
-.BI "                const int " nodes [ count "], int " status [ count ],
-.BI "                int " flags );
 .fi
+.P
+.SY long\~move_pages(
+.BI int\~ pid ,
+.BI unsigned\~long\~ count ,
+.BI void\~* pages [ count ],
+.BI const\~int\~ nodes [ count ],
+.BI int\~ status [ count ],
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 .BR move_pages ()
 moves the specified

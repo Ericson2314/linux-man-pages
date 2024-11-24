@@ -13,10 +13,15 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <sys/mman.h>
-.P
-.BI "int pkey_alloc(unsigned int " flags ", unsigned int " access_rights ");"
-.BI "int pkey_free(int " pkey ");"
 .fi
+.P
+.SY int\~pkey_alloc(
+.BI unsigned\~int\~ flags ,
+.BI unsigned\~int\~ access_rights );
+.YS .
+.SY int\~pkey_free(
+.BI int\~ pkey );
+.YS
 .SH DESCRIPTION
 .BR pkey_alloc ()
 allocates a protection key (pkey) and allows it to be passed to

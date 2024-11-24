@@ -16,19 +16,37 @@ Standard C library
 .\" Sun version
 .\" .B #include <des_crypt.h>
 .B #include <rpc/des_crypt.h>
-.P
-.BR [[deprecated]]\~int\~ecb_crypt( unsigned\~int\~datalen;
-.BI "                             char *" key ", char " data [ datalen ],
-.BI "                             unsigned int " datalen ", unsigned int " mode );
-.BR [[deprecated]]\~int\~cbc_crypt( unsigned\~int\~datalen;
-.BI "                             char *" key ", char " data [ datalen ],
-.BI "                             unsigned int " datalen ", unsigned int " mode ,
-.BI "                             char *" ivec );
-.P
-.BI "[[deprecated]] void des_setparity(char *" key );
-.P
-.BI "[[deprecated]] int DES_FAILED(int " status );
 .fi
+.P
+.SY [[deprecated]]\~int\~ecb_crypt(
+unsigned\~int\~datalen;
+.br
+.BI char\~* key ,
+.br
+.BI char\~ data [ datalen ],
+.BI unsigned\~int\~ datalen ,
+.br
+.BI unsigned\~int\~ mode );
+.YS
+.SY [[deprecated]]\~int\~cbc_crypt(
+unsigned\~int\~datalen;
+.br
+.BI char\~* key ,
+.br
+.BI char\~ data [ datalen ],
+.BI unsigned\~int\~ datalen ,
+.br
+.BI unsigned\~int\~ mode ,
+.BI char\~* ivec );
+.YS
+.P
+.SY [[deprecated]]\~void\~des_setparity(
+.BI char\~* key );
+.YS
+.P
+.SY [[deprecated]]\~int\~DES_FAILED(
+.BI int\~ status );
+.YS
 .SH DESCRIPTION
 .BR ecb_crypt ()
 and

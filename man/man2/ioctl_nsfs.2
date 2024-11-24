@@ -12,9 +12,13 @@ ioctl() operations for Linux namespaces
 .nf
 .BR "#include <linux/nsfs.h>" "  /* Definition of " NS_* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", unsigned long " op ", ...);"
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.BI unsigned\~long\~ op ,
+.B ...);
+.YS
 .SH DESCRIPTION
 .SS Discovering namespace relationships
 .TP

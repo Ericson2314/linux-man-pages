@@ -20,21 +20,49 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BR long\~syscall( size_t\~n;
-.BI "             SYS_keyctl, KEYCTL_INSTANTIATE, key_serial_t " key ,
-.BI "             const void " payload [ n "], size_t " n ,
-.BI "             key_serial_t " keyring );
-.BR long\~syscall( size_t\~n;
-.BI "             SYS_keyctl, KEYCTL_INSTANTIATE_IOV, key_serial_t " key ,
-.BI "             const struct iovec " payload [ n "], unsigned int " n ,
-.BI "             key_serial_t " keyring );
-.BI "long syscall(SYS_keyctl, KEYCTL_NEGATE, key_serial_t " key ,
-.BI "             unsigned int " timeout ", key_serial_t " keyring );
-.BI "long syscall(SYS_keyctl, KEYCTL_REJECT, key_serial_t " key ,
-.BI "             unsigned int " timeout ", int " error \
-", key_serial_t " keyring );
 .fi
+.P
+.SY long\~syscall(
+size_t\~n;
+.br
+.B SYS_keyctl,
+.B KEYCTL_INSTANTIATE,
+.BI key_serial_t\~ key ,
+.br
+.BI const\~void\~ payload [ n ],
+.BI size_t\~ n ,
+.br
+.BI key_serial_t\~ keyring );
+.YS
+.SY long\~syscall(
+size_t\~n;
+.br
+.B SYS_keyctl,
+.B KEYCTL_INSTANTIATE_IOV,
+.BI key_serial_t\~ key ,
+.br
+.BI const\~struct\~iovec\~ payload [ n ],
+.BI unsigned\~int\~ n ,
+.br
+.BI key_serial_t\~ keyring );
+.YS
+.SY long\~syscall(
+.B SYS_keyctl,
+.B KEYCTL_NEGATE,
+.BI key_serial_t\~ key ,
+.br
+.BI unsigned\~int\~ timeout ,
+.BI key_serial_t\~ keyring );
+.YS
+.SY long\~syscall(
+.B SYS_keyctl,
+.B KEYCTL_REJECT,
+.BI key_serial_t\~ key ,
+.br
+.BI unsigned\~int\~ timeout ,
+.BI int\~ error ,
+.BI key_serial_t\~ keyring );
+.YS
 .SH DESCRIPTION
 .TP
 .B KEYCTL_INSTANTIATE

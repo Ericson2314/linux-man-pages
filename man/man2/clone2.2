@@ -13,18 +13,37 @@ Standard C library
 .SH SYNOPSIS
 .nf
 // glibc wrapper:
-.BI "int __clone2(typeof(int (void *)) *" fn ,
-.BI "             void *" stack_base ", size_t " stack_size ,
-.BI "             int " flags ", void *" "arg" ", ..."
-.BI "          \f[R]/*\f[] pid_t *" parent_tid ", struct user_desc *" tls ,
-.BI "             pid_t *" child_tid " \f[R]*/\f[] );"
-.P
-// System call:
-.BI "long syscall(SYS_clone2, unsigned long " flags ", void *" stack_base ,
-.BI "            int " stack_size , "\f[R]         /* Size of stack */\f[]"
-.BI "            int *" parent_tid ", int *" child_tid ,
-.BI "            unsigned long " tls );
 .fi
+.SY int\~__clone2(
+.BI typeof(int\~(void\~*))\~* fn ,
+.br
+.BI void\~* stack_base ,
+.BI size_t\~ stack_size ,
+.br
+.BI int\~ flags ,
+.BI void\~* arg ,
+.br
+.B .\|.\|.\&
+.br
+.BI \f[R]/*\f[]\~pid_t\~* parent_tid ,
+.BI struct\~user_desc\~* tls ,
+.BI pid_t\~* child_tid \f[R]*/\f[]);
+.YS
+.P
+.nf
+// System call:
+.fi
+.SY long\~syscall(
+.B SYS_clone2,
+.BI unsigned\~long\~ flags ,
+.br
+.BI void\~* stack_base ,
+.BI int\~ stack_size ,
+.br
+.BI int\~* parent_tid ,
+.BI int\~* child_tid ,
+.BI unsigned\~long\~ tls );
+.YS
 .SH DESCRIPTION
 These interfaces are similar to
 .BR clone (2)

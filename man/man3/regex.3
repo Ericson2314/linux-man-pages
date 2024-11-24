@@ -13,20 +13,34 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <regex.h>
+.fi
 .P
-.BI "int regcomp(regex_t *restrict " preg ", const char *restrict " regex ,
-.BI "            int " cflags );
-.BI "int regexec(const regex_t *restrict " preg ,
-.BI "            const char *restrict " string ,
-.BI "            size_t " n ", regmatch_t " pmatch "[_Nullable restrict " n ],
-.BI "            int " eflags );
+.SY int\~regcomp(
+.BI regex_t\~*restrict\~ preg ,
+.BI const\~char\~*restrict\~ regex ,
+.BI int\~ cflags );
+.YS .
+.SY int\~regexec(
+.BI const\~regex_t\~*restrict\~ preg ,
+.BI const\~char\~*restrict\~ string ,
+.BI size_t\~ n ,
+.BI regmatch_t\~ pmatch [_Nullable\~restrict\~ n ],
+.BI int\~ eflags );
+.YS .
 .P
-.BR size_t\~regerror( size_t\~errbuf_size;
-.BI "            int " errcode ", const regex_t *_Nullable restrict " preg ,
-.BI "            char " errbuf "[_Nullable restrict " errbuf_size ],
-.BI "            size_t " errbuf_size );
-.BI "void regfree(regex_t *" preg );
+.SY size_t\~regerror(
+size_t\~errbuf_size;
+.br
+.BI int\~ errcode ,
+.BI const\~regex_t\~*_Nullable\~restrict\~ preg ,
+.BI char\~ errbuf [_Nullable\~restrict\~ errbuf_size ],
+.BI size_t\~ errbuf_size );
+.YS
+.SY void\~regfree(
+.BI regex_t\~* preg );
+.YS
 .P
+.EX
 .B typedef struct {
 .B "    size_t    re_nsub;"
 .B } regex_t;
@@ -35,7 +49,9 @@ Standard C library
 .B "    regoff_t  rm_so;"
 .B "    regoff_t  rm_eo;"
 .B } regmatch_t;
+.EE
 .P
+.nf
 .BR typedef " /* ... */  " regoff_t;
 .fi
 .SH DESCRIPTION

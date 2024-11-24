@@ -15,9 +15,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_FP_MODE, unsigned long " mode );
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_FP_MODE,
+.BI unsigned\~long\~ mode );
+.YS
 .SH DESCRIPTION
 On the MIPS architecture,
 user-space code can be built using an ABI which permits

@@ -13,18 +13,31 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <time.h>
-.P
-.BR size_t\~strftime( size_t\~max;
-.BI "                char " s "[restrict " max "], size_t " max ,
-.BI "                const char *restrict " format ,
-.BI "                const struct tm *restrict " tm );
-.P
-.BR size_t\~strftime_l( size_t\~max;
-.BI "                char " s "[restrict " max "], size_t " max ,
-.BI "                const char *restrict " format ,
-.BI "                const struct tm *restrict " tm ,
-.BI "                locale_t " locale );
 .fi
+.P
+.SY size_t\~strftime(
+size_t\~max;
+.br
+.BI char\~ s [restrict\~ max ],
+.BI size_t\~ max ,
+.br
+.BI const\~char\~*restrict\~ format ,
+.br
+.BI const\~struct\~tm\~*restrict\~ tm );
+.YS .
+.P
+.SY size_t\~strftime_l(
+size_t\~max;
+.br
+.BI char\~ s [restrict\~ max ],
+.BI size_t\~ max ,
+.br
+.BI const\~char\~*restrict\~ format ,
+.br
+.BI const\~struct\~tm\~*restrict\~ tm ,
+.br
+.BI locale_t\~ locale );
+.YS
 .SH DESCRIPTION
 The
 .BR strftime ()

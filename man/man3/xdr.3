@@ -22,11 +22,11 @@ The prototypes below are declared in
 and make use of the following types:
 .P
 .RS 4
-.EX
-.BI "typedef int " bool_t ;
+.nf
+.BI typedef\~int\~\~ bool_t ;
 .P
-.BI "typedef typeof(bool_t (XDR *, void *, ...))  *" xdrproc_t ;
-.EE
+.BI typedef\~typeof(bool_t\~(XDR\~*,\~void\~*,\~...))\~\~* xdrproc_t ;
+.fi
 .RE
 .P
 For the declaration of the
@@ -34,11 +34,14 @@ For the declaration of the
 type, see
 .IR <rpc/xdr.h> .
 .P
-.nf
-.BI "bool_t xdr_array(XDR *" xdrs ", char **" arrp ", unsigned int *" sizep ,
-.BI "                 unsigned int " maxsize ", unsigned int " elsize ,
-.BI "                 xdrproc_t " elproc );
-.fi
+.SY bool_t\~xdr_array(
+.BI XDR\~* xdrs ,
+.BI char\~** arrp ,
+.BI unsigned\~int\~* sizep ,
+.BI unsigned\~int\~ maxsize ,
+.BI unsigned\~int\~ elsize ,
+.BI xdrproc_t\~ elproc );
+.YS
 .IP
 A filter primitive that translates between variable-length arrays
 and their corresponding external representations.
@@ -60,9 +63,10 @@ the array elements' C form, and their external
 representation.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_bool(XDR *" xdrs ", bool_t *" bp );
-.fi
+.SY bool_t\~xdr_bool(
+.BI XDR\~* xdrs ,
+.BI bool_t\~* bp );
+.YS
 .IP
 A filter primitive that translates between booleans (C
 integers)
@@ -71,10 +75,12 @@ When encoding data, this
 filter produces values of either one or zero.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_bytes(XDR *" xdrs ", char **" sp ", unsigned int *" sizep ,
-.BI "                 unsigned int " maxsize );
-.fi
+.SY bool_t\~xdr_bytes(
+.BI XDR\~* xdrs ,
+.BI char\~** sp ,
+.BI unsigned\~int\~* sizep ,
+.BI unsigned\~int\~ maxsize );
+.YS
 .IP
 A filter primitive that translates between counted byte
 strings and their external representations.
@@ -88,9 +94,10 @@ strings cannot be longer than
 .IR maxsize .
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_char(XDR *" xdrs ", char *" cp );
-.fi
+.SY bool_t\~xdr_char(
+.BI XDR\~* xdrs ,
+.BI char\~* cp );
+.YS
 .IP
 A filter primitive that translates between C characters
 and their external representations.
@@ -103,9 +110,9 @@ consider
 or
 .BR xdr_string ().
 .P
-.nf
-.BI "void xdr_destroy(XDR *" xdrs );
-.fi
+.SY void\~xdr_destroy(
+.BI XDR\~* xdrs );
+.YS
 .IP
 A macro that invokes the destroy routine associated with the XDR stream,
 .IR xdrs .
@@ -117,36 +124,40 @@ after invoking
 .BR xdr_destroy ()
 is undefined.
 .P
-.nf
-.BI "bool_t xdr_double(XDR *" xdrs ", double *" dp );
-.fi
+.SY bool_t\~xdr_double(
+.BI XDR\~* xdrs ,
+.BI double\~* dp );
+.YS
 .IP
 A filter primitive that translates between C
 .I double
 precision numbers and their external representations.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_enum(XDR *" xdrs ", enum_t *" ep );
-.fi
+.SY bool_t\~xdr_enum(
+.BI XDR\~* xdrs ,
+.BI enum_t\~* ep );
+.YS
 .IP
 A filter primitive that translates between C
 .IR enum s
 (actually integers) and their external representations.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_float(XDR *" xdrs ", float *" fp );
-.fi
+.SY bool_t\~xdr_float(
+.BI XDR\~* xdrs ,
+.BI float\~* fp );
+.YS
 .IP
 A filter primitive that translates between C
 .IR float s
 and their external representations.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "void xdr_free(xdrproc_t " proc ", char *" objp );
-.fi
+.SY void\~xdr_free(
+.BI xdrproc_t\~ proc ,
+.BI char\~* objp );
+.YS
 .IP
 Generic freeing routine.
 The first argument is the XDR routine for the object being freed.
@@ -157,9 +168,9 @@ freed, but what it points to
 .I is
 freed (recursively).
 .P
-.nf
-.BI "unsigned int xdr_getpos(XDR *" xdrs );
-.fi
+.SY unsigned\~int\~xdr_getpos(
+.BI XDR\~* xdrs );
+.YS
 .IP
 A macro that invokes the get-position routine
 associated with the XDR stream,
@@ -170,9 +181,10 @@ A desirable feature of XDR
 streams is that simple arithmetic works with this number,
 although the XDR stream instances need not guarantee this.
 .P
-.nf
-.BI "long *xdr_inline(XDR *" xdrs ", int " len );
-.fi
+.SY long\~*xdr_inline(
+.BI XDR\~* xdrs ,
+.BI int\~ len );
+.YS
 .IP
 A macro that invokes the inline routine associated with the XDR stream,
 .IR xdrs .
@@ -190,27 +202,31 @@ if it cannot allocate a contiguous piece of a buffer.
 Therefore the behavior may vary among stream instances;
 it exists for the sake of efficiency.
 .P
-.nf
-.BI "bool_t xdr_int(XDR *" xdrs ", int *" ip );
-.fi
+.SY bool_t\~xdr_int(
+.BI XDR\~* xdrs ,
+.BI int\~* ip );
+.YS
 .IP
 A filter primitive that translates between C integers
 and their external representations.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_long(XDR *" xdrs ", long *" lp );
-.fi
+.SY bool_t\~xdr_long(
+.BI XDR\~* xdrs ,
+.BI long\~* lp );
+.YS
 .IP
 A filter primitive that translates between C
 .I long
 integers and their external representations.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "void xdrmem_create(XDR *" xdrs ", char *" addr ", unsigned int " size ,
-.BI "                   enum xdr_op " op );
-.fi
+.SY void\~xdrmem_create(
+.BI XDR\~* xdrs ,
+.BI char\~* addr ,
+.BI unsigned\~int\~ size ,
+.BI enum\~xdr_op\~ op );
+.YS
 .IP
 This routine initializes the XDR stream object pointed to by
 .IR xdrs .
@@ -228,9 +244,11 @@ determines the direction of the XDR stream (either
 or
 .BR XDR_FREE ).
 .P
-.nf
-.BI "bool_t xdr_opaque(XDR *" xdrs ", char *" cp ", unsigned int " cnt );
-.fi
+.SY bool_t\~xdr_opaque(
+.BI XDR\~* xdrs ,
+.BI char\~* cp ,
+.BI unsigned\~int\~ cnt );
+.YS
 .IP
 A filter primitive that translates between fixed size opaque data
 and its external representation.
@@ -241,10 +259,12 @@ is the address of the opaque object, and
 is its size in bytes.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_pointer(XDR *" xdrs ", char **" objpp ,
-.BI "                   unsigned int " objsize ", xdrproc_t " xdrobj );
-.fi
+.SY bool_t\~xdr_pointer(
+.BI XDR\~* xdrs ,
+.BI char\~** objpp ,
+.BI unsigned\~int\~ objsize ,
+.BI xdrproc_t\~ xdrobj );
+.YS
 .IP
 Like
 .BR xdr_reference ()
@@ -257,12 +277,14 @@ can represent
 recursive data structures, such as binary trees or
 linked lists.
 .P
-.nf
-.BI "void xdrrec_create(XDR *" xdrs ", unsigned int " sendsize ,
-.BI "                   unsigned int " recvsize ", char *" handle ,
-.BI "                   typeof(int (char *, char *, int)) *" readit ,
-.BI "                   typeof(int (char *, char *, int)) *" writeit );
-.fi
+.SY void\~xdrrec_create(
+.BI XDR\~* xdrs ,
+.BI unsigned\~int\~ sendsize ,
+.BI unsigned\~int\~ recvsize ,
+.BI char\~* handle ,
+.BI typeof(int\~(char\~*,\~char\~*,\~int))\~* readit ,
+.BI typeof(int\~(char\~*,\~char\~*,\~int))\~* writeit );
+.YS
 .IP
 This routine initializes the XDR stream object pointed to by
 .IR xdrs .
@@ -300,9 +322,10 @@ Also, XDR streams created with different
 .B xdr*_create
 APIs are not compatible for the same reason.
 .P
-.nf
-.BI "bool_t xdrrec_endofrecord(XDR *" xdrs ", int " sendnow );
-.fi
+.SY bool_t\~xdrrec_endofrecord(
+.BI XDR\~* xdrs ,
+.BI int\~ sendnow );
+.YS
 .IP
 This routine can be invoked only on streams created by
 .BR xdrrec_create ().
@@ -312,9 +335,9 @@ and the output buffer is optionally written out if
 is nonzero.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdrrec_eof(XDR *" xdrs );
-.fi
+.SY bool_t\~xdrrec_eof(
+.BI XDR\~* xdrs );
+.YS
 .IP
 This routine can be invoked only on streams created by
 .BR xdrrec_create ().
@@ -322,9 +345,9 @@ After consuming the rest of the current record in the stream,
 this routine returns one if the stream has no more input,
 zero otherwise.
 .P
-.nf
-.BI "bool_t xdrrec_skiprecord(XDR *" xdrs );
-.fi
+.SY bool_t\~xdrrec_skiprecord(
+.BI XDR\~* xdrs );
+.YS
 .IP
 This routine can be invoked only on
 streams created by
@@ -333,10 +356,12 @@ It tells the XDR implementation that the rest of the current record
 in the stream's input buffer should be discarded.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_reference(XDR *" xdrs ", char **" pp ", unsigned int " size ,
-.BI "                     xdrproc_t " proc );
-.fi
+.SY bool_t\~xdr_reference(
+.BI XDR\~* xdrs ,
+.BI char\~** pp ,
+.BI unsigned\~int\~ size ,
+.BI xdrproc_t\~ proc );
+.YS
 .IP
 A primitive that provides pointer chasing within structures.
 The argument
@@ -359,9 +384,10 @@ Use
 .BR xdr_pointer ()
 instead.
 .P
-.nf
-.BI "xdr_setpos(XDR *" xdrs ", unsigned int " pos );
-.fi
+.SY xdr_setpos(
+.BI XDR\~* xdrs ,
+.BI unsigned\~int\~ pos );
+.YS
 .IP
 A macro that invokes the set position routine associated with
 the XDR stream
@@ -377,18 +403,21 @@ Warning: it is difficult to reposition some types of XDR
 streams, so this routine may fail with one
 type of stream and succeed with another.
 .P
-.nf
-.BI "bool_t xdr_short(XDR *" xdrs ", short *" sp );
-.fi
+.SY bool_t\~xdr_short(
+.BI XDR\~* xdrs ,
+.BI short\~* sp );
+.YS
 .IP
 A filter primitive that translates between C
 .I short
 integers and their external representations.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "void xdrstdio_create(XDR *" xdrs ", FILE *" file ", enum xdr_op " op );
-.fi
+.SY void\~xdrstdio_create(
+.BI XDR\~* xdrs ,
+.BI FILE\~* file ,
+.BI enum\~xdr_op\~ op );
+.YS
 .IP
 This routine initializes the XDR stream object pointed to by
 .IR xdrs .
@@ -411,9 +440,11 @@ on the
 stream, but never
 .BR fclose (3).
 .P
-.nf
-.BI "bool_t xdr_string(XDR *" xdrs ", char **" sp ", unsigned int " maxsize );
-.fi
+.SY bool_t\~xdr_string(
+.BI XDR\~* xdrs ,
+.BI char\~** sp ,
+.BI unsigned\~int\~ maxsize );
+.YS
 .IP
 A filter primitive that translates between C strings and
 their corresponding external representations.
@@ -424,47 +455,53 @@ Note:
 is the address of the string's pointer.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_u_char(XDR *" xdrs ", unsigned char *" ucp );
-.fi
+.SY bool_t\~xdr_u_char(
+.BI XDR\~* xdrs ,
+.BI unsigned\~char\~* ucp );
+.YS
 .IP
 A filter primitive that translates between
 .I unsigned
 C characters and their external representations.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_u_int(XDR *" xdrs ", unsigned int *" up );
-.fi
+.SY bool_t\~xdr_u_int(
+.BI XDR\~* xdrs ,
+.BI unsigned\~int\~* up );
+.YS
 .IP
 A filter primitive that translates between C
 .I unsigned
 integers and their external representations.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_u_long(XDR *" xdrs ", unsigned long *" ulp );
-.fi
+.SY bool_t\~xdr_u_long(
+.BI XDR\~* xdrs ,
+.BI unsigned\~long\~* ulp );
+.YS
 .IP
 A filter primitive that translates between C
 .I "unsigned long"
 integers and their external representations.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_u_short(XDR *" xdrs ", unsigned short *" usp );
-.fi
+.SY bool_t\~xdr_u_short(
+.BI XDR\~* xdrs ,
+.BI unsigned\~short\~* usp );
+.YS
 .IP
 A filter primitive that translates between C
 .I "unsigned short"
 integers and their external representations.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_union(XDR *" xdrs ", enum_t *" dscmp ", char *" unp ,
-.BI "                 const struct xdr_discrim *" choices ,
-.BI "                 xdrproc_t " defaultarm ");     /* may equal NULL */"
-.fi
+.SY bool_t\~xdr_union(
+.BI XDR\~* xdrs ,
+.BI enum_t\~* dscmp ,
+.BI char\~* unp ,
+.BI const\~struct\~xdr_discrim\~* choices ,
+.BI xdrproc_t\~ defaultarm ); "\~\~\f[R]/* may equal NULL */\f[]"
+.YS
 .IP
 A filter primitive that translates between a discriminated C
 .I union
@@ -499,10 +536,13 @@ array, then the
 procedure is called (if it is not NULL).
 Returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "bool_t xdr_vector(XDR *" xdrs ", char *" arrp ", unsigned int " size ,
-.BI "                  unsigned int " elsize ", xdrproc_t " elproc );
-.fi
+.SY bool_t\~xdr_vector(
+.BI XDR\~* xdrs ,
+.BI char\~* arrp ,
+.BI unsigned\~int\~ size ,
+.BI unsigned\~int\~ elsize ,
+.BI xdrproc_t\~ elproc );
+.YS
 .IP
 A filter primitive that translates between fixed-length arrays
 and their corresponding external representations.
@@ -522,17 +562,18 @@ the array elements' C form, and their external
 representation.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.B bool_t xdr_void(void);
-.fi
+.SY bool_t\~xdr_void(
+.B void);
+.YS
 .IP
 This routine always returns one.
 It may be passed to RPC routines that require a function argument,
 where nothing is to be done.
 .P
-.nf
-.BI "bool_t xdr_wrapstring(XDR *" xdrs ", char **" sp );
-.fi
+.SY bool_t\~xdr_wrapstring(
+.BI XDR\~* xdrs ,
+.BI char\~** sp );
+.YS
 .IP
 A primitive that calls
 .B "xdr_string(xdrs, sp,MAXUN.UNSIGNED );"

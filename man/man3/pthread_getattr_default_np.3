@@ -15,10 +15,14 @@ POSIX threads library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <pthread.h>
-.P
-.BI "int pthread_getattr_default_np(pthread_attr_t *" attr );
-.BI "int pthread_setattr_default_np(const pthread_attr_t *" attr );
 .fi
+.P
+.SY int\~pthread_getattr_default_np(
+.BI pthread_attr_t\~* attr );
+.YS
+.SY int\~pthread_setattr_default_np(
+.BI const\~pthread_attr_t\~* attr );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_setattr_default_np ()

@@ -14,12 +14,18 @@ Standard C library
 .nf
 .BR "#include <linux/userfaultfd.h>" "  /* Definition of " UFFD* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", UFFDIO_SET_MODE, struct uffdio_set_mode *" argp );
-.P
-.B #include <linux/userfaultfd.h>
-.P
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B UFFDIO_SET_MODE,
+.BI struct\~uffdio_set_mode\~* argp );
+.YS
+.P
+.nf
+.B #include <linux/userfaultfd.h>
+.fi
+.P
 .EX
 .B struct uffdio_set_mode {
 .BR "    __u64  enable;" "   /* Feature bits to set */"

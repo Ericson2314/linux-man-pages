@@ -13,10 +13,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/inotify.h>
-.P
-.B "int inotify_init(void);"
-.BI "int inotify_init1(int " flags );
 .fi
+.P
+.SY int\~inotify_init(
+.B void);
+.YS .
+.SY int\~inotify_init1(
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 For an overview of the inotify API, see
 .BR inotify (7).

@@ -12,11 +12,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .BR #include\~<string.h> "  // see memory.h(3head)"
-.P
-.BR char\~*stpncpy( size_t\~dsize;
-.BI "              char " dst "[restrict " dsize "], const char *restrict " src ,
-.BI "              size_t " dsize );
 .fi
+.P
+.SY char\~*stpncpy(
+size_t\~dsize;
+.br
+.BI char\~ dst [restrict\~ dsize ],
+.BI const\~char\~*restrict\~ src ,
+.BI size_t\~ dsize );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -14,9 +14,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_FUTEX_HASH, PR_FUTEX_HASH_GET_SLOTS);
 .fi
+.P
+.SY int\~prctl(
+.B PR_FUTEX_HASH,
+.B PR_FUTEX_HASH_GET_SLOTS);
+.YS
 .SH DESCRIPTION
 Return the current size of the private hash.
 .SH RETURN VALUE

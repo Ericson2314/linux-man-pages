@@ -13,11 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B "#include <wordexp.h>"
-.P
-.BI "int wordexp(const char *restrict " s ", wordexp_t *restrict " p \
-", int " flags );
-.BI "void wordfree(wordexp_t *" p );
 .fi
+.P
+.SY int\~wordexp(
+.BI const\~char\~*restrict\~ s ,
+.BI wordexp_t\~*restrict\~ p ,
+.BI int\~ flags );
+.YS
+.SY void\~wordfree(
+.BI wordexp_t\~* p );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

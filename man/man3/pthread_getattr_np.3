@@ -13,9 +13,12 @@ POSIX threads library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <pthread.h>
-.P
-.BI "int pthread_getattr_np(pthread_t " thread ", pthread_attr_t *" attr );
 .fi
+.P
+.SY int\~pthread_getattr_np(
+.BI pthread_t\~ thread ,
+.BI pthread_attr_t\~* attr );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_getattr_np ()

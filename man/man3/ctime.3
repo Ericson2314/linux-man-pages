@@ -14,25 +14,47 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <time.h>
-.P
-.BI "char *asctime(const struct tm *" tm );
-.BI "char *asctime_r(const struct tm *restrict " tm ,
-.BI "                    char " buf "[restrict 26]);"
-.P
-.BI "char *ctime(const time_t *" timep );
-.BI "char *ctime_r(const time_t *restrict " timep ,
-.BI "                    char " buf "[restrict 26]);"
-.P
-.BI "struct tm *gmtime(const time_t *" timep );
-.BI "struct tm *gmtime_r(const time_t *restrict " timep ,
-.BI "                    struct tm *restrict " result );
-.P
-.BI "struct tm *localtime(const time_t *" timep );
-.BI "struct tm *localtime_r(const time_t *restrict " timep ,
-.BI "                    struct tm *restrict " result );
-.P
-.BI "time_t mktime(struct tm *" tm );
 .fi
+.P
+.SY char\~*asctime(
+.BI const\~struct\~tm\~* tm );
+.YS
+.SY char\~*asctime_r(
+.BI const\~struct\~tm\~*restrict\~ tm ,
+.br
+.BI char\~ buf [restrict\~26]);
+.YS .
+.P
+.SY char\~*ctime(
+.BI const\~time_t\~* timep );
+.YS .
+.SY char\~*ctime_r(
+.BI const\~time_t\~*restrict\~ timep ,
+.br
+.BI char\~ buf [restrict\~26]);
+.YS .
+.P
+.SY struct\~tm\~*gmtime(
+.BI const\~time_t\~* timep );
+.YS .
+.SY struct\~tm\~*gmtime_r(
+.BI const\~time_t\~*restrict\~ timep ,
+.br
+.BI struct\~tm\~*restrict\~ result );
+.YS .
+.P
+.SY struct\~tm\~*localtime(
+.BI const\~time_t\~* timep );
+.YS .
+.SY struct\~tm\~*localtime_r(
+.BI const\~time_t\~*restrict\~ timep ,
+.br
+.BI struct\~tm\~*restrict\~ result );
+.YS
+.P
+.SY time_t\~mktime(
+.BI struct\~tm\~* tm );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

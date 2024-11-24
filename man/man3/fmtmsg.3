@@ -13,11 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <fmtmsg.h>
-.P
-.BI "int fmtmsg(long " classification ", const char *" label ,
-.BI "           int " severity ", const char *" text ,
-.BI "           const char *" action ", const char *" tag );
 .fi
+.P
+.SY int\~fmtmsg(
+.BI long\~ classification ,
+.BI const\~char\~* label ,
+.BI int\~ severity ,
+.BI const\~char\~* text ,
+.BI const\~char\~* action ,
+.BI const\~char\~* tag );
+.YS
 .SH DESCRIPTION
 This function displays a message described by its arguments on the device(s)
 specified in the

@@ -15,10 +15,16 @@ Real-time library
 .B #include <sys/mman.h>
 .BR "#include <sys/stat.h>" "        /* For mode constants */"
 .BR "#include <fcntl.h>" "           /* For O_* constants */"
-.P
-.BI "int shm_open(const char *" name ", int " oflag ", mode_t " mode );
-.BI "int shm_unlink(const char *" name );
 .fi
+.P
+.SY int\~shm_open(
+.BI const\~char\~* name ,
+.BI int\~ oflag ,
+.BI mode_t\~ mode );
+.YS
+.SY int\~shm_unlink(
+.BI const\~char\~* name );
+.YS
 .SH DESCRIPTION
 .BR shm_open ()
 creates and opens a new, or opens an existing, POSIX shared memory object.

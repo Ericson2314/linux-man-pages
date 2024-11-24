@@ -15,11 +15,16 @@ Standard C library
 .BR "#include <asm/ldt.h>" "         /* Definition of " "struct user_desc" " */"
 .BR "#include <sys/syscall.h>" "     /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BR int\~syscall( unsigned\~long\~bytecount;
-.BI "            SYS_modify_ldt, int " func ", void " ptr [ bytecount ],
-.BI "            unsigned long " bytecount );
 .fi
+.P
+.SY int\~syscall(
+unsigned\~long\~bytecount;
+.br
+.B SYS_modify_ldt,
+.BI int\~ func ,
+.BI void\~ ptr [ bytecount ],
+.BI unsigned\~long\~ bytecount );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

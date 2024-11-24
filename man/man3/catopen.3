@@ -13,10 +13,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <nl_types.h>
-.P
-.BI "nl_catd catopen(const char *" name ", int " flag );
-.BI "int catclose(nl_catd " catalog );
 .fi
+.P
+.SY nl_catd\~catopen(
+.BI const\~char\~* name ,
+.BI int\~ flag );
+.YS
+.SY int\~catclose(
+.BI nl_catd\~ catalog );
+.YS
 .SH DESCRIPTION
 The function
 .BR catopen ()

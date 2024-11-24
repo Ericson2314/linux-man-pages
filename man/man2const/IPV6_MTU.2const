@@ -14,12 +14,24 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_MTU,
-.BI "               const\~int\~*" val ,\~sizeof(int));
-.BI int\~getsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_MTU,
-.BI "               int\~*" val ,\~sizeof(int));
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_MTU,
+.br
+.BI const\~int\~* val ,
+.B sizeof(int));
+.YS
+.SY int\~getsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_MTU,
+.br
+.BI int\~* val ,
+.B sizeof(int));
+.YS
 .SH DESCRIPTION
 .TP
 .BR getsockopt ():

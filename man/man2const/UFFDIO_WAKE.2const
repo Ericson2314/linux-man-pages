@@ -16,9 +16,13 @@ Standard C library
 .nf
 .BR "#include <linux/userfaultfd.h>" "  /* Definition of " UFFD* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", UFFDIO_WAKE, const struct uffdio_range *" argp );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B UFFDIO_WAKE,
+.BI const\~struct\~uffdio_range\~* argp );
+.YS
 .SH DESCRIPTION
 Wake up the thread waiting for page-fault resolution on
 a specified memory address range.

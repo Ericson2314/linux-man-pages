@@ -16,12 +16,18 @@ Standard C library
 .nf
 .BR "#include <linux/userfaultfd.h>" "  /* Definition of " UFFD* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", UFFDIO_WRITEPROTECT, ...);"
-.P
-.B #include <linux/userfaultfd.h>
-.P
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B UFFDIO_WRITEPROTECT,
+.B ...);
+.YS
+.P
+.nf
+.B #include <linux/userfaultfd.h>
+.fi
+.P
 .EX
 .B struct uffdio_writeprotect {
 .BR "    struct uffdio_range  range;" "  /* Range to change write permission*/"

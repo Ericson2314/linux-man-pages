@@ -14,40 +14,94 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/io.h>
-.P
-.BI "unsigned char inb(unsigned short " port );
-.BI "unsigned char inb_p(unsigned short " port );
-.BI "unsigned short inw(unsigned short " port );
-.BI "unsigned short inw_p(unsigned short " port );
-.BI "unsigned int inl(unsigned short " port );
-.BI "unsigned int inl_p(unsigned short " port );
-.P
-.BI "void outb(unsigned char " value ", unsigned short " port );
-.BI "void outb_p(unsigned char " value ", unsigned short " port );
-.BI "void outw(unsigned short " value ", unsigned short " port );
-.BI "void outw_p(unsigned short " value ", unsigned short " port );
-.BI "void outl(unsigned int " value ", unsigned short " port );
-.BI "void outl_p(unsigned int " value ", unsigned short " port );
-.P
-.BR void\~insb( unsigned\~long\~count;
-.BI "           unsigned short " port ", void " addr [ count ],
-.BI "           unsigned long " count );
-.BR void\~insw( unsigned\~long\~count;
-.BI "           unsigned short " port ", void " addr [ count ],
-.BI "           unsigned long " count );
-.BR void\~insl( unsigned\~long\~count;
-.BI "           unsigned short " port ", void " addr [ count ],
-.BI "           unsigned long " count );
-.BR void\~outsb( unsigned\~long\~count;
-.BI "           unsigned short " port ", const void " addr [ count ],
-.BI "           unsigned long " count );
-.BR void\~outsw( unsigned\~long\~count;
-.BI "           unsigned short " port ", const void " addr [ count ],
-.BI "           unsigned long " count );
-.BR void\~outsl( unsigned\~long\~count;
-.BI "           unsigned short " port ", const void " addr [ count ],
-.BI "           unsigned long " count );
 .fi
+.P
+.SY unsigned\~char\~inb(
+.BI unsigned\~short\~ port );
+.YS
+.SY unsigned\~char\~inb_p(
+.BI unsigned\~short\~ port );
+.YS
+.SY unsigned\~short\~inw(
+.BI unsigned\~short\~ port );
+.YS
+.SY unsigned\~short\~inw_p(
+.BI unsigned\~short\~ port );
+.YS
+.SY unsigned\~int\~inl(
+.BI unsigned\~short\~ port );
+.YS
+.SY unsigned\~int\~inl_p(
+.BI unsigned\~short\~ port );
+.YS
+.P
+.SY void\~outb(
+.BI unsigned\~char\~ value ,
+.BI unsigned\~short\~ port );
+.YS .
+.SY void\~outb_p(
+.BI unsigned\~char\~ value ,
+.BI unsigned\~short\~ port );
+.YS .
+.SY void\~outw(
+.BI unsigned\~short\~ value ,
+.BI unsigned\~short\~ port );
+.YS .
+.SY void\~outw_p(
+.BI unsigned\~short\~ value ,
+.BI unsigned\~short\~ port );
+.YS .
+.SY void\~outl(
+.BI unsigned\~int\~ value ,
+.BI unsigned\~short\~ port );
+.YS .
+.SY void\~outl_p(
+.BI unsigned\~int\~ value ,
+.BI unsigned\~short\~ port );
+.YS .
+.P
+.SY void\~insb(
+unsigned\~long\~count;
+.br
+.BI unsigned\~short\~ port ,
+.BI void\~ addr [ count ],
+.BI unsigned\~long\~ count );
+.YS .
+.SY void\~insw(
+unsigned\~long\~count;
+.br
+.BI unsigned\~short\~ port ,
+.BI void\~ addr [ count ],
+.BI unsigned\~long\~ count );
+.YS .
+.SY void\~insl(
+unsigned\~long\~count;
+.br
+.BI unsigned\~short\~ port ,
+.BI void\~ addr [ count ],
+.BI unsigned\~long\~ count );
+.YS .
+.SY void\~outsb(
+unsigned\~long\~count;
+.br
+.BI unsigned\~short\~ port ,
+.BI const\~void\~ addr [ count ],
+.BI unsigned\~long\~ count );
+.YS .
+.SY void\~outsw(
+unsigned\~long\~count;
+.br
+.BI unsigned\~short\~ port ,
+.BI const\~void\~ addr [ count ],
+.BI unsigned\~long\~ count );
+.YS .
+.SY void\~outsl(
+unsigned\~long\~count;
+.br
+.BI unsigned\~short\~ port ,
+.BI const\~void\~ addr [ count ],
+.BI unsigned\~long\~ count );
+.YS
 .SH DESCRIPTION
 This family of functions is used to do low-level port input and output.
 The out* functions do port output,

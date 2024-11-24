@@ -15,44 +15,94 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B "#include <argz.h>"
-.P
-.BI "error_t argz_add(char **restrict " argz ", size_t *restrict " argz_len ,
-.BI "                const char *restrict " str );
-.P
-.BI "error_t argz_add_sep(char **restrict " argz \
-", size_t *restrict " argz_len ,
-.BI "                const char *restrict " str ", int " delim );
-.P
-.BI "error_t argz_append(char **restrict " argz ", size_t *restrict " argz_len ,
-.BI "                const char *restrict " buf ", size_t " buf_len );
-.P
-.BI "size_t argz_count(const char *" argz ", size_t " argz_len );
-.P
-.BI "error_t argz_create(char *const " argv "[], char **restrict " argz ,
-.BI "                size_t *restrict " argz_len );
-.P
-.BI "error_t argz_create_sep(const char *restrict " str ", int " sep ,
-.BI "                char **restrict " argz ", size_t *restrict " argz_len );
-.P
-.BI "void argz_delete(char **restrict " argz ", size_t *restrict " argz_len ,
-.BI "                char *restrict " entry );
-.P
-.BI "void argz_extract(const char *restrict " argz ", size_t " argz_len ,
-.BI "                char **restrict " argv );
-.P
-.BI "error_t argz_insert(char **restrict " argz ", size_t *restrict " argz_len ,
-.BI "                char *restrict " before ", const char *restrict " entry );
-.P
-.BI "char *argz_next(const char *restrict " argz ", size_t " argz_len ,
-.BI "                const char *restrict " entry );
-.P
-.BI "error_t argz_replace(char **restrict " argz \
-", size_t *restrict " argz_len ,
-.BI "                const char *restrict " str ", const char *restrict " with ,
-.BI "                unsigned int *restrict " replace_count );
-.P
-.BI "void argz_stringify(char *" argz ", size_t " len ", int " sep );
 .fi
+.P
+.SY error_t\~argz_add(
+.BI char\~**restrict\~ argz ,
+.BI size_t\~*restrict\~ argz_len ,
+.br
+.BI const\~char\~*restrict\~ str );
+.YS .
+.P
+.SY error_t\~argz_add_sep(
+.BI char\~**restrict\~ argz ,
+.BI size_t\~*restrict\~ argz_len ,
+.br
+.BI const\~char\~*restrict\~ str ,
+.BI int\~ delim );
+.YS .
+.P
+.SY error_t\~argz_append(
+.BI char\~**restrict\~ argz ,
+.BI size_t\~*restrict\~ argz_len ,
+.br
+.BI const\~char\~*restrict\~ buf ,
+.BI size_t\~ buf_len );
+.YS .
+.P
+.SY size_t\~argz_count(
+.BI const\~char\~* argz ,
+.BI size_t\~ argz_len );
+.YS .
+.P
+.SY error_t\~argz_create(
+.BI char\~*const\~ argv [],
+.br
+.BI char\~**restrict\~ argz ,
+.BI size_t\~*restrict\~ argz_len );
+.YS .
+.P
+.SY error_t\~argz_create_sep(
+.BI const\~char\~*restrict\~ str ,
+.BI int\~ sep ,
+.br
+.BI char\~**restrict\~ argz ,
+.BI size_t\~*restrict\~ argz_len );
+.YS .
+.P
+.SY void\~argz_delete(
+.BI char\~**restrict\~ argz ,
+.BI size_t\~*restrict\~ argz_len ,
+.br
+.BI char\~*restrict\~ entry );
+.YS .
+.P
+.SY void\~argz_extract(
+.BI const\~char\~*restrict\~ argz ,
+.BI size_t\~ argz_len ,
+.br
+.BI char\~**restrict\~ argv );
+.YS .
+.P
+.SY error_t\~argz_insert(
+.BI char\~**restrict\~ argz ,
+.BI size_t\~*restrict\~ argz_len ,
+.br
+.BI char\~*restrict\~ before ,
+.BI const\~char\~*restrict\~ entry );
+.YS .
+.P
+.SY char\~*argz_next(
+.BI const\~char\~*restrict\~ argz ,
+.BI size_t\~ argz_len ,
+.br
+.BI const\~char\~*restrict\~ entry );
+.YS .
+.P
+.SY error_t\~argz_replace(
+.BI char\~**restrict\~ argz ,
+.BI size_t\~*restrict\~ argz_len ,
+.br
+.BI const\~char\~*restrict\~ str ,
+.BI const\~char\~*restrict\~ with ,
+.BI unsigned\~int\~*restrict\~ replace_count );
+.YS .
+.P
+.SY void\~argz_stringify(
+.BI char\~* argz ,
+.BI size_t\~ len ,
+.BI int\~ sep );
+.YS
 .SH DESCRIPTION
 These functions are glibc-specific.
 .P

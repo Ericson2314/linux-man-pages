@@ -14,12 +14,23 @@ Standard C library
 .BR "#include <linux/signal.h>" "     /* Definition of " SI_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_rt_sigqueueinfo, pid_t " tgid ,
-.BI "            int " sig ", siginfo_t *" info );
-.BI "int syscall(SYS_rt_tgsigqueueinfo, pid_t " tgid ", pid_t " tid ,
-.BI "            int " sig ", siginfo_t *" info );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_rt_sigqueueinfo,
+.BI pid_t\~ tgid ,
+.br
+.BI int\~ sig ,
+.BI siginfo_t\~* info );
+.YS
+.SY int\~syscall(
+.B SYS_rt_tgsigqueueinfo,
+.BI pid_t\~ tgid ,
+.BI pid_t\~ tid ,
+.br
+.BI int\~ sig ,
+.BI siginfo_t\~* info );
+.YS
 .P
 .IR Note :
 There are no glibc wrappers for these system calls;

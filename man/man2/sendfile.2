@@ -12,9 +12,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/sendfile.h>
+.fi
 .P
-.BI "ssize_t sendfile(int" " out_fd" ", int" " in_fd" ", off_t *_Nullable " offset ,
-.BI "                 size_t " count );
+.SY ssize_t\~sendfile(
+.BI int\~ out_fd ,
+.BI int\~ in_fd ,
+.BI off_t\~*_Nullable\~ offset ,
+.BI size_t\~ count );
+.YS
 .\" The below is too ugly.  Comments about glibc versions belong
 .\" in the notes, not in the header.
 .\"
@@ -28,7 +33,6 @@ Standard C library
 .\"                       offset ", size_t" " count" )
 .\" .B #endif
 .\"
-.fi
 .SH DESCRIPTION
 .BR sendfile ()
 copies data between one file descriptor and another.

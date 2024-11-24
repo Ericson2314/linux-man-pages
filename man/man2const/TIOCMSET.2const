@@ -22,14 +22,40 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " TIOC* " constants */"
 .B #include <sys/ioctl.h>
+.fi
 .P
-.BI "int ioctl(int " fd ", TIOCMGET, int *" argp );
-.BI "int ioctl(int " fd ", TIOCMSET, const int *" argp );
-.BI "int ioctl(int " fd ", TIOCMBIC, const int *" argp );
-.BI "int ioctl(int " fd ", TIOCMBIS, const int *" argp );
-.BI "int ioctl(int " fd ", TIOCMIWAIT, int " arg );
-.BI "int ioctl(int " fd ", TIOCGICOUNT, struct serial_icounter_struct *" argp );
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCMGET,
+.BI int\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCMSET,
+.BI const\~int\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCMBIC,
+.BI const\~int\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCMBIS,
+.BI const\~int\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCMIWAIT,
+.BI int\~ arg );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCGICOUNT,
+.BI struct\~serial_icounter_struct\~* argp );
+.YS
 .P
+.nf
 .B #include <linux/serial.h>
 .P
 .B struct serial_icounter_struct;

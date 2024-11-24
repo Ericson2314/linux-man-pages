@@ -13,10 +13,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/epoll.h>
-.P
-.BI "int epoll_create(int " size );
-.BI "int epoll_create1(int " flags );
 .fi
+.P
+.SY int\~epoll_create(
+.BI int\~ size );
+.YS
+.SY int\~epoll_create1(
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 .BR epoll_create ()
 creates a new

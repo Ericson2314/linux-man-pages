@@ -14,12 +14,16 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "int pthread_mutexattr_getrobust(const pthread_mutexattr_t *" attr ,
-.BI "                                int *" robustness ");"
-.BI "int pthread_mutexattr_setrobust(pthread_mutexattr_t *" attr ,
-.BI "                                int " robustness ");"
 .fi
+.P
+.SY int\~pthread_mutexattr_getrobust(
+.BI const\~pthread_mutexattr_t\~* attr ,
+.BI int\~* robustness );
+.YS
+.SY int\~pthread_mutexattr_setrobust(
+.BI pthread_mutexattr_t\~* attr ,
+.BI int\~ robustness );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

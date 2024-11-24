@@ -14,10 +14,14 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "int pthread_setconcurrency(int " new_level );
-.BI "int pthread_getconcurrency(" void );
 .fi
+.P
+.SY int\~pthread_setconcurrency(
+.BI int\~ new_level );
+.YS
+.SY int\~pthread_getconcurrency(
+.B void );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_setconcurrency ()

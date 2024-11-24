@@ -14,9 +14,12 @@ Standard C library
 .nf
 .B #include <sys/types.h>
 .B #include <netinet/in.h>
-.P
-.BI "int bindresvport(int " sockfd ", struct sockaddr_in *" sin );
 .fi
+.P
+.SY int\~bindresvport(
+.BI int\~ sockfd ,
+.BI struct\~sockaddr_in\~* sin );
+.YS
 .SH DESCRIPTION
 .BR bindresvport ()
 is used to bind the socket referred to by the

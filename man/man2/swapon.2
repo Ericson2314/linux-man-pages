@@ -17,10 +17,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/swap.h>
-.P
-.BI "int swapon(const char *" path ", int " swapflags );
-.BI "int swapoff(const char *" path );
 .fi
+.P
+.SY int\~swapon(
+.BI const\~char\~* path ,
+.BI int\~ swapflags );
+.YS
+.SY int\~swapoff(
+.BI const\~char\~* path );
+.YS
 .SH DESCRIPTION
 .BR swapon ()
 sets the swap area to the file or block device specified by

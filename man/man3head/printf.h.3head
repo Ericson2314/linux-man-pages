@@ -33,12 +33,19 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <printf.h>
-.P
-.BI "int register_printf_specifier(int " spec ", printf_function " func ,
-.BI "                              printf_arginfo_size_function " arginfo );
-.BI "int register_printf_modifier(const wchar_t *" str );
-.BI "int register_printf_type(printf_va_arg_function " fct );
 .fi
+.P
+.SY int\~register_printf_specifier(
+.BI int\~ spec ,
+.BI printf_function\~ func ,
+.BI printf_arginfo_size_function\~ arginfo );
+.YS
+.SY int\~register_printf_modifier(
+.BI const\~wchar_t\~* str );
+.YS
+.SY int\~register_printf_type(
+.BI printf_va_arg_function\~ fct );
+.YS
 .SS Callbacks
 .nf
 .BI "typedef int printf_function(FILE *" stream ", const struct printf_info *" info ,

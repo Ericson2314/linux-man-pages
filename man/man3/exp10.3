@@ -14,11 +14,17 @@ Math library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <math.h>
-.P
-.BI "double exp10(double " x );
-.BI "float exp10f(float " x );
-.BI "long double exp10l(long double " x );
 .fi
+.P
+.SY double\~exp10(
+.BI double\~ x );
+.YS
+.SY float\~exp10f(
+.BI float\~ x );
+.YS
+.SY long\~double\~exp10l(
+.BI long\~double\~ x );
+.YS
 .SH DESCRIPTION
 These functions return the value of 10
 raised to the power of

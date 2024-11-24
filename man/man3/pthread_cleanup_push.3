@@ -13,10 +13,15 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "void pthread_cleanup_push(typeof(void (void *)) *" routine ", void *" arg );
-.BI "void pthread_cleanup_pop(int " execute );
 .fi
+.P
+.SY void\~pthread_cleanup_push(
+.BI typeof(void\~(void\~*))\~* routine ,
+.BI void\~* arg );
+.YS
+.SY void\~pthread_cleanup_pop(
+.BI int\~ execute );
+.YS
 .SH DESCRIPTION
 These functions manipulate the calling thread's stack of
 thread-cancelation clean-up handlers.

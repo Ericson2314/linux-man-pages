@@ -12,10 +12,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/socket.h>
-.P
-.BI "int getpeername(int " sockfd ", struct sockaddr *restrict " addr ,
-.BI "                socklen_t *restrict " addrlen );
 .fi
+.P
+.SY int\~getpeername(
+.BI int\~ sockfd ,
+.BI struct\~sockaddr\~*restrict\~ addr ,
+.BI socklen_t\~*restrict\~ addrlen );
+.YS
 .SH DESCRIPTION
 .BR getpeername ()
 returns the address of the peer connected to the socket

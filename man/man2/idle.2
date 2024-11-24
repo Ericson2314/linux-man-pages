@@ -9,9 +9,11 @@ idle \- make process 0 idle
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.B [[deprecated]] int idle(void);
 .fi
+.P
+.SY [[deprecated]]\~int\~idle(
+.B void);
+.YS
 .SH DESCRIPTION
 .BR idle ()
 is an internal system call used during bootstrap.

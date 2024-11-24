@@ -16,12 +16,20 @@ Standard C library
 .BR "                                 _LINUX_CAPABILITY_*" " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_capget, cap_user_header_t " hdrp ,
-.BI "            cap_user_data_t " datap );
-.BI "int syscall(SYS_capset, cap_user_header_t " hdrp ,
-.BI "            const cap_user_data_t " datap );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_capget,
+.BI cap_user_header_t\~ hdrp ,
+.br
+.BI cap_user_data_t\~ datap );
+.YS
+.SY int\~syscall(
+.B SYS_capset,
+.BI cap_user_header_t\~ hdrp ,
+.br
+.BI const\~cap_user_data_t\~ datap );
+.YS
 .P
 .IR Note :
 glibc provides no wrappers for these system calls,

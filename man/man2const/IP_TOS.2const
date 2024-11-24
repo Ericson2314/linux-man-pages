@@ -14,12 +14,24 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_TOS,
-.BI "               const\~int\~*" tos ,\~sizeof(int));
-.BI int\~getsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_TOS,
-.BI "               int\~*" tos ,\~sizeof(int));
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_TOS,
+.br
+.BI const\~int\~* tos ,
+.B sizeof(int));
+.YS
+.SY int\~getsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_TOS,
+.br
+.BI int\~* tos ,
+.B sizeof(int));
+.YS
 .SH DESCRIPTION
 Set or receive the Type-Of-Service (TOS) field that is sent
 with every IP packet originating from this socket.

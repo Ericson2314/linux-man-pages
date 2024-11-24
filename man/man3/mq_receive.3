@@ -13,19 +13,34 @@ Real-time library
 .SH SYNOPSIS
 .nf
 .B #include <mqueue.h>
+.fi
 .P
-.BR ssize_t\~mq_receive( size_t\~msg_len;
-.BI "                   mqd_t " mqdes ", char " msg_ptr [ msg_len ],
-.BI "                   size_t " msg_len ", unsigned int *" msg_prio );
+.SY ssize_t\~mq_receive(
+size_t\~msg_len;
+.br
+.BI mqd_t\~ mqdes ,
+.BI char\~ msg_ptr [ msg_len ],
+.br
+.BI size_t\~ msg_len ,
+.BI unsigned\~int\~* msg_prio );
+.YS .
 .P
+.nf
 .B #include <time.h>
 .B #include <mqueue.h>
-.P
-.BR ssize_t\~mq_timedreceive( size_t\~msg_len;
-.BI "                   mqd_t " mqdes ", char *restrict " msg_ptr [ msg_len ],
-.BI "                   size_t " msg_len ", unsigned int *restrict " msg_prio ,
-.BI "                   const struct timespec *restrict " abs_timeout );
 .fi
+.P
+.SY ssize_t\~mq_timedreceive(
+size_t\~msg_len;
+.br
+.BI mqd_t\~ mqdes ,
+.BI char\~*restrict\~ msg_ptr [ msg_len ],
+.br
+.BI size_t\~ msg_len ,
+.BI unsigned\~int\~*restrict\~ msg_prio ,
+.br
+.BI const\~struct\~timespec\~*restrict\~ abs_timeout );
+.YS
 .P
 .ad l
 .RS -4

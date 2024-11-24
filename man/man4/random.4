@@ -8,10 +8,14 @@
 random, urandom \- kernel random number source devices
 .SH SYNOPSIS
 .nf
-#include <linux/random.h>
-.P
-.BI "int ioctl(" fd ", RND" request ", " param ");"
+.B #include <linux/random.h>
 .fi
+.P
+.SY int\~ioctl(
+.IB fd ,
+.BI RND request ,
+.IB param );
+.YS
 .SH DESCRIPTION
 The character special files
 .I /dev/random

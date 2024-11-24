@@ -15,34 +15,74 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .BR "#include <netdb.h>    " "/* Or <unistd.h> on some systems */"
-.P
-.BI "int rcmd(char **restrict " ahost ", unsigned short " inport ,
-.BI "            const char *restrict " locuser ,
-.BI "            const char *restrict " remuser ,
-.BI "            const char *restrict " cmd ", int *restrict " fd2p );
-.P
-.BI "int rresvport(int *" port );
-.P
-.BI "int iruserok(uint32_t " raddr ", int " superuser ,
-.BI "            const char *" ruser ", const char *" luser );
-.BI "int ruserok(const char *" rhost ", int " superuser ,
-.BI "            const char *" ruser ", const char *" luser );
-.P
-.BI "int rcmd_af(char **restrict " ahost ", unsigned short " inport ,
-.BI "            const char *restrict " locuser ,
-.BI "            const char *restrict " remuser ,
-.BI "            const char *restrict " cmd ", int *restrict " fd2p ,
-.BI "            sa_family_t " af );
-.P
-.BI "int rresvport_af(int *" port ", sa_family_t " af );
-.P
-.BI "int iruserok_af(const void *restrict " raddr ", int " superuser ,
-.BI "            const char *restrict " ruser ", const char *restrict " luser ,
-.BI "            sa_family_t " af );
-.BI "int ruserok_af(const char *" rhost ", int " superuser ,
-.BI "            const char *" ruser ", const char *" luser ,
-.BI "            sa_family_t " af );
 .fi
+.P
+.SY int\~rcmd(
+.BI char\~**restrict\~ ahost ,
+.BI unsigned\~short\~ inport ,
+.br
+.BI const\~char\~*restrict\~ locuser ,
+.BI const\~char\~*restrict\~ remuser ,
+.br
+.BI const\~char\~*restrict\~ cmd ,
+.BI int\~*restrict\~ fd2p );
+.YS .
+.P
+.SY int\~rresvport(
+.BI int\~* port );
+.YS .
+.P
+.SY int\~iruserok(
+.BI uint32_t\~ raddr ,
+.BI int\~ superuser ,
+.br
+.BI const\~char\~* ruser ,
+.BI const\~char\~* luser );
+.YS .
+.SY int\~ruserok(
+.BI const\~char\~* rhost ,
+.BI int\~ superuser ,
+.br
+.BI const\~char\~* ruser ,
+.BI const\~char\~* luser );
+.YS .
+.P
+.SY int\~rcmd_af(
+.BI char\~**restrict\~ ahost ,
+.BI unsigned\~short\~ inport ,
+.br
+.BI const\~char\~*restrict\~ locuser ,
+.BI const\~char\~*restrict\~ remuser ,
+.br
+.BI const\~char\~*restrict\~ cmd ,
+.BI int\~*restrict\~ fd2p ,
+.br
+.BI sa_family_t\~ af );
+.YS .
+.P
+.SY int\~rresvport_af(
+.BI int\~* port ,
+.BI sa_family_t\~ af );
+.YS .
+.P
+.SY int\~iruserok_af(
+.BI const\~void\~*restrict\~ raddr ,
+.BI int\~ superuser ,
+.br
+.BI const\~char\~*restrict\~ ruser ,
+.BI const\~char\~*restrict\~ luser ,
+.br
+.BI sa_family_t\~ af );
+.YS .
+.SY int\~ruserok_af(
+.BI const\~char\~* rhost ,
+.BI int\~ superuser ,
+.br
+.BI const\~char\~* ruser ,
+.BI const\~char\~* luser ,
+.br
+.BI sa_family_t\~ af );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

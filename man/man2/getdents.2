@@ -14,17 +14,27 @@ Standard C library
 .nf
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
+.fi
 .P
-.BI "long syscall(SYS_getdents, unsigned int " fd \
-", struct linux_dirent *" dirp ,
-.BI "             unsigned int " count );
+.SY long\~syscall(
+.B SYS_getdents,
+.BI unsigned\~int\~ fd ,
+.BI struct\~linux_dirent\~* dirp ,
+.BI unsigned\~int\~ count );
+.YS .
 .P
+.nf
 .BR "#define _GNU_SOURCE" "           /* See feature_test_macros(7) */"
 .B #include <dirent.h>
-.P
-.BR ssize_t\~getdents64( size_t\~count;
-.BI "                   int " fd ", void " dirp [ count "], size_t " count );
 .fi
+.P
+.SY ssize_t\~getdents64(
+size_t\~count;
+.br
+.BI int\~ fd ,
+.BI void\~ dirp [ count ],
+.BI size_t\~ count );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

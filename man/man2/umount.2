@@ -14,10 +14,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B "#include <sys/mount.h>"
-.P
-.BI "int umount(const char *" target );
-.BI "int umount2(const char *" target ", int " flags );
 .fi
+.P
+.SY int\~umount(
+.BI const\~char\~* target );
+.YS
+.SY int\~umount2(
+.BI const\~char\~* target ,
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 .BR umount ()
 and

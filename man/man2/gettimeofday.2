@@ -12,14 +12,22 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/time.h>
+.fi
 .P
 .B [[deprecated]]
-.BI "int gettimeofday(struct timeval *restrict " tv ,
-.BI "                 struct timezone *_Nullable restrict " tz );
+.br
+.SY int\~gettimeofday(
+.BI struct\~timeval\~*restrict\~ tv ,
+.br
+.BI struct\~timezone\~*_Nullable\~restrict\~ tz );
+.YS
 .B [[deprecated]]
-.BI "int settimeofday(const struct timeval *" tv ,
-.BI "                 const struct timezone *_Nullable " tz );
-.fi
+.br
+.SY int\~settimeofday(
+.BI const\~struct\~timeval\~* tv ,
+.br
+.BI const\~struct\~timezone\~*_Nullable\~ tz );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

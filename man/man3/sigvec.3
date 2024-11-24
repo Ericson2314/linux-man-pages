@@ -13,16 +13,32 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <signal.h>
-.P
-.BI "[[deprecated]] int sigvec(int " sig ", const struct sigvec *" vec ,
-.BI "                          struct sigvec *" ovec );
-.P
-.BI "[[deprecated]] int sigmask(int " signum );
-.P
-.BI "[[deprecated]] int sigblock(int " mask );
-.BI "[[deprecated]] int sigsetmask(int " mask );
-.B [[deprecated]] int siggetmask(void);
 .fi
+.P
+.B [[deprecated]]
+.SY int\~sigvec(
+.BI int\~ sig ,
+.BI const\~struct\~sigvec\~* vec ,
+.BI struct\~sigvec\~* ovec );
+.YS
+.P
+.B [[deprecated]]
+.SY int\~sigmask(
+.BI int\~ signum );
+.YS
+.P
+.B [[deprecated]]
+.SY int\~sigblock(
+.BI int\~ mask );
+.YS
+.B [[deprecated]]
+.SY int\~sigsetmask(
+.BI int\~ mask );
+.YS
+.B [[deprecated]]
+.SY int\~siggetmask(
+.B void);
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

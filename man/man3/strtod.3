@@ -13,14 +13,23 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "double strtod(const char *restrict " nptr ,
-.BI "              char **_Nullable restrict " endptr );
-.BI "float strtof(const char *restrict " nptr ,
-.BI "              char **_Nullable restrict " endptr );
-.BI "long double strtold(const char *restrict " nptr ,
-.BI "              char **_Nullable restrict " endptr );
 .fi
+.P
+.SY double\~strtod(
+.BI const\~char\~*restrict\~ nptr ,
+.br
+.BI char\~**_Nullable\~restrict\~ endptr );
+.YS .
+.SY float\~strtof(
+.BI const\~char\~*restrict\~ nptr ,
+.br
+.BI char\~**_Nullable\~restrict\~ endptr );
+.YS .
+.SY long\~double\~strtold(
+.BI const\~char\~*restrict\~ nptr ,
+.br
+.BI char\~**_Nullable\~restrict\~ endptr );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

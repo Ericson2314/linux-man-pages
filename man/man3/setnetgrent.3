@@ -14,20 +14,40 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <netdb.h>
-.P
-.BI "int setnetgrent(const char *" netgroup );
-.B "void endnetgrent(void);"
-.P
-.BI "int getnetgrent(char **restrict " host ,
-.BI "            char **restrict " user ", char **restrict " domain );
-.BR int\~getnetgrent_r( size_t\~size;
-.BI "            char **restrict " host ,
-.BI "            char **restrict " user ", char **restrict " domain ,
-.BI "            char " buf "[restrict " size "], size_t " size );
-.P
-.BI "int innetgr(const char *" netgroup ", const char *" host ,
-.BI "            const char *" user ", const char *" domain );
 .fi
+.P
+.SY int\~setnetgrent(
+.BI const\~char\~* netgroup );
+.YS
+.SY void\~endnetgrent(
+.B void);
+.YS
+.P
+.SY int\~getnetgrent(
+.BI char\~**restrict\~ host ,
+.br
+.BI char\~**restrict\~ user ,
+.BI char\~**restrict\~ domain );
+.YS .
+.SY int\~getnetgrent_r(
+size_t\~size;
+.br
+.BI char\~**restrict\~ host ,
+.br
+.BI char\~**restrict\~ user ,
+.BI char\~**restrict\~ domain ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size );
+.YS .
+.P
+.SY int\~innetgr(
+.BI const\~char\~* netgroup ,
+.BI const\~char\~* host ,
+.br
+.BI const\~char\~* user ,
+.BI const\~char\~* domain );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -16,9 +16,12 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " TIOCCONS " */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", TIOCCONS);"
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCCONS);
+.YS
 .SH DESCRIPTION
 Redirect output that would have gone to
 .I /dev/console

@@ -16,12 +16,23 @@ Standard C library
 .BR "#include <sched.h>" "            /* Definition of " SCHED_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_sched_setattr, pid_t " pid ", struct sched_attr *" attr ,
-.BI "            unsigned int " flags );
-.BI "int syscall(SYS_sched_getattr, pid_t " pid ", struct sched_attr *" attr ,
-.BI "            unsigned int " size ", unsigned int " flags );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_sched_setattr,
+.BI pid_t\~ pid ,
+.BI struct\~sched_attr\~* attr ,
+.br
+.BI unsigned\~int\~ flags );
+.YS
+.SY int\~syscall(
+.B SYS_sched_getattr,
+.BI pid_t\~ pid ,
+.BI struct\~sched_attr\~* attr ,
+.br
+.BI unsigned\~int\~ size ,
+.BI unsigned\~int\~ flags );
+.YS
 .\" FIXME . Add feature test macro requirements
 .P
 .IR Note :

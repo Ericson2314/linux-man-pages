@@ -16,9 +16,13 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " TCXONC " */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", TCXONC, int " arg );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCXONC,
+.BI int\~ arg );
+.YS
 .SH DESCRIPTION
 Equivalent to
 .IR "tcflow(fd, arg)" .

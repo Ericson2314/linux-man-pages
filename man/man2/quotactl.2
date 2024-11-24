@@ -17,19 +17,30 @@ Standard C library
 " constants"
 .RB    "                        (or " <linux/dqblk_xfs.h> "; see NOTES) */"
 .B #include <sys/quota.h>
+.fi
 .P
-.BI "int quotactl(int " op ", const char *_Nullable " special ", int " id ,
-.BI "             caddr_t " addr );
+.SY int\~quotactl(
+.BI int\~ op ,
+.BI const\~char\~*_Nullable\~ special ,
+.BI int\~ id ,
+.BI caddr_t\~ addr );
+.YS
 .P
+.nf
 .BR "#include <xfs/xqm.h>" " /* Definition of " Q_X* " and " XFS_QUOTA_* \
 " constants"
 .RB    "                        (or " <linux/dqblk_xfs.h> "; see NOTES) */"
 .BR "#include <sys/syscall.h>" "    /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_quotactl_fd, int " fd ", int " op ", int " id \
-", caddr_t " addr );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_quotactl_fd,
+.BI int\~ fd ,
+.BI int\~ op ,
+.BI int\~ id ,
+.BI caddr_t\~ addr );
+.YS
 .SH DESCRIPTION
 The quota system can be used to set per-user, per-group, and per-project limits
 on the amount of disk space used on a filesystem.

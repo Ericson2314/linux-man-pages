@@ -13,12 +13,24 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/wait.h>
+.fi
 .P
-.BI "pid_t wait(int *_Nullable " "wstatus" );
-.BI "pid_t waitpid(pid_t " pid ", int *_Nullable " wstatus ", int " options );
+.SY pid_t\~wait(
+.BI int\~*_Nullable\~ wstatus );
+.YS
+.SY pid_t\~waitpid(
+.BI pid_t\~ pid ,
+.BI int\~*_Nullable\~ wstatus ,
+.BI int\~ options );
+.YS
 .P
-.BI "int waitid(idtype_t " idtype ", id_t " id \
-", siginfo_t *" infop ", int " options );
+.SY int\~waitid(
+.BI idtype_t\~ idtype ,
+.BI id_t\~ id ,
+.BI siginfo_t\~* infop ,
+.BI int\~ options );
+.YS
+.nf
                 /* This is the glibc and POSIX interface; see
                    VERSIONS for information on the raw system call.  */
 .fi

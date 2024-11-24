@@ -13,15 +13,32 @@ Standard C library
 .nf
 .B #include <asm/types.h>
 .B #include <linux/netlink.h>
-.P
-.BI "int NLMSG_ALIGN(size_t " size );
-.BI "int NLMSG_LENGTH(size_t " size );
-.BI "int NLMSG_SPACE(size_t " size );
-.BI "void *NLMSG_DATA(struct nlmsghdr *" nlh );
-.BI "struct nlmsghdr *NLMSG_NEXT(struct nlmsghdr *" nlh ", int " size );
-.BI "int NLMSG_OK(struct nlmsghdr *" nlh ", int " size );
-.BI "int NLMSG_PAYLOAD(struct nlmsghdr *" nlh ", int " size );
 .fi
+.P
+.SY int\~NLMSG_ALIGN(
+.BI size_t\~ size );
+.YS
+.SY int\~NLMSG_LENGTH(
+.BI size_t\~ size );
+.YS
+.SY int\~NLMSG_SPACE(
+.BI size_t\~ size );
+.YS
+.SY void\~*NLMSG_DATA(
+.BI struct\~nlmsghdr\~* nlh );
+.YS
+.SY struct\~nlmsghdr\~*NLMSG_NEXT(
+.BI struct\~nlmsghdr\~* nlh ,
+.BI int\~ size );
+.YS
+.SY int\~NLMSG_OK(
+.BI struct\~nlmsghdr\~* nlh ,
+.BI int\~ size );
+.YS
+.SY int\~NLMSG_PAYLOAD(
+.BI struct\~nlmsghdr\~* nlh ,
+.BI int\~ size );
+.YS
 .SH DESCRIPTION
 .I <linux/netlink.h>
 defines several standard macros to access or create a netlink datagram.

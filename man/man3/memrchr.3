@@ -14,10 +14,15 @@ Standard C library
 .nf
 .BR #define\~_GNU_SOURCE "  // See feature_test_macros(7)"
 .BR #include\~<string.h> "  // see memory.h(3head)"
-.P
-.BR void\~*memrchr( size_t\~n;
-.BI "              const void " s [ n "], int " c ", size_t " n );
 .fi
+.P
+.SY void\~*memrchr(
+size_t\~n;
+.br
+.BI const\~void\~ s [ n ],
+.BI int\~ c ,
+.BI size_t\~ n );
+.YS
 .SH DESCRIPTION
 .BR memrchr ()
 is like

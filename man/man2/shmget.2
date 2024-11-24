@@ -12,9 +12,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/shm.h>
-.P
-.BI "int shmget(key_t " key ", size_t " size ", int " shmflg );
 .fi
+.P
+.SY int\~shmget(
+.BI key_t\~ key ,
+.BI size_t\~ size ,
+.BI int\~ shmflg );
+.YS
 .SH DESCRIPTION
 .BR shmget ()
 returns the identifier of the System\ V shared memory segment

@@ -9,9 +9,12 @@ bdflush \- start, flush, or tune buffer-dirty-flush daemon
 .SH SYNOPSIS
 .nf
 .B #include <sys/kdaemon.h>
-.P
-.BI "int bdflush(int " func ", long " data );
 .fi
+.P
+.SY int\~bdflush(
+.BI int\~ func ,
+.BI long\~ data );
+.YS
 .SH DESCRIPTION
 This system call used to turn the calling process into the
 .I bdflush

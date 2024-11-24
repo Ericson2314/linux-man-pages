@@ -13,16 +13,29 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/mman.h>
+.fi
 .P
-.BR int\~mprotect( size_t\~size;
-.BI "             void " addr [ size "], size_t " size ", int " prot );
+.SY int\~mprotect(
+size_t\~size;
+.br
+.BI void\~ addr [ size ],
+.BI size_t\~ size ,
+.BI int\~ prot );
+.YS .
 .P
+.nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <sys/mman.h>
-.P
-.BR int\~pkey_mprotect( size_t\~size;
-.BI "             void " addr [ size "], size_t " size ", int " prot ", int " pkey ");"
 .fi
+.P
+.SY int\~pkey_mprotect(
+size_t\~size;
+.br
+.BI void\~ addr [ size ],
+.BI size_t\~ size ,
+.BI int\~ prot ,
+.BI int\~ pkey );
+.YS
 .SH DESCRIPTION
 .BR mprotect ()
 changes the access protections for the calling process's memory pages

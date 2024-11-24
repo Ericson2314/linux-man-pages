@@ -36,59 +36,148 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/queue.h>
-.P
-.B TAILQ_ENTRY(TYPE);
-.P
-.B TAILQ_HEAD(HEADNAME, TYPE);
-.BI "TAILQ_HEAD TAILQ_HEAD_INITIALIZER(TAILQ_HEAD " head );
-.BI "void TAILQ_INIT(TAILQ_HEAD *" head );
-.P
-.BI "int TAILQ_EMPTY(TAILQ_HEAD *" head );
-.P
-.BI "void TAILQ_INSERT_HEAD(TAILQ_HEAD *" head ,
-.BI "                         struct TYPE *" elm ", TAILQ_ENTRY " NAME );
-.BI "void TAILQ_INSERT_TAIL(TAILQ_HEAD *" head ,
-.BI "                         struct TYPE *" elm ", TAILQ_ENTRY " NAME );
-.BI "void TAILQ_INSERT_BEFORE(struct TYPE *" listelm ,
-.BI "                         struct TYPE *" elm ", TAILQ_ENTRY " NAME );
-.BI "void TAILQ_INSERT_AFTER(TAILQ_HEAD *" head ", struct TYPE *" listelm ,
-.BI "                         struct TYPE *" elm ", TAILQ_ENTRY " NAME );
-.P
-.BI "struct TYPE *TAILQ_FIRST(TAILQ_HEAD *" head );
-.BI "struct TYPE *TAILQ_LAST(TAILQ_HEAD *" head ", HEADNAME);"
-.BI "struct TYPE *TAILQ_PREV(struct TYPE *" elm ", HEADNAME, TAILQ_ENTRY " NAME );
-.BI "struct TYPE *TAILQ_NEXT(struct TYPE *" elm ", TAILQ_ENTRY " NAME );
-.P
-.BI "TAILQ_FOREACH(struct TYPE *" var ", TAILQ_HEAD *" head ,
-.BI "                         TAILQ_ENTRY " NAME );
-.\" .BI "TAILQ_FOREACH_FROM(struct TYPE *" var ", TAILQ_HEAD *" head ,
-.\" .BI "                                TAILQ_ENTRY " NAME );
-.BI "TAILQ_FOREACH_REVERSE(struct TYPE *" var ", TAILQ_HEAD *" head ", HEADNAME,"
-.BI "                         TAILQ_ENTRY " NAME );
-.\" .BI "TAILQ_FOREACH_REVERSE_FROM(struct TYPE *" var ", TAILQ_HEAD *" head ", HEADNAME,"
-.\" .BI "                                TAILQ_ENTRY " NAME );
-.\" .P
-.\" .BI "TAILQ_FOREACH_SAFE(struct TYPE *" var ", TAILQ_HEAD *" head ,
-.\" .BI "                                TAILQ_ENTRY " NAME ,
-.\" .BI "                                struct TYPE *" temp_var );
-.\" .BI "TAILQ_FOREACH_FROM_SAFE(struct TYPE *" var ", TAILQ_HEAD *" head ,
-.\" .BI "                                TAILQ_ENTRY " NAME ,
-.\" .BI "                                struct TYPE *" temp_var );
-.\" .BI "TAILQ_FOREACH_REVERSE_SAFE(struct TYPE *" var ", TAILQ_HEAD *" head ,
-.\" .BI "                                HEADNAME, TAILQ_ENTRY " NAME ,
-.\" .BI "                                struct TYPE *" temp_var );
-.\" .BI "TAILQ_FOREACH_REVERSE_FROM_SAFE(struct TYPE *" var ", TAILQ_HEAD *" head ,
-.\" .BI "                                HEADNAME, TAILQ_ENTRY " NAME ,
-.\" .BI "                                struct TYPE *" temp_var );
-.P
-.BI "void TAILQ_REMOVE(TAILQ_HEAD *" head ", struct TYPE *" elm ,
-.BI "                         TAILQ_ENTRY " NAME );
-.P
-.BI "void TAILQ_CONCAT(TAILQ_HEAD *" head1 ", TAILQ_HEAD *" head2 ,
-.BI "                         TAILQ_ENTRY " NAME );
-.\" .BI "void TAILQ_SWAP(TAILQ_HEAD *" head1 ", TAILQ_HEAD *" head2 ", TYPE,"
-.\" .BI "                                TAILQ_ENTRY " NAME );
 .fi
+.P
+.SY TAILQ_ENTRY(
+.B TYPE);
+.YS
+.P
+.SY TAILQ_HEAD(
+.B HEADNAME,
+.B TYPE);
+.YS
+.SY TAILQ_HEAD\~TAILQ_HEAD_INITIALIZER(
+.BI TAILQ_HEAD\~ head );
+.YS
+.SY void\~TAILQ_INIT(
+.BI TAILQ_HEAD\~* head );
+.YS
+.P
+.SY int\~TAILQ_EMPTY(
+.BI TAILQ_HEAD\~* head );
+.YS
+.P
+.SY void\~TAILQ_INSERT_HEAD(
+.BI TAILQ_HEAD\~* head ,
+.br
+.BI struct\~TYPE\~* elm ,
+.BI TAILQ_ENTRY\~ NAME );
+.YS .
+.SY void\~TAILQ_INSERT_TAIL(
+.BI TAILQ_HEAD\~* head ,
+.br
+.BI struct\~TYPE\~* elm ,
+.BI TAILQ_ENTRY\~ NAME );
+.YS .
+.SY void\~TAILQ_INSERT_BEFORE(
+.BI struct\~TYPE\~* listelm ,
+.br
+.BI struct\~TYPE\~* elm ,
+.BI TAILQ_ENTRY\~ NAME );
+.YS .
+.SY void\~TAILQ_INSERT_AFTER(
+.BI TAILQ_HEAD\~* head ,
+.BI struct\~TYPE\~* listelm ,
+.br
+.BI struct\~TYPE\~* elm ,
+.BI TAILQ_ENTRY\~ NAME );
+.YS .
+.P
+.SY struct\~TYPE\~*TAILQ_FIRST(
+.BI TAILQ_HEAD\~* head );
+.YS .
+.SY struct\~TYPE\~*TAILQ_LAST(
+.BI TAILQ_HEAD\~* head ,
+.B HEADNAME);
+.YS .
+.SY struct\~TYPE\~*TAILQ_PREV(
+.BI struct\~TYPE\~* elm ,
+.B HEADNAME,
+.BI TAILQ_ENTRY\~ NAME );
+.YS .
+.SY struct\~TYPE\~*TAILQ_NEXT(
+.BI struct\~TYPE\~* elm ,
+.BI TAILQ_ENTRY\~ NAME );
+.YS .
+.P
+.SY TAILQ_FOREACH(
+.BI struct\~TYPE\~* var ,
+.BI TAILQ_HEAD\~* head ,
+.br
+.BI TAILQ_ENTRY\~ NAME );
+.YS .
+.\" .SY TAILQ_FOREACH_FROM(
+.\" .BI struct\~TYPE\~* var ,
+.\" .BI TAILQ_HEAD\~* head ,
+.\" .br
+.\" .BI TAILQ_ENTRY\~ NAME );
+.\" .YS .
+.SY TAILQ_FOREACH_REVERSE(
+.BI struct\~TYPE\~* var ,
+.BI TAILQ_HEAD\~* head ,
+.B HEADNAME,
+.br
+.BI TAILQ_ENTRY\~ NAME );
+.YS .
+.\" .SY TAILQ_FOREACH_REVERSE_FROM(
+.\" .BI struct\~TYPE\~* var ,
+.\" .BI TAILQ_HEAD\~* head ,
+.\" .B HEADNAME,
+.\" .br
+.\" .BI TAILQ_ENTRY\~ NAME );
+.\" .YS .
+.\" .P
+.\" .SY TAILQ_FOREACH_SAFE(
+.\" .BI struct\~TYPE\~* var ,
+.\" .BI TAILQ_HEAD\~* head ,
+.\" .br
+.\" .BI TAILQ_ENTRY\~ NAME ,
+.\" .BI struct\~TYPE\~* temp_var );
+.\" .YS .
+.\" .SY TAILQ_FOREACH_FROM_SAFE(
+.\" .BI struct\~TYPE\~* var ,
+.\" .BI TAILQ_HEAD\~* head ,
+.\" .br
+.\" .BI TAILQ_ENTRY\~ NAME ,
+.\" .BI struct\~TYPE\~* temp_var );
+.\" .YS .
+.\" .SY TAILQ_FOREACH_REVERSE_SAFE(
+.\" .BI struct\~TYPE\~* var ,
+.\" .BI TAILQ_HEAD\~* head ,
+.\" .br
+.\" .B HEADNAME,
+.\" .BI TAILQ_ENTRY\~ NAME ,
+.\" .BI struct\~TYPE\~* temp_var );
+.\" .YS .
+.\" .SY TAILQ_FOREACH_REVERSE_FROM_SAFE(
+.\" .BI struct\~TYPE\~* var ,
+.\" .BI TAILQ_HEAD\~* head ,
+.\" .br
+.\" .B HEADNAME,
+.\" .BI TAILQ_ENTRY\~ NAME ,
+.\" .BI struct\~TYPE\~* temp_var );
+.\" .YS .
+.P
+.SY void\~TAILQ_REMOVE(
+.BI TAILQ_HEAD\~* head ,
+.BI struct\~TYPE\~* elm ,
+.br
+.BI TAILQ_ENTRY\~ NAME );
+.YS .
+.P
+.SY void\~TAILQ_CONCAT(
+.BI TAILQ_HEAD\~* head1 ,
+.BI TAILQ_HEAD\~* head2 ,
+.br
+.BI TAILQ_ENTRY\~ NAME );
+.\" .YS .
+.\" .SY void\~TAILQ_SWAP(
+.\" .BI TAILQ_HEAD\~* head1 ,
+.\" .BI TAILQ_HEAD\~* head2 ,
+.\" .B TYPE,
+.\" .br
+.\" .BI TAILQ_ENTRY\~ NAME );
+.YS
 .SH DESCRIPTION
 These macros define and operate on doubly linked tail queues.
 .P

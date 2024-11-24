@@ -14,9 +14,13 @@ Standard C library
 .nf
 .B #define _GNU_SOURCE
 .B #include <fcntl.h>
-.P
-.BI "int fcntl(int " fd ", F_DUPFD_QUERY, int " other );
 .fi
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_DUPFD_QUERY,
+.BI int\~ other );
+.YS
 .SH DESCRIPTION
 Determine whether file descriptors
 .I fd

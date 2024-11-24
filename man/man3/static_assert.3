@@ -11,12 +11,19 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <assert.h>
-.P
-.BI "void static_assert(bool " constant-expression ", const char *" msg );
-.P
-/* Since C23: */
-.BI "void static_assert(bool " constant-expression );
 .fi
+.P
+.SY void\~static_assert(
+.BI bool\~ constant-expression ,
+.BI const\~char\~* msg );
+.YS
+.P
+.nf
+/* Since C23: */
+.fi
+.SY void\~static_assert(
+.BI bool\~ constant-expression );
+.YS
 .SH DESCRIPTION
 This macro is similar to
 .BR assert (3),

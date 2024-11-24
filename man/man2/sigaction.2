@@ -13,11 +13,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <signal.h>
-.P
-.BI "int sigaction(int " signum ,
-.BI "              const struct sigaction *_Nullable restrict " act ,
-.BI "              struct sigaction *_Nullable restrict " oldact );
 .fi
+.P
+.SY int\~sigaction(
+.BI int\~ signum ,
+.BI const\~struct\~sigaction\~*_Nullable\~restrict\~ act ,
+.BI struct\~sigaction\~*_Nullable\~restrict\~ oldact );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

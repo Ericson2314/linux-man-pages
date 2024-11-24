@@ -17,11 +17,23 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_SET_MM, PR_SET_MM_MAP,
-.BI "          struct prctl_mm_map *" map ", unsigned long " size ", 0L);"
-.BI "int prctl(PR_SET_MM, PR_SET_MM_MAP_SIZE, unsigned int *" size ", 0L, 0L);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_MM,
+.B PR_SET_MM_MAP,
+.br
+.BI struct\~prctl_mm_map\~* map ,
+.BI unsigned\~long\~ size ,
+.B 0L);
+.YS
+.SY int\~prctl(
+.B PR_SET_MM,
+.B PR_SET_MM_MAP_SIZE,
+.BI unsigned\~int\~* size ,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 .TP
 .B PR_SET_MM_MAP

@@ -15,11 +15,17 @@ Standard C library
 .B #include <linux/unwind.h>
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BR [[deprecated]]\~long\~syscall( size_t\~buf_size;
-.BI "                            SYS_getunwind, void " buf [ buf_size ],
-.BI "                            size_t " buf_size );
 .fi
+.P
+.B [[deprecated]]
+.br
+.SY long\~syscall(
+size_t\~buf_size;
+.br
+.B SYS_getunwind,
+.BI void\~ buf [ buf_size ],
+.BI size_t\~ buf_size );
+.YS
 .SH DESCRIPTION
 .I Note: this system call is obsolete.
 .P

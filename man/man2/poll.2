@@ -12,16 +12,25 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <poll.h>
+.fi
 .P
-.BI "int poll(struct pollfd *" fds ", nfds_t " nfds ", int " timeout );
+.SY int\~poll(
+.BI struct\~pollfd\~* fds ,
+.BI nfds_t\~ nfds ,
+.BI int\~ timeout );
+.YS .
 .P
+.nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <poll.h>
-.P
-.BI "int ppoll(struct pollfd *" fds ", nfds_t " nfds ,
-.BI "          const struct timespec *_Nullable " tmo_p ,
-.BI "          const sigset_t *_Nullable " sigmask );
 .fi
+.P
+.SY int\~ppoll(
+.BI struct\~pollfd\~* fds ,
+.BI nfds_t\~ nfds ,
+.BI const\~struct\~timespec\~*_Nullable\~ tmo_p ,
+.BI const\~sigset_t\~*_Nullable\~ sigmask );
+.YS
 .SH DESCRIPTION
 .BR poll ()
 performs a similar task to

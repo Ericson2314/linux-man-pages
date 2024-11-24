@@ -12,16 +12,30 @@ Resolver library
 .SH SYNOPSIS
 .nf
 .B #include <arpa/inet.h>
-.P
-.BR int\~inet_net_pton( size_t\~nsize;
-.BI "                  int " af ", const char *" pres ,
-.BI "                  void " netp [ nsize "], size_t " nsize );
-.BR char\~*inet_net_ntop( int\~bits,\~size_t\~psize;
-.BI "                  int " af ,
-.BI "                  const void " netp [( bits " \- CHAR_BIT + 1) / CHAR_BIT],"
-.BI "                  int " bits ,
-.BI "                  char " pres [ psize "], size_t " psize );
 .fi
+.P
+.SY int\~inet_net_pton(
+size_t\~nsize;
+.br
+.BI int\~ af ,
+.BI const\~char\~* pres ,
+.br
+.BI void\~ netp [ nsize ],
+.BI size_t\~ nsize );
+.YS .
+.SY char\~*inet_net_ntop(
+int\~bits,
+size_t\~psize;
+.br
+.BI int\~ af ,
+.br
+.BI const\~void\~ netp [( bits \~\-\~CHAR_BIT\~+\~1)\~/\~CHAR_BIT],
+.br
+.BI int\~ bits ,
+.br
+.BI char\~ pres [ psize ],
+.BI size_t\~ psize );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

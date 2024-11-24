@@ -14,51 +14,114 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BI "int getc_unlocked(FILE *" stream );
-.B "int getchar_unlocked(void);"
-.BI "int putc_unlocked(int " c ", FILE *" stream );
-.BI "int putchar_unlocked(int " c );
-.P
-.BI "void clearerr_unlocked(FILE *" stream );
-.BI "int feof_unlocked(FILE *" stream );
-.BI "int ferror_unlocked(FILE *" stream );
-.BI "int fileno_unlocked(FILE *" stream );
-.BI "int fflush_unlocked(FILE *_Nullable " stream );
-.P
-.BI "int fgetc_unlocked(FILE *" stream );
-.BI "int fputc_unlocked(int " c ", FILE *" stream );
-.P
-.BR size_t\~fread_unlocked( size_t\~size,\~size_t\~n;
-.BI "                      void " ptr "[restrict " size " * " n ],
-.BI "                      size_t " size ", size_t " n ,
-.BI "                      FILE *restrict " stream );
-.BR size_t\~fwrite_unlocked( size_t\~size,\~size_t\~n;
-.BI "                      const void " ptr "[restrict " size " * " n ],
-.BI "                      size_t " size ", size_t " n ,
-.BI "                      FILE *restrict " stream );
-.P
-.BR char\~*fgets_unlocked( int\~n;
-.BI "                      char " s "[restrict " n "], int " n \
-", FILE *restrict " stream );
-.BI "int fputs_unlocked(const char *restrict " s ", FILE *restrict " stream );
-.P
-.B #include <wchar.h>
-.P
-.BI "wint_t getwc_unlocked(FILE *" stream );
-.B "wint_t getwchar_unlocked(void);"
-.BI "wint_t fgetwc_unlocked(FILE *" stream );
-.P
-.BI "wint_t fputwc_unlocked(wchar_t " wc ", FILE *" stream );
-.BI "wint_t putwc_unlocked(wchar_t " wc ", FILE *" stream );
-.BI "wint_t putwchar_unlocked(wchar_t " wc );
-.P
-.BR wchar_t\~*fgetws_unlocked( int\~n;
-.BI "                      wchar_t " ws "[restrict " n "], int " n ,
-.BI "                      FILE *restrict " stream );
-.BI "int fputws_unlocked(const wchar_t *restrict " ws ,
-.BI "                      FILE *restrict " stream );
 .fi
+.P
+.SY int\~getc_unlocked(
+.BI FILE\~* stream );
+.YS
+.SY int\~getchar_unlocked(
+.B void);
+.YS
+.SY int\~putc_unlocked(
+.BI int\~ c ,
+.BI FILE\~* stream );
+.YS
+.SY int\~putchar_unlocked(
+.BI int\~ c );
+.YS
+.P
+.SY void\~clearerr_unlocked(
+.BI FILE\~* stream );
+.YS
+.SY int\~feof_unlocked(
+.BI FILE\~* stream );
+.YS
+.SY int\~ferror_unlocked(
+.BI FILE\~* stream );
+.YS
+.SY int\~fileno_unlocked(
+.BI FILE\~* stream );
+.YS
+.SY int\~fflush_unlocked(
+.BI FILE\~*_Nullable\~ stream );
+.YS
+.P
+.SY int\~fgetc_unlocked(
+.BI FILE\~* stream );
+.YS
+.SY int\~fputc_unlocked(
+.BI int\~ c ,
+.BI FILE\~* stream );
+.YS
+.P
+.SY size_t\~fread_unlocked(
+size_t\~size,
+size_t\~n;
+.br
+.BI void\~ ptr [restrict\~ size \~*\~ n ],
+.BI size_t\~ size ,
+.BI size_t\~ n ,
+.BI FILE\~*restrict\~ stream );
+.YS .
+.SY size_t\~fwrite_unlocked(
+size_t\~size,
+size_t\~n;
+.br
+.BI const\~void\~ ptr [restrict\~ size \~*\~ n ],
+.BI size_t\~ size ,
+.BI size_t\~ n ,
+.BI FILE\~*restrict\~ stream );
+.YS .
+.P
+.SY char\~*fgets_unlocked(
+int\~n;
+.br
+.BI char\~ s [restrict\~ n ],
+.BI int\~ n ,
+.BI FILE\~*restrict\~ stream );
+.YS .
+.SY int\~fputs_unlocked(
+.BI const\~char\~*restrict\~ s ,
+.BI FILE\~*restrict\~ stream );
+.YS
+.P
+.nf
+.B #include <wchar.h>
+.fi
+.P
+.SY wint_t\~getwc_unlocked(
+.BI FILE\~* stream );
+.YS
+.SY wint_t\~getwchar_unlocked(
+.B void);
+.YS
+.SY wint_t\~fgetwc_unlocked(
+.BI FILE\~* stream );
+.YS
+.P
+.SY wint_t\~fputwc_unlocked(
+.BI wchar_t\~ wc ,
+.BI FILE\~* stream );
+.YS .
+.SY wint_t\~putwc_unlocked(
+.BI wchar_t\~ wc ,
+.BI FILE\~* stream );
+.YS .
+.SY wint_t\~putwchar_unlocked(
+.BI wchar_t\~ wc );
+.YS .
+.P
+.SY wchar_t\~*fgetws_unlocked(
+int\~n;
+.br
+.BI wchar_t\~ ws [restrict\~ n ],
+.BI int\~ n ,
+.BI FILE\~*restrict\~ stream );
+.YS .
+.SY int\~fputws_unlocked(
+.BI const\~wchar_t\~*restrict\~ ws ,
+.BI FILE\~*restrict\~ stream );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

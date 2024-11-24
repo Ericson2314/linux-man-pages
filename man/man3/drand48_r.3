@@ -16,29 +16,59 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "int drand48_r(struct drand48_data *restrict " buffer ,
-.BI "              double *restrict " result );
-.BI "int erand48_r(unsigned short " xsubi [3] ","
-.BI "              struct drand48_data *restrict "buffer ,
-.BI "              double *restrict " result ");"
-.P
-.BI "int lrand48_r(struct drand48_data *restrict " buffer ,
-.BI "              long *restrict " result );
-.BI "int nrand48_r(unsigned short " xsubi[3] ","
-.BI "              struct drand48_data *restrict "buffer ,
-.BI "              long *restrict " result ");"
-.P
-.BI "int mrand48_r(struct drand48_data *restrict " buffer ,
-.BI "              long *restrict " result ");"
-.BI "int jrand48_r(unsigned short " xsubi[3] ","
-.BI "              struct drand48_data *restrict " buffer ,
-.BI "              long *restrict " result ");"
-.P
-.BI "int srand48_r(long int " seedval ", struct drand48_data *" buffer ");"
-.BI "int seed48_r(unsigned short " seed16v[3] ", struct drand48_data *" buffer );
-.BI "int lcong48_r(unsigned short " param[7] ", struct drand48_data *" buffer );
 .fi
+.P
+.SY int\~drand48_r(
+.BI struct\~drand48_data\~*restrict\~ buffer ,
+.br
+.BI double\~*restrict\~ result );
+.YS
+.SY int\~erand48_r(
+.BI unsigned\~short\~ xsubi [3] ,
+.br
+.BI struct\~drand48_data\~*restrict\~ buffer ,
+.br
+.BI double\~*restrict\~ result );
+.YS
+.P
+.SY int\~lrand48_r(
+.BI struct\~drand48_data\~*restrict\~ buffer ,
+.br
+.BI long\~*restrict\~ result );
+.YS
+.SY int\~nrand48_r(
+.BI unsigned\~short\~ xsubi[3] ,
+.br
+.BI struct\~drand48_data\~*restrict\~ buffer ,
+.br
+.BI long\~*restrict\~ result );
+.YS
+.P
+.SY int\~mrand48_r(
+.BI struct\~drand48_data\~*restrict\~ buffer ,
+.br
+.BI long\~*restrict\~ result );
+.YS
+.SY int\~jrand48_r(
+.BI unsigned\~short\~ xsubi[3] ,
+.br
+.BI struct\~drand48_data\~*restrict\~ buffer ,
+.br
+.BI long\~*restrict\~ result );
+.YS
+.P
+.SY int\~srand48_r(
+.BI long\~int\~ seedval ,
+.BI struct\~drand48_data\~* buffer );
+.YS .
+.SY int\~seed48_r(
+.BI unsigned\~short\~ seed16v[3] ,
+.BI struct\~drand48_data\~* buffer );
+.YS .
+.SY int\~lcong48_r(
+.BI unsigned\~short\~ param[7] ,
+.BI struct\~drand48_data\~* buffer );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

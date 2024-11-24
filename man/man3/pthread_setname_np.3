@@ -15,11 +15,19 @@ POSIX threads library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <pthread.h>
-.P
-.BI "int pthread_setname_np(pthread_t " thread ", const char *" name );
-.BR int\~pthread_getname_np( size_t\~size;
-.BI "                       pthread_t " thread ", char " name [ size "], size_t " size );
 .fi
+.P
+.SY int\~pthread_setname_np(
+.BI pthread_t\~ thread ,
+.BI const\~char\~* name );
+.YS .
+.SY int\~pthread_getname_np(
+size_t\~size;
+.br
+.BI pthread_t\~ thread ,
+.BI char\~ name [ size ],
+.BI size_t\~ size );
+.YS
 .SH DESCRIPTION
 By default, all the threads created using
 .BR pthread_create ()

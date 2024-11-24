@@ -13,13 +13,22 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.B int pthread_mutexattr_getpshared(
-.BI "                      const pthread_mutexattr_t *restrict " attr ,
-.BI "                      int *restrict " pshared );
-.BI "int pthread_mutexattr_setpshared(pthread_mutexattr_t *" attr ,
-.BI "                      int " pshared );
 .fi
+.P
+.B int
+.br
+.SY pthread_mutexattr_getpshared(
+.BI const\~pthread_mutexattr_t\~*restrict\~ attr ,
+.br
+.BI int\~*restrict\~ pshared );
+.YS
+.B int
+.br
+.SY pthread_mutexattr_setpshared(
+.BI pthread_mutexattr_t\~* attr ,
+.br
+.BI int\~ pshared );
+.YS
 .SH DESCRIPTION
 These functions get and set the process-shared attribute
 in a mutex attributes object.

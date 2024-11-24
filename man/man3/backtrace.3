@@ -33,15 +33,28 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <execinfo.h>
-.P
-.BR int\~backtrace( int\~size;
-.BI "              void *" buffer [ size "], int " size );
-.P
-.BR char\~**backtrace_symbols( int\~size;
-.BI "              void *const " buffer [ size "], int " size );
-.BR void\~backtrace_symbols_fd( int\~size;
-.BI "              void *const " buffer [ size "], int " size ", int " fd );
 .fi
+.P
+.SY int\~backtrace(
+int\~size;
+.br
+.BI void\~* buffer [ size ],
+.BI int\~ size );
+.YS .
+.P
+.SY char\~**backtrace_symbols(
+int\~size;
+.br
+.BI void\~*const\~ buffer [ size ],
+.BI int\~ size );
+.YS .
+.SY void\~backtrace_symbols_fd(
+int\~size;
+.br
+.BI void\~*const\~ buffer [ size ],
+.BI int\~ size ,
+.BI int\~ fd );
+.YS
 .SH DESCRIPTION
 .BR backtrace ()
 returns a backtrace for the calling program,

@@ -14,15 +14,28 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <signal.h>
-.P
-.BI "int sigemptyset(sigset_t *" set );
-.BI "int sigfillset(sigset_t *" set );
-.P
-.BI "int sigaddset(sigset_t *" set ", int " signum );
-.BI "int sigdelset(sigset_t *" set ", int " signum );
-.P
-.BI "int sigismember(const sigset_t *" set ", int " signum );
 .fi
+.P
+.SY int\~sigemptyset(
+.BI sigset_t\~* set );
+.YS
+.SY int\~sigfillset(
+.BI sigset_t\~* set );
+.YS
+.P
+.SY int\~sigaddset(
+.BI sigset_t\~* set ,
+.BI int\~ signum );
+.YS .
+.SY int\~sigdelset(
+.BI sigset_t\~* set ,
+.BI int\~ signum );
+.YS .
+.P
+.SY int\~sigismember(
+.BI const\~sigset_t\~* set ,
+.BI int\~ signum );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

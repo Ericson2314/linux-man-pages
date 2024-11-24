@@ -16,11 +16,15 @@ Standard C library
 .B #include <limits.h>
 .B #include <db.h>
 .B #include <fcntl.h>
-.P
-.BI "DB *dbopen(const char *" path ", int " flags ", int " mode \
-", DBTYPE " type ,
-.BI "           const void *" openinfo );
 .fi
+.P
+.SY DB\~*dbopen(
+.BI const\~char\~* path ,
+.BI int\~ flags ,
+.BI int\~ mode ,
+.BI DBTYPE\~ type ,
+.BI const\~void\~* openinfo );
+.YS
 .SH DESCRIPTION
 .IR "Note well" :
 This page documents interfaces provided up until glibc 2.1.

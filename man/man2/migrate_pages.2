@@ -13,11 +13,14 @@ NUMA (Non-Uniform Memory Access) policy library
 .SH SYNOPSIS
 .nf
 .B #include <numaif.h>
-.P
-.BI "long migrate_pages(int " pid ", unsigned long " maxnode,
-.BI "                   const unsigned long *" old_nodes,
-.BI "                   const unsigned long *" new_nodes );
 .fi
+.P
+.SY long\~migrate_pages(
+.BI int\~ pid ,
+.BI unsigned\~long\~ maxnode,
+.BI const\~unsigned\~long\~* old_nodes,
+.BI const\~unsigned\~long\~* new_nodes );
+.YS
 .SH DESCRIPTION
 .BR migrate_pages ()
 attempts to move all pages of the process

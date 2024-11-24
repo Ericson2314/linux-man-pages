@@ -15,12 +15,18 @@ Standard C library
 .nf
 .BR "#include <linux/msdos_fs.h>" "  /* Definition of " VFAT_* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", VFAT_IOCTL_READDIR_BOTH,"
-.BI "          struct __fat_dirent " entry [2]);
-.BI "int ioctl(int " fd ", VFAT_IOCTL_READDIR_SHORT,"
-.BI "          struct __fat_dirent " entry [2]);
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B VFAT_IOCTL_READDIR_BOTH,
+.BI struct\~__fat_dirent\~ entry [2]);
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B VFAT_IOCTL_READDIR_SHORT,
+.BI struct\~__fat_dirent\~ entry [2]);
+.YS
 .SH DESCRIPTION
 A file or directory on a FAT filesystem always has a short filename
 consisting of up to 8 capital letters, optionally followed by a period

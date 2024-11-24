@@ -14,20 +14,31 @@ Standard C library
 .nf
 .BR "#include <linux/mount.h>" "  /* Definition of struct mnt_id_req constants */"
 .B #include <unistd.h>
+.fi
 .P
-.BR int\~syscall( size_t\~n;
-.BI "            SYS_listmount, struct mnt_id_req *" req ,
-.BI "            uint64_t " mnt_ids [ n "], size_t " n ,
-.BI "            unsigned long " flags );
+.SY int\~syscall(
+size_t\~n;
+.br
+.B SYS_listmount,
+.BI struct\~mnt_id_req\~* req ,
+.br
+.BI uint64_t\~ mnt_ids [ n ],
+.BI size_t\~ n ,
+.br
+.BI unsigned\~long\~ flags );
+.YS
 .P
+.nf
 .B #include <linux/mount.h>
+.fi
 .P
+.EX
 .B struct mnt_id_req {
 .BR "    __u32  size;" "    /* sizeof(struct mnt_id_req) */"
 .BR "    __u64  mnt_id;" "  /* The parent mnt_id being searched */"
 .BR "    __u64  param;" "   /* The next mnt_id we want to find */"
 .B };
-.fi
+.EE
 .P
 .IR Note :
 glibc provides no wrapper for

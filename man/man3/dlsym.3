@@ -14,15 +14,23 @@ Dynamic linking library
 .SH SYNOPSIS
 .nf
 .B #include <dlfcn.h>
+.fi
 .P
-.BI "void *dlsym(void *restrict " handle ", const char *restrict " symbol );
+.SY void\~*dlsym(
+.BI void\~*restrict\~ handle ,
+.BI const\~char\~*restrict\~ symbol );
+.YS .
 .P
+.nf
 .B #define _GNU_SOURCE
 .B #include <dlfcn.h>
-.P
-.BI "void *dlvsym(void *restrict " handle ", const char *restrict " symbol ,
-.BI "             const char *restrict " version );
 .fi
+.P
+.SY void\~*dlvsym(
+.BI void\~*restrict\~ handle ,
+.BI const\~char\~*restrict\~ symbol ,
+.BI const\~char\~*restrict\~ version );
+.YS
 .SH DESCRIPTION
 The function
 .BR dlsym ()

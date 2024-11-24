@@ -13,11 +13,17 @@ Math library
 .SH SYNOPSIS
 .nf
 .B #include <complex.h>
-.P
-.BI "double complex cproj(double complex " z ");"
-.BI "float complex cprojf(float complex " z ");"
-.BI "long double complex cprojl(long double complex " z ");"
 .fi
+.P
+.SY double\~complex\~cproj(
+.BI double\~complex\~ z );
+.YS
+.SY float\~complex\~cprojf(
+.BI float\~complex\~ z );
+.YS
+.SY long\~double\~complex\~cprojl(
+.BI long\~double\~complex\~ z );
+.YS
 .SH DESCRIPTION
 These functions project a point in the plane onto the surface of a
 Riemann Sphere, the one-point compactification of the complex plane.

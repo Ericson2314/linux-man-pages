@@ -13,13 +13,19 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "[[noreturn]] void _exit(int " status );
-.P
-.B #include <stdlib.h>
-.P
-.BI "[[noreturn]] void _Exit(int " status );
 .fi
+.P
+.SY [[noreturn]]\~void\~_exit(
+.BI int\~ status );
+.YS
+.P
+.nf
+.B #include <stdlib.h>
+.fi
+.P
+.SY [[noreturn]]\~void\~_Exit(
+.BI int\~ status );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -13,21 +13,51 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <err.h>
-.P
-.BI "[[noreturn]] void err(int " eval ", const char *" fmt ", ...);"
-.BI "[[noreturn]] void errx(int " eval ", const char *" fmt ", ...);"
-.P
-.BI "void warn(const char *" fmt ", ...);"
-.BI "void warnx(const char *" fmt ", ...);"
-.P
-.B #include <stdarg.h>
-.P
-.BI "[[noreturn]] void verr(int " eval ", const char *" fmt ", va_list " args );
-.BI "[[noreturn]] void verrx(int " eval ", const char *" fmt ", va_list " args );
-.P
-.BI "void vwarn(const char *" fmt ", va_list " args );
-.BI "void vwarnx(const char *" fmt ", va_list " args );
 .fi
+.P
+.SY [[noreturn]]\~void\~err(
+.BI int\~ eval ,
+.BI const\~char\~* fmt ,
+.B ...);
+.YS .
+.SY [[noreturn]]\~void\~errx(
+.BI int\~ eval ,
+.BI const\~char\~* fmt ,
+.B ...);
+.YS
+.P
+.SY void\~warn(
+.BI const\~char\~* fmt ,
+.B ...);
+.YS .
+.SY void\~warnx(
+.BI const\~char\~* fmt ,
+.B ...);
+.YS
+.P
+.nf
+.B #include <stdarg.h>
+.fi
+.P
+.SY [[noreturn]]\~void\~verr(
+.BI int\~ eval ,
+.BI const\~char\~* fmt ,
+.BI va_list\~ args );
+.YS .
+.SY [[noreturn]]\~void\~verrx(
+.BI int\~ eval ,
+.BI const\~char\~* fmt ,
+.BI va_list\~ args );
+.YS
+.P
+.SY void\~vwarn(
+.BI const\~char\~* fmt ,
+.BI va_list\~ args );
+.YS .
+.SY void\~vwarnx(
+.BI const\~char\~* fmt ,
+.BI va_list\~ args );
+.YS
 .SH DESCRIPTION
 The
 .BR err ()

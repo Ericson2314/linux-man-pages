@@ -14,9 +14,13 @@ Standard C library
 .nf
 .B #define _GNU_SOURCE
 .B #include <fcntl.h>
-.P
-.BI "int fcntl(int " fd ", F_NOTIFY, int " arg );
 .fi
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_NOTIFY,
+.BI int\~ arg );
+.YS
 .SH DESCRIPTION
 Provide notification when the directory referred to by
 .I fd

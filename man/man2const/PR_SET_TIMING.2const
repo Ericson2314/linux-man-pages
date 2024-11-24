@@ -16,9 +16,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_TIMING, long " mode );
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_TIMING,
+.BI long\~ mode );
+.YS
 .SH DESCRIPTION
 Set whether to use (normal, traditional) statistical process timing or
 accurate timestamp-based process timing, by passing

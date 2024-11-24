@@ -10,12 +10,30 @@ st \- SCSI tape device
 .SH SYNOPSIS
 .nf
 .B #include <sys/mtio.h>
-.P
-.BI "int ioctl(int " fd ", int " request " [, (void *)" arg3 "]);"
-.BI "int ioctl(int " fd ", MTIOCTOP, (struct mtop *)" mt_cmd );
-.BI "int ioctl(int " fd ", MTIOCGET, (struct mtget *)" mt_status );
-.BI "int ioctl(int " fd ", MTIOCPOS, (struct mtpos *)" mt_pos );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.BI int\~ request
+.RB [ ,\~
+.BI void\~* arg3
+.RB ] );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B MTIOCTOP,
+.BI struct\~mtop\~* mt_cmd );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B MTIOCGET,
+.BI struct\~mtget\~* mt_status );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B MTIOCPOS,
+.BI struct\~mtpos\~* mt_pos );
+.YS
 .SH DESCRIPTION
 The
 .B st

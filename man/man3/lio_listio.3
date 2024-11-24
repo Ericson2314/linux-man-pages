@@ -13,12 +13,18 @@ Real-time library
 .SH SYNOPSIS
 .nf
 .B "#include <aio.h>"
-.P
-.BR int\~lio_listio( int\~n;
-.BI "               int " mode ,
-.BI "               struct aiocb *restrict const " aiocb_list "[restrict " n ],
-.BI "               int " n ", struct sigevent *restrict " sevp );
 .fi
+.P
+.SY int\~lio_listio(
+int\~n;
+.br
+.BI int\~ mode ,
+.br
+.BI struct\~aiocb\~*restrict\~const\~ aiocb_list [restrict\~ n ],
+.BI int\~ n ,
+.br
+.BI struct\~sigevent\~*restrict\~ sevp );
+.YS
 .SH DESCRIPTION
 The
 .BR lio_listio ()

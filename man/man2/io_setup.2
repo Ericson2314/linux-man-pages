@@ -14,9 +14,13 @@ Standard C library
 .B #include <linux/aio_abi.h>
 .BR "#include <sys/syscall.h>" "    /* Definition of SYS_* constants */"
 .B #include <unistd.h>
-.P
-.BI "long\~syscall(SYS_io_setup, unsigned int " n ", aio_context_t *" ctx_idp );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_io_setup,
+.BI unsigned\~int\~ n ,
+.BI aio_context_t\~* ctx_idp );
+.YS
 .SH DESCRIPTION
 .IR Note :
 you probably want to use the

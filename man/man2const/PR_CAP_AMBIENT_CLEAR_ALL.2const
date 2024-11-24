@@ -15,9 +15,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_CAP_AMBIENT, PR_CAP_AMBIENT_CLEAR_ALL, 0L, 0L, 0L);
 .fi
+.P
+.SY int\~prctl(
+.B PR_CAP_AMBIENT,
+.B PR_CAP_AMBIENT_CLEAR_ALL,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 All capabilities will be removed from the ambient capability set.
 .SH RETURN VALUE

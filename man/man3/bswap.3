@@ -12,11 +12,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <byteswap.h>
-.P
-.BI "uint16_t bswap_16(uint16_t " x );
-.BI "uint32_t bswap_32(uint32_t " x );
-.BI "uint64_t bswap_64(uint64_t " x );
 .fi
+.P
+.SY uint16_t\~bswap_16(
+.BI uint16_t\~ x );
+.YS
+.SY uint32_t\~bswap_32(
+.BI uint32_t\~ x );
+.YS
+.SY uint64_t\~bswap_64(
+.BI uint64_t\~ x );
+.YS
 .SH DESCRIPTION
 These functions return a value in which the order of the bytes
 in their 2-, 4-, or 8-byte arguments is reversed.

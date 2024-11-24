@@ -19,12 +19,26 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " T*BRK* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", TCSBRK, int " arg );
-.BI "int ioctl(int " fd ", TCSBRKP, int " arg );
-.BI "int ioctl(int " fd ", TIOCSBRK);"
-.BI "int ioctl(int " fd ", TIOCCBRK);"
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCSBRK,
+.BI int\~ arg );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TCSBRKP,
+.BI int\~ arg );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCSBRK);
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCCBRK);
+.YS
 .SH DESCRIPTION
 .TP
 .B TCSBRK

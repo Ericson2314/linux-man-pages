@@ -14,9 +14,13 @@ Standard C library
 .nf
 .BR "#include <linux/fs.h>" "  /* Definition of op constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", unsigned long " op ", ...);"
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.BI unsigned\~long\~ op ,
+.B ...);
+.YS
 .SH DESCRIPTION
 The following
 .I op

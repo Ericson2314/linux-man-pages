@@ -15,9 +15,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_TAGGED_ADDR_CTRL, long " mode ", 0L, 0L, 0L);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_TAGGED_ADDR_CTRL,
+.BI long\~ mode ,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Controls support for passing tagged user-space addresses to the kernel
 (i.e., addresses where bits 56\[em]63 are not all zero).

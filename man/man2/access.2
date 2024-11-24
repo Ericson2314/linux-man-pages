@@ -14,24 +14,42 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
+.fi
 .P
-.BI "int access(const char *" path ", int " mode );
+.SY int\~access(
+.BI const\~char\~* path ,
+.BI int\~ mode );
+.YS
 .P
+.nf
 .BR "#include <fcntl.h>" "            /* Definition of " AT_* " constants */"
 .B #include <unistd.h>
+.fi
 .P
-.BI "int faccessat(int " dirfd ", const char *" path ", int " mode \
-", int " flags );
-                /* But see C library/kernel differences, below */
+.SY int\~faccessat(
+.BI int\~ dirfd ,
+.br
+.BI const\~char\~* path ,
+.BI int\~ mode ,
+.BI int\~ flags );
+.br
+/* But see C library/kernel differences, below */
+.YS
 .P
+.nf
 .BR "#include <fcntl.h>" "            /* Definition of " AT_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.B int syscall(SYS_faccessat2,
-.BI "            int " dirfd ", const char *" path ", int " mode \
-", int " flags );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_faccessat2,
+.BI int\~ dirfd ,
+.br
+.BI const\~char\~* path ,
+.BI int\~ mode ,
+.BI int\~ flags );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

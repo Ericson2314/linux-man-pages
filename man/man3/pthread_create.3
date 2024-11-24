@@ -12,12 +12,14 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "int pthread_create(pthread_t *restrict " thread ,
-.BI "                   const pthread_attr_t *_Nullable restrict " attr ,
-.BI "                   typeof(void *(void *_Nullable)) *" start_routine ,
-.BI "                   void *_Nullable restrict " arg );
 .fi
+.P
+.SY int\~pthread_create(
+.BI pthread_t\~*restrict\~ thread ,
+.BI const\~pthread_attr_t\~*_Nullable\~restrict\~ attr ,
+.BI typeof(void\~*(void\~*_Nullable))\~* start_routine ,
+.BI void\~*_Nullable\~restrict\~ arg );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_create ()

@@ -20,20 +20,56 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_RTHDR,
-.BI "               const\~int\~*" enable ,\~sizeof(int));
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_AUTHHDR,
-.BI "               const\~int\~*" enable ,\~sizeof(int));
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_DSTOPTS,
-.BI "               const\~int\~*" enable ,\~sizeof(int));
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_HOPOPTS,
-.BI "               const\~int\~*" enable ,\~sizeof(int));
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_FLOWINFO,
-.BI "               const\~int\~*" enable ,\~sizeof(int));
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_HOPLIMIT,
-.BI "               const\~int\~*" enable ,\~sizeof(int));
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_RTHDR,
+.br
+.BI const\~int\~* enable ,
+.B sizeof(int));
+.YS
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_AUTHHDR,
+.br
+.BI const\~int\~* enable ,
+.B sizeof(int));
+.YS
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_DSTOPTS,
+.br
+.BI const\~int\~* enable ,
+.B sizeof(int));
+.YS
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_HOPOPTS,
+.br
+.BI const\~int\~* enable ,
+.B sizeof(int));
+.YS
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_FLOWINFO,
+.br
+.BI const\~int\~* enable ,
+.B sizeof(int));
+.YS
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_HOPLIMIT,
+.br
+.BI const\~int\~* enable ,
+.B sizeof(int));
+.YS
 .SH DESCRIPTION
 Set delivery of control messages for incoming datagrams
 containing extension headers from the received packet.

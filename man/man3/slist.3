@@ -29,42 +29,100 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/queue.h>
-.P
-.B SLIST_ENTRY(TYPE);
-.P
-.B SLIST_HEAD(HEADNAME, TYPE);
-.BI "SLIST_HEAD SLIST_HEAD_INITIALIZER(SLIST_HEAD " head );
-.BI "void SLIST_INIT(SLIST_HEAD *" head );
-.P
-.BI "int SLIST_EMPTY(SLIST_HEAD *" head );
-.P
-.BI "void SLIST_INSERT_HEAD(SLIST_HEAD *" head ,
-.BI "                        struct TYPE *" elm ", SLIST_ENTRY " NAME );
-.BI "void SLIST_INSERT_AFTER(struct TYPE *" listelm ,
-.BI "                        struct TYPE *" elm ", SLIST_ENTRY " NAME );
-.P
-.BI "struct TYPE *SLIST_FIRST(SLIST_HEAD *" head );
-.BI "struct TYPE *SLIST_NEXT(struct TYPE *" elm ", SLIST_ENTRY " NAME );
-.P
-.BI "SLIST_FOREACH(struct TYPE *" var ", SLIST_HEAD *" head ", SLIST_ENTRY " NAME );
-.\" .BI "SLIST_FOREACH_FROM(struct TYPE *" var ", SLIST_HEAD *" head ,
-.\" .BI "                        SLIST_ENTRY " NAME );
-.\" .P
-.\" .BI "SLIST_FOREACH_SAFE(struct TYPE *" var ", SLIST_HEAD *" head ,
-.\" .BI "                        SLIST_ENTRY " NAME ", struct TYPE *" temp_var );
-.\" .BI "SLIST_FOREACH_FROM_SAFE(struct TYPE *" var ", SLIST_HEAD *" head ,
-.\" .BI "                        SLIST_ENTRY " NAME ", struct TYPE *" temp_var );
-.P
-.BI "void SLIST_REMOVE(SLIST_HEAD *" head ", struct TYPE *" elm ", TYPE,"
-.BI "                        SLIST_ENTRY " NAME );
-.BI "void SLIST_REMOVE_HEAD(SLIST_HEAD *" head ,
-.BI "                        SLIST_ENTRY " NAME );
-.\" .BI "void SLIST_REMOVE_AFTER(struct TYPE *" elm ,
-.\" .BI "                        SLIST_ENTRY " NAME );
-.\" .P
-.\" .BI "void SLIST_SWAP(SLIST_HEAD *" head1 ", SLIST_HEAD *" head2 ,
-.\" .BI "                        SLIST_ENTRY " NAME );
 .fi
+.P
+.SY SLIST_ENTRY(
+.B TYPE);
+.YS
+.P
+.SY SLIST_HEAD(
+.B HEADNAME,
+.B TYPE);
+.YS
+.SY SLIST_HEAD\~SLIST_HEAD_INITIALIZER(
+.BI SLIST_HEAD\~ head );
+.YS
+.SY void\~SLIST_INIT(
+.BI SLIST_HEAD\~* head );
+.YS
+.P
+.SY int\~SLIST_EMPTY(
+.BI SLIST_HEAD\~* head );
+.YS
+.P
+.SY void\~SLIST_INSERT_HEAD(
+.BI SLIST_HEAD\~* head ,
+.br
+.BI struct\~TYPE\~* elm ,
+.BI SLIST_ENTRY\~ NAME );
+.YS .
+.SY void\~SLIST_INSERT_AFTER(
+.BI struct\~TYPE\~* listelm ,
+.br
+.BI struct\~TYPE\~* elm ,
+.BI SLIST_ENTRY\~ NAME );
+.YS .
+.P
+.SY struct\~TYPE\~*SLIST_FIRST(
+.BI SLIST_HEAD\~* head );
+.YS .
+.SY struct\~TYPE\~*SLIST_NEXT(
+.BI struct\~TYPE\~* elm ,
+.BI SLIST_ENTRY\~ NAME );
+.YS .
+.P
+.SY SLIST_FOREACH(
+.BI struct\~TYPE\~* var ,
+.BI SLIST_HEAD\~* head ,
+.br
+.BI SLIST_ENTRY\~ NAME );
+.YS .
+.\" .SY SLIST_FOREACH_FROM(
+.\" .BI struct\~TYPE\~* var ,
+.\" .BI SLIST_HEAD\~* head ,
+.\" .br
+.\" .BI SLIST_ENTRY\~ NAME );
+.\" .YS .
+.\" .P
+.\" .SY SLIST_FOREACH_SAFE(
+.\" .BI struct\~TYPE\~* var ,
+.\" .BI SLIST_HEAD\~* head ,
+.\" .br
+.\" .BI SLIST_ENTRY\~ NAME ,
+.\" .BI struct\~TYPE\~* temp_var );
+.\" .YS .
+.\" .SY SLIST_FOREACH_FROM_SAFE(
+.\" .BI struct\~TYPE\~* var ,
+.\" .BI SLIST_HEAD\~* head ,
+.\" .br
+.\" .BI SLIST_ENTRY\~ NAME ,
+.\" .BI struct\~TYPE\~* temp_var );
+.\" .YS .
+.P
+.SY void\~SLIST_REMOVE(
+.BI SLIST_HEAD\~* head ,
+.BI struct\~TYPE\~* elm ,
+.B TYPE,
+.br
+.BI SLIST_ENTRY\~ NAME );
+.YS .
+.SY void\~SLIST_REMOVE_HEAD(
+.BI SLIST_HEAD\~* head ,
+.br
+.BI SLIST_ENTRY\~ NAME );
+.\" .YS .
+.\" .SY void\~SLIST_REMOVE_AFTER(
+.\" .BI struct\~TYPE\~* elm ,
+.\" .br
+.\" .BI SLIST_ENTRY\~ NAME );
+.\" .YS .
+.\" .P
+.\" .SY void\~SLIST_SWAP(
+.\" .BI SLIST_HEAD\~* head1 ,
+.\" .BI SLIST_HEAD\~* head2 ,
+.\" .br
+.\" .BI SLIST_ENTRY\~ NAME );
+.YS
 .SH DESCRIPTION
 These macros define and operate on singly linked lists.
 .P

@@ -14,11 +14,16 @@ Standard C library
 .nf
 .B #define _GNU_SOURCE
 .B #include <getopt.h>
-.P
-.BI "int getopt_long_only(int " argc ", char *" argv [],
-.BI "           const char *" optstring ,
-.BI "           const struct option *" longopts ", int *" longindex );
 .fi
+.P
+.SY int\~getopt_long_only(
+.BI int\~ argc ,
+.BI char\~* argv [],
+.BI const\~char\~* optstring ,
+.br
+.BI const\~struct\~option\~* longopts ,
+.BI int\~* longindex );
+.YS
 .SH DESCRIPTION
 .BR getopt_long_only ()
 is like

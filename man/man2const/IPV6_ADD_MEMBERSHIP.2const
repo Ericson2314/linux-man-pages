@@ -15,12 +15,24 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_ADD_MEMBERSHIP,
-.BI "               const\~struct\~ipv6_mreq\~*" val ,\~sizeof(struct\~ipv6_mreq));
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IPV6,\~IPV6_DROP_MEMBERSHIP,
-.BI "               const\~struct\~ipv6_mreq\~*" val ,\~sizeof(struct\~ipv6_mreq));
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_ADD_MEMBERSHIP,
+.br
+.BI const\~struct\~ipv6_mreq\~* val ,
+.B sizeof(struct\~ipv6_mreq));
+.YS
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IPV6,
+.B IPV6_DROP_MEMBERSHIP,
+.br
+.BI const\~struct\~ipv6_mreq\~* val ,
+.B sizeof(struct\~ipv6_mreq));
+.YS
 .SH DESCRIPTION
 Join or leave a multicast group.
 .P

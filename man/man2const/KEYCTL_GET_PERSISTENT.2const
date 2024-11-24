@@ -17,10 +17,14 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_keyctl, KEYCTL_GET_PERSISTENT, uid_t " uid ,
-.BI "             key_serial_t " keyring );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_keyctl,
+.B KEYCTL_GET_PERSISTENT,
+.BI uid_t\~ uid ,
+.BI key_serial_t\~ keyring );
+.YS
 .SH DESCRIPTION
 Get the persistent keyring
 .RB ( persistent\-keyring (7))

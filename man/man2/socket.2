@@ -13,9 +13,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/socket.h>
-.P
-.BI "int socket(int " domain ", int " type ", int " protocol );
 .fi
+.P
+.SY int\~socket(
+.BI int\~ domain ,
+.BI int\~ type ,
+.BI int\~ protocol );
+.YS
 .SH DESCRIPTION
 .BR socket ()
 creates an endpoint for communication and returns a file descriptor

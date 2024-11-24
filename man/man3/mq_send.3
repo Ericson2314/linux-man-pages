@@ -13,19 +13,35 @@ Real-time library
 .SH SYNOPSIS
 .nf
 .B #include <mqueue.h>
+.fi
 .P
-.BR int\~mq_send( size_t\~msg_len;
-.BI "              mqd_t " mqdes ", const char " msg_ptr [ msg_len ],
-.BI "              size_t " msg_len ", unsigned int " msg_prio );
+.SY int\~mq_send(
+size_t\~msg_len;
+.br
+.BI mqd_t\~ mqdes ,
+.br
+.BI const\~char\~ msg_ptr [ msg_len ],
+.BI size_t\~ msg_len ,
+.br
+.BI unsigned\~int\~ msg_prio );
+.YS .
 .P
+.nf
 .B #include <time.h>
 .B #include <mqueue.h>
-.P
-.BR int\~mq_timedsend( size_t\~msg_len;
-.BI "              mqd_t " mqdes ", const char " msg_ptr [ msg_len ],
-.BI "              size_t " msg_len ", unsigned int " msg_prio ,
-.BI "              const struct timespec *" abs_timeout );
 .fi
+.P
+.SY int\~mq_timedsend(
+size_t\~msg_len;
+.br
+.BI mqd_t\~ mqdes ,
+.br
+.BI const\~char\~ msg_ptr [ msg_len ],
+.BI size_t\~ msg_len ,
+.br
+.BI unsigned\~int\~ msg_prio ,
+.BI const\~struct\~timespec\~* abs_timeout );
+.YS
 .P
 .ad l
 .RS -4

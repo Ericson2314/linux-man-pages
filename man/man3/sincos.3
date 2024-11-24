@@ -14,11 +14,23 @@ Math library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <math.h>
-.P
-.BI "void sincos(double " x ", double *" sin ", double *" cos );
-.BI "void sincosf(float " x ", float *" sin ", float *" cos );
-.BI "void sincosl(long double " x ", long double *" sin ", long double *" cos );
 .fi
+.P
+.SY void\~sincos(
+.BI double\~ x ,
+.BI double\~* sin ,
+.BI double\~* cos );
+.YS .
+.SY void\~sincosf(
+.BI float\~ x ,
+.BI float\~* sin ,
+.BI float\~* cos );
+.YS .
+.SY void\~sincosl(
+.BI long\~double\~ x ,
+.BI long\~double\~* sin ,
+.BI long\~double\~* cos );
+.YS
 .SH DESCRIPTION
 Several applications need sine and cosine of the same angle
 .IR x .

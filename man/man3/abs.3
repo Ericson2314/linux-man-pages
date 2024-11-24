@@ -16,20 +16,38 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "int abs(int " j );
-.BI "long labs(long " j );
-.BI "long long llabs(long long " j );
-.P
-.BI "unsigned int uabs(int " j );
-.BI "unsigned long ulabs(long " j );
-.BI "unsigned long long ullabs(long long " j );
-.P
-.B #include <inttypes.h>
-.P
-.BI "intmax_t imaxabs(intmax_t " j );
-.BI "uintmax_t umaxabs(intmax_t " j );
 .fi
+.P
+.SY int\~abs(
+.BI int\~ j );
+.YS
+.SY long\~labs(
+.BI long\~ j );
+.YS
+.SY long\~long\~llabs(
+.BI long\~long\~ j );
+.YS
+.P
+.SY unsigned\~int\~uabs(
+.BI int\~ j );
+.YS
+.SY unsigned\~long\~ulabs(
+.BI long\~ j );
+.YS
+.SY unsigned\~long\~long\~ullabs(
+.BI long\~long\~ j );
+.YS
+.P
+.nf
+.B #include <inttypes.h>
+.fi
+.P
+.SY intmax_t\~imaxabs(
+.BI intmax_t\~ j );
+.YS
+.SY uintmax_t\~umaxabs(
+.BI intmax_t\~ j );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

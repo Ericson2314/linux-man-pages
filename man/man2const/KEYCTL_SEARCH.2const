@@ -17,11 +17,18 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_keyctl, KEYCTL_SEARCH, key_serial_t " src ,
-.BI "             char *" type ", char *" desc ,
-.BI "             unsigned long " dst );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_keyctl,
+.B KEYCTL_SEARCH,
+.BI key_serial_t\~ src ,
+.br
+.BI char\~* type ,
+.BI char\~* desc ,
+.br
+.BI unsigned\~long\~ dst );
+.YS
 .SH DESCRIPTION
 Search for a key in a keyring tree,
 returning its ID and optionally linking it to a specified keyring.

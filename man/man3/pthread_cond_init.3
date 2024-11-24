@@ -21,16 +21,30 @@ operations on conditions
 .B #include <pthread.h>
 .P
 .BI "pthread_cond_t " cond " = PTHREAD_COND_INITIALIZER;"
-.P
-.BI "int pthread_cond_init(pthread_cond_t *" cond ,
-.BI "                      pthread_condattr_t *" cond_attr );
-.BI "int pthread_cond_signal(pthread_cond_t *" cond );
-.BI "int pthread_cond_broadcast(pthread_cond_t *" cond );
-.BI "int pthread_cond_wait(pthread_cond_t *" cond ", pthread_mutex_t *" mutex );
-.BI "int pthread_cond_timedwait(pthread_cond_t *" cond ", pthread_mutex_t *" mutex ,
-.BI "                      const struct timespec *" abstime );
-.BI "int pthread_cond_destroy(pthread_cond_t *" cond );
 .fi
+.P
+.SY int\~pthread_cond_init(
+.BI pthread_cond_t\~* cond ,
+.BI pthread_condattr_t\~* cond_attr );
+.YS .
+.SY int\~pthread_cond_signal(
+.BI pthread_cond_t\~* cond );
+.YS .
+.SY int\~pthread_cond_broadcast(
+.BI pthread_cond_t\~* cond );
+.YS .
+.SY int\~pthread_cond_wait(
+.BI pthread_cond_t\~* cond ,
+.BI pthread_mutex_t\~* mutex );
+.YS .
+.SY int\~pthread_cond_timedwait(
+.BI pthread_cond_t\~* cond ,
+.BI pthread_mutex_t\~* mutex ,
+.BI const\~struct\~timespec\~* abstime );
+.YS
+.SY int\~pthread_cond_destroy(
+.BI pthread_cond_t\~* cond );
+.YS
 .
 .
 .SH DESCRIPTION

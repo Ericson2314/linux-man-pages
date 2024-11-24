@@ -17,13 +17,23 @@ Standard C library
 .nf
 .BR "#include <sys/epoll.h>" "  /* Definition of " EPIOC* " constants */"
 .B "#include <sys/ioctl.h>"
-.P
-.BI "int ioctl(int " fd ", EPIOCSPARAMS, const struct epoll_params *" argp );
-.BI "int ioctl(int " fd ", EPIOCGPARAMS, struct epoll_params *" argp );
-.P
-.B "#include <sys/epoll.h>"
-.P
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B EPIOCSPARAMS,
+.BI const\~struct\~epoll_params\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B EPIOCGPARAMS,
+.BI struct\~epoll_params\~* argp );
+.YS
+.P
+.nf
+.B "#include <sys/epoll.h>"
+.fi
+.P
 .EX
 .B struct epoll_params {
 .BR "    uint32_t  busy_poll_usecs;" "   /* Number of usecs to busy poll */"

@@ -13,14 +13,25 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.B long random(void);
-.BI "void srandom(unsigned int " seed );
-.P
-.BR char\~*initstate( size_t\~n;
-.BI "                unsigned int " seed ", char " state [ n "], size_t " n );
-.BI "char *setstate(char *" state );
 .fi
+.P
+.SY long\~random(
+.B void);
+.YS
+.SY void\~srandom(
+.BI unsigned\~int\~ seed );
+.YS
+.P
+.SY char\~*initstate(
+size_t\~n;
+.br
+.BI unsigned\~int\~ seed ,
+.BI char\~ state [ n ],
+.BI size_t\~ n );
+.YS
+.SY char\~*setstate(
+.BI char\~* state );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

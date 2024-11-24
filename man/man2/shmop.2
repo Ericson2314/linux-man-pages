@@ -13,10 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/shm.h>
-.P
-.BI "void *shmat(int " shmid ", const void *_Nullable " shmaddr ", int " shmflg );
-.BI "int shmdt(const void *" shmaddr );
 .fi
+.P
+.SY void\~*shmat(
+.BI int\~ shmid ,
+.BI const\~void\~*_Nullable\~ shmaddr ,
+.BI int\~ shmflg );
+.YS .
+.SY int\~shmdt(
+.BI const\~void\~* shmaddr );
+.YS
 .SH DESCRIPTION
 .SS shmat()
 .BR shmat ()

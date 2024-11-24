@@ -14,11 +14,18 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <stdio.h>
-.P
-.BI "int asprintf(char **restrict " strp ", const char *restrict " fmt ", ...);"
-.BI "int vasprintf(char **restrict " strp ", const char *restrict " fmt ,
-.BI "              va_list " ap );
 .fi
+.P
+.SY int\~asprintf(
+.BI char\~**restrict\~ strp ,
+.BI const\~char\~*restrict\~ fmt ,
+.B ...);
+.YS .
+.SY int\~vasprintf(
+.BI char\~**restrict\~ strp ,
+.BI const\~char\~*restrict\~ fmt ,
+.BI va_list\~ ap );
+.YS
 .SH DESCRIPTION
 The functions
 .BR asprintf ()

@@ -16,9 +16,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_MM, PR_SET_MM_START_BRK, unsigned long " addr ", 0L, 0L);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_MM,
+.B PR_SET_MM_START_BRK,
+.BI unsigned\~long\~ addr ,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Set the address above which the program heap can be expanded with
 .BR brk (2)

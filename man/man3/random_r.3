@@ -14,17 +14,30 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "int random_r(struct random_data *restrict " buf ,
-.BI "             int32_t *restrict " result );
-.BI "int srandom_r(unsigned int " seed ", struct random_data *" buf );
-.P
-.BI "int initstate_r(unsigned int " seed ,
-.BI "             char " statebuf "[restrict ." statelen "], size_t " statelen ,
-.BI "             struct random_data *restrict " buf );
-.BI "int setstate_r(char *restrict " statebuf ,
-.BI "             struct random_data *restrict " buf );
 .fi
+.P
+.SY int\~random_r(
+.BI struct\~random_data\~*restrict\~ buf ,
+.BI int32_t\~*restrict\~ result );
+.YS .
+.SY int\~srandom_r(
+.BI unsigned\~int\~ seed ,
+.BI struct\~random_data\~* buf );
+.YS .
+.P
+.SY int\~initstate_r(
+.BI unsigned\~int\~ seed ,
+.br
+.BI char\~ statebuf [restrict\~. statelen ],
+.BI size_t\~ statelen ,
+.br
+.BI struct\~random_data\~*restrict\~ buf );
+.YS .
+.SY int\~setstate_r(
+.BI char\~*restrict\~ statebuf ,
+.br
+.BI struct\~random_data\~*restrict\~ buf );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

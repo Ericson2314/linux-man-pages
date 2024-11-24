@@ -17,19 +17,31 @@ Standard C library
 .nf
 .BR "#include <asm/termbits.h>" "  /* Definition of " TIOC*WINSZ " constants */"
 .B #include <sys/ioctl.h>
+.fi
 .P
-.BI "int ioctl(int " fd ", TIOCGWINSZ, struct winsize *" argp );
-.BI "int ioctl(int " fd ", TIOCSWINSZ, const struct winsize *" argp );
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCGWINSZ,
+.BI struct\~winsize\~* argp );
+.YS
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B TIOCSWINSZ,
+.BI const\~struct\~winsize\~* argp );
+.YS
 .P
+.nf
 .B #include <asm/termios.h>
+.fi
 .P
+.EX
 .B struct winsize {
 .B "    unsigned short ws_row;"
 .B "    unsigned short ws_col;"
 .BR "    unsigned short ws_xpixel;" "  /* unused */"
 .BR "    unsigned short ws_ypixel;" "  /* unused */"
 .B };
-.fi
+.EE
 .SH DESCRIPTION
 Window sizes are kept in the kernel, but not used by the kernel
 (except in the case of virtual consoles, where the kernel will

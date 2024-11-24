@@ -13,11 +13,20 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/xattr.h>
-.P
-.BI "int removexattr(const char *" path ", const char *" name );
-.BI "int lremovexattr(const char *" path ", const char *" name );
-.BI "int fremovexattr(int " fd ", const char *" name );
 .fi
+.P
+.SY int\~removexattr(
+.BI const\~char\~* path ,
+.BI const\~char\~* name );
+.YS .
+.SY int\~lremovexattr(
+.BI const\~char\~* path ,
+.BI const\~char\~* name );
+.YS .
+.SY int\~fremovexattr(
+.BI int\~ fd ,
+.BI const\~char\~* name );
+.YS
 .SH DESCRIPTION
 Extended attributes are
 .IR name : value

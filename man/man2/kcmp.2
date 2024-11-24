@@ -17,10 +17,17 @@ Standard C library
 .BR "#include <linux/kcmp.h>" "       /* Definition of " KCMP_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_kcmp, pid_t " pid1 ", pid_t " pid2 ", int " type ,
-.BI "            unsigned long " idx1 ", unsigned long "  idx2 );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_kcmp,
+.BI pid_t\~ pid1 ,
+.BI pid_t\~ pid2 ,
+.BI int\~ type ,
+.br
+.BI unsigned\~long\~ idx1 ,
+.BI unsigned\~long\~ idx2 );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

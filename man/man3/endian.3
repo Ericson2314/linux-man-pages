@@ -13,22 +13,46 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <endian.h>
-.P
-.BI "uint16_t htobe16(uint16_t " host_16bits );
-.BI "uint16_t htole16(uint16_t " host_16bits );
-.BI "uint16_t be16toh(uint16_t " big_endian_16bits );
-.BI "uint16_t le16toh(uint16_t " little_endian_16bits );
-.P
-.BI "uint32_t htobe32(uint32_t " host_32bits );
-.BI "uint32_t htole32(uint32_t " host_32bits );
-.BI "uint32_t be32toh(uint32_t " big_endian_32bits );
-.BI "uint32_t le32toh(uint32_t " little_endian_32bits );
-.P
-.BI "uint64_t htobe64(uint64_t " host_64bits );
-.BI "uint64_t htole64(uint64_t " host_64bits );
-.BI "uint64_t be64toh(uint64_t " big_endian_64bits );
-.BI "uint64_t le64toh(uint64_t " little_endian_64bits );
 .fi
+.P
+.SY uint16_t\~htobe16(
+.BI uint16_t\~ host_16bits );
+.YS
+.SY uint16_t\~htole16(
+.BI uint16_t\~ host_16bits );
+.YS
+.SY uint16_t\~be16toh(
+.BI uint16_t\~ big_endian_16bits );
+.YS
+.SY uint16_t\~le16toh(
+.BI uint16_t\~ little_endian_16bits );
+.YS
+.P
+.SY uint32_t\~htobe32(
+.BI uint32_t\~ host_32bits );
+.YS
+.SY uint32_t\~htole32(
+.BI uint32_t\~ host_32bits );
+.YS
+.SY uint32_t\~be32toh(
+.BI uint32_t\~ big_endian_32bits );
+.YS
+.SY uint32_t\~le32toh(
+.BI uint32_t\~ little_endian_32bits );
+.YS
+.P
+.SY uint64_t\~htobe64(
+.BI uint64_t\~ host_64bits );
+.YS
+.SY uint64_t\~htole64(
+.BI uint64_t\~ host_64bits );
+.YS
+.SY uint64_t\~be64toh(
+.BI uint64_t\~ big_endian_64bits );
+.YS
+.SY uint64_t\~le64toh(
+.BI uint64_t\~ little_endian_64bits );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -17,9 +17,13 @@ Standard C library
 .BR "#include <linux/fsmap.h>  " "/* Definition of " FS_IOC_GETFSMAP ,
 .BR "                             FM?_OF_*" ", and " *FMR_OWN_* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " fd ", FS_IOC_GETFSMAP, struct fsmap_head * " arg );
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ fd ,
+.B FS_IOC_GETFSMAP,
+.BI struct\~fsmap_head\~* arg );
+.YS
 .SH DESCRIPTION
 This
 .BR ioctl (2)

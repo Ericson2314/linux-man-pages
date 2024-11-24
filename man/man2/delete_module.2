@@ -14,9 +14,13 @@ Standard C library
 .BR "#include <fcntl.h>" "            /* Definition of " O_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_delete_module, const char *" name ", unsigned int " flags );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_delete_module,
+.BI const\~char\~* name ,
+.BI unsigned\~int\~ flags );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

@@ -17,17 +17,30 @@ Standard C library
 .nf
 .BR "#include <xfs/xqm.h>" "      /* See quotactl(2) */"
 .B #include <sys/quota.h>
+.fi
 .P
-.BI "int\~quotactl(QCMD(Q_XGETNEXTQUOTA, " type "), const\~char\~*_Nullable\~" special ,
-.BI "             int\~" id ", caddr_t\~" addr );
+.SY int\~quotactl(
+.BI QCMD(Q_XGETNEXTQUOTA,\~ type ),
+.BI const\~char\~*_Nullable\~ special ,
+.br
+.BI int\~ id ,
+.BI caddr_t\~ addr );
+.YS .
 .P
+.nf
 .BR "#include <xfs/xqm.h>" "      /* See quotactl_fd(2) */"
 .BR "#include <sys/syscall.h>" "  /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int\~syscall(SYS_quotactl_fd, int " fd ", QCMD(Q_XGETNEXTQUOTA, " type ),
-.BI "             int\~" id ", struct\~fs_disk_quota\~*" addr );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_quotactl_fd,
+.BI int\~ fd ,
+.BI QCMD(Q_XGETNEXTQUOTA,\~ type ),
+.br
+.BI int\~ id ,
+.BI struct\~fs_disk_quota\~* addr );
+.YS
 .SH DESCRIPTION
 This operation is the same as
 .BR Q_XGETQUOTA (2const),

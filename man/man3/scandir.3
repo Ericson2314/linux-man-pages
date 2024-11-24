@@ -22,25 +22,46 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <dirent.h>
+.fi
 .P
-.BI "int scandir(const char *restrict " dirp ,
-.BI "            struct dirent ***restrict " namelist ,
-.BI "            typeof(int (const struct dirent *)) *_Nullable " filter ,
-.B  "            typeof(int (const struct dirent **, const struct dirent **))"
-.BI "                *" compar );
+.SY int\~scandir(
+.BI const\~char\~*restrict\~ dirp ,
+.br
+.BI struct\~dirent\~***restrict\~ namelist ,
+.br
+.BI typeof(int\~(const\~struct\~dirent\~*))\~*_Nullable\~ filter ,
+.br
+.B  typeof(int\~(const\~struct\~dirent\~**,\~const\~struct\~dirent\~**))
+.br
+.BI \~\~\~\~* compar );
+.YS .
 .P
-.BI "int alphasort(const struct dirent **" a ", const struct dirent **" b );
-.BI "int versionsort(const struct dirent **" a ", const struct dirent **" b );
+.SY int\~alphasort(
+.BI const\~struct\~dirent\~** a ,
+.BI const\~struct\~dirent\~** b );
+.YS .
+.SY int\~versionsort(
+.BI const\~struct\~dirent\~** a ,
+.BI const\~struct\~dirent\~** b );
+.YS .
 .P
+.nf
 .BR "#include <fcntl.h>" "          /* Definition of AT_* constants */"
 .B #include <dirent.h>
-.P
-.BI "int scandirat(int " dirfd ", const char *restrict " dirp ,
-.BI "            struct dirent ***restrict " namelist ,
-.BI "            typeof(int (const struct dirent *)) *_Nullable " filter ,
-.B  "            typeof(int (const struct dirent **, const struct dirent **))"
-.BI "                *" compar );
 .fi
+.P
+.SY int\~scandirat(
+.BI int\~ dirfd ,
+.BI const\~char\~*restrict\~ dirp ,
+.br
+.BI struct\~dirent\~***restrict\~ namelist ,
+.br
+.BI typeof(int\~(const\~struct\~dirent\~*))\~*_Nullable\~ filter ,
+.br
+.B  typeof(int\~(const\~struct\~dirent\~**,\~const\~struct\~dirent\~**))
+.br
+.BI \~\~\~\~* compar );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

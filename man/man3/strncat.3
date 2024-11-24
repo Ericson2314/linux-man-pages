@@ -12,11 +12,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .BR #include\~<string.h> "  // see memory.h(3head)"
-.P
-.BR char\~*strncat( size_t\~ssize;
-.BI "              char *restrict " dst ", const char " src "[restrict " ssize ],
-.BI "              size_t " ssize );
 .fi
+.P
+.SY char\~*strncat(
+size_t\~ssize;
+.br
+.BI char\~*restrict\~ dst ,
+.BI const\~char\~ src [restrict\~. ssize ],
+.BI size_t\~ ssize );
+.YS
 .SH DESCRIPTION
 This function appends at most
 .I ssize

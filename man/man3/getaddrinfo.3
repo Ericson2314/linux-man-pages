@@ -20,16 +20,22 @@ Standard C library
 .B #include <sys/types.h>
 .B #include <sys/socket.h>
 .B #include <netdb.h>
-.P
-.BI "int getaddrinfo(const char *restrict " node ,
-.BI "                const char *restrict " service ,
-.BI "                const struct addrinfo *restrict " hints ,
-.BI "                struct addrinfo **restrict " res );
-.P
-.BI "void freeaddrinfo(struct addrinfo *" res );
-.P
-.BI "const char *gai_strerror(int " errcode );
 .fi
+.P
+.SY int\~getaddrinfo(
+.BI const\~char\~*restrict\~ node ,
+.BI const\~char\~*restrict\~ service ,
+.BI const\~struct\~addrinfo\~*restrict\~ hints ,
+.BI struct\~addrinfo\~**restrict\~ res );
+.YS
+.P
+.SY void\~freeaddrinfo(
+.BI struct\~addrinfo\~* res );
+.YS
+.P
+.SY const\~char\~*gai_strerror(
+.BI int\~ errcode );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

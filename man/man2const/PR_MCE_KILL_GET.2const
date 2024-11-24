@@ -16,9 +16,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_MCE_KILL_GET, 0L, 0L, 0L, 0L);
 .fi
+.P
+.SY int\~prctl(
+.B PR_MCE_KILL_GET,
+.B 0L,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Return the current per-process machine check kill policy;
 see

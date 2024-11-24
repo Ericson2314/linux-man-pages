@@ -13,11 +13,17 @@ Real-time library
 .SH SYNOPSIS
 .nf
 .B #include <mqueue.h>
-.P
-.BI "int mq_getattr(mqd_t " mqdes ", struct mq_attr *" attr );
-.BI "int mq_setattr(mqd_t " mqdes ", const struct mq_attr *restrict " newattr ,
-.BI "               struct mq_attr *restrict " oldattr );
 .fi
+.P
+.SY int\~mq_getattr(
+.BI mqd_t\~ mqdes ,
+.BI struct\~mq_attr\~* attr );
+.YS
+.SY int\~mq_setattr(
+.BI mqd_t\~ mqdes ,
+.BI const\~struct\~mq_attr\~*restrict\~ newattr ,
+.BI struct\~mq_attr\~*restrict\~ oldattr );
+.YS
 .SH DESCRIPTION
 .BR mq_getattr ()
 and

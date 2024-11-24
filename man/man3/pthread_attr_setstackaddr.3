@@ -13,14 +13,20 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
+.fi
 .P
 .B [[deprecated]]
-.BI "int pthread_attr_setstackaddr(pthread_attr_t *" attr \
-", void *" stackaddr );
+.br
+.SY int\~pthread_attr_setstackaddr(
+.BI pthread_attr_t\~* attr ,
+.BI void\~* stackaddr );
+.YS
 .B [[deprecated]]
-.BI "int pthread_attr_getstackaddr(const pthread_attr_t *restrict " attr ,
-.BI "                              void **restrict " stackaddr );
-.fi
+.br
+.SY int\~pthread_attr_getstackaddr(
+.BI const\~pthread_attr_t\~*restrict\~ attr ,
+.BI void\~**restrict\~ stackaddr );
+.YS
 .SH DESCRIPTION
 These functions are obsolete:
 .B do not use them.

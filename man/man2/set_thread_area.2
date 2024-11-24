@@ -17,19 +17,39 @@ Standard C library
 .P
 .B #if defined __i386__ || defined __x86_64__
 .BR "# include <asm/ldt.h>" "        /* Definition of " "struct user_desc" " */"
+.fi
 .P
-.BI "int syscall(SYS_get_thread_area, struct user_desc *" u_info );
-.BI "int syscall(SYS_set_thread_area, struct user_desc *" u_info );
+.SY int\~syscall(
+.B SYS_get_thread_area,
+.BI struct\~user_desc\~* u_info );
+.YS .
+.SY int\~syscall(
+.B SYS_set_thread_area,
+.BI struct\~user_desc\~* u_info );
+.YS .
 .P
+.nf
 .B #elif defined __m68k__
+.fi
 .P
-.B "int syscall(SYS_get_thread_area);"
-.BI "int syscall(SYS_set_thread_area, unsigned long " tp );
+.SY int\~syscall(
+.B SYS_get_thread_area);
+.YS .
+.SY int\~syscall(
+.B SYS_set_thread_area,
+.BI unsigned\~long\~ tp );
+.YS .
 .P
+.nf
 .B #elif defined __mips__ || defined __csky__
+.fi
 .P
-.BI "int syscall(SYS_set_thread_area, unsigned long " addr );
+.SY int\~syscall(
+.B SYS_set_thread_area,
+.BI unsigned\~long\~ addr );
+.YS
 .P
+.nf
 .B #endif
 .fi
 .P

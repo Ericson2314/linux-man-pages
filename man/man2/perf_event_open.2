@@ -15,11 +15,16 @@ Standard C library
 .BR "#include <linux/hw_breakpoint.h>" " /* Definition of " HW_* " constants */"
 .BR "#include <sys/syscall.h>" "         /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_perf_event_open, struct perf_event_attr *" attr ,
-.BI "            pid_t " pid ", int " cpu ", int " group_fd \
-", unsigned long " flags  );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_perf_event_open,
+.BI struct\~perf_event_attr\~* attr ,
+.BI pid_t\~ pid ,
+.BI int\~ cpu ,
+.BI int\~ group_fd ,
+.BI unsigned\~long\~ flags  );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

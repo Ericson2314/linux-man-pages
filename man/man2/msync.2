@@ -12,10 +12,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/mman.h>
-.P
-.BR int\~msync( size_t\~length;
-.BI "          void " addr [ length "], size_t " length ", int " flags );
 .fi
+.P
+.SY int\~msync(
+size_t\~length;
+.br
+.BI void\~ addr [ length ],
+.BI size_t\~ length ,
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 .BR msync ()
 flushes changes made to the in-core copy of a file that was mapped

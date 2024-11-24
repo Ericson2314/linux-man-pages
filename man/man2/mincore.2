@@ -13,10 +13,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/mman.h>
-.P
-.BR int\~mincore( size_t\~length;
-.BI "            void " addr [ length "], size_t " length ", unsigned char *" vec );
 .fi
+.P
+.SY int\~mincore(
+size_t\~length;
+.br
+.BI void\~ addr [ length ],
+.BI size_t\~ length ,
+.BI unsigned\~char\~* vec );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

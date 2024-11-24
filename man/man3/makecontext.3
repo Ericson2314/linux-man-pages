@@ -14,12 +14,20 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <ucontext.h>
-.P
-.BI "void makecontext(ucontext_t *" ucp ", typeof(void (int " arg0 ", ...)) *" func ,
-.BI "                 int " argc ", ...);"
-.BI "int swapcontext(ucontext_t *restrict " oucp ,
-.BI "                 const ucontext_t *restrict " ucp );
 .fi
+.P
+.SY void\~makecontext(
+.BI ucontext_t\~* ucp ,
+.br
+.BI typeof(void\~(int\~ arg0 ,\~...))\~* func ,
+.br
+.BI int\~ argc ,
+.B ...);
+.YS .
+.SY int\~swapcontext(
+.BI ucontext_t\~*restrict\~ oucp ,
+.BI const\~ucontext_t\~*restrict\~ ucp );
+.YS
 .SH DESCRIPTION
 In a System V-like environment, one has the type
 .I ucontext_t

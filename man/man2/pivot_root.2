@@ -13,10 +13,13 @@ Standard C library
 .nf
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_pivot_root, const char *" new_root \
-", const char *" put_old );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_pivot_root,
+.BI const\~char\~* new_root ,
+.BI const\~char\~* put_old );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

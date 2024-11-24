@@ -13,10 +13,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sched.h>
-.P
-.BI "int sched_get_priority_max(int " policy );
-.BI "int sched_get_priority_min(int " policy );
 .fi
+.P
+.SY int\~sched_get_priority_max(
+.BI int\~ policy );
+.YS
+.SY int\~sched_get_priority_min(
+.BI int\~ policy );
+.YS
 .SH DESCRIPTION
 .BR sched_get_priority_max ()
 returns the maximum priority value that can be used with the

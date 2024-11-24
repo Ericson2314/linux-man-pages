@@ -13,23 +13,43 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <netdb.h>
-.P
-.BR int\~getprotoent_r( size_t\~size;
-.BI "                  struct protoent *restrict " result_buf ,
-.BI "                  char " buf "[restrict " size "], size_t " size ,
-.BI "                  struct protoent **restrict " result );
-.BR int\~getprotobyname_r( size_t\~size;
-.BI "                  const char *restrict " name ,
-.BI "                  struct protoent *restrict " result_buf ,
-.BI "                  char " buf "[restrict " size "], size_t " size ,
-.BI "                  struct protoent **restrict " result );
-.BR int\~getprotobynumber_r( size_t\~size;
-.BI "                  int " proto ,
-.BI "                  struct protoent *restrict " result_buf ,
-.BI "                  char " buf "[restrict " size "], size_t " size ,
-.BI "                  struct protoent **restrict " result );
-.P
 .fi
+.P
+.SY int\~getprotoent_r(
+size_t\~size;
+.br
+.BI struct\~protoent\~*restrict\~ result_buf ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~protoent\~**restrict\~ result );
+.YS .
+.SY int\~getprotobyname_r(
+size_t\~size;
+.br
+.BI const\~char\~*restrict\~ name ,
+.br
+.BI struct\~protoent\~*restrict\~ result_buf ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~protoent\~**restrict\~ result );
+.YS .
+.SY int\~getprotobynumber_r(
+size_t\~size;
+.br
+.BI int\~ proto ,
+.br
+.BI struct\~protoent\~*restrict\~ result_buf ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~protoent\~**restrict\~ result );
+.YS
+.P
 .RS -4
 Feature Test Macro Requirements for glibc (see
 .BR feature_test_macros (7)):

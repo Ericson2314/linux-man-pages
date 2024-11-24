@@ -12,11 +12,19 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/sem.h>
-.P
-.BI "int semop(int " semid ", struct sembuf *" sops ", size_t " nsops );
-.BI "int semtimedop(int " semid ", struct sembuf *" sops ", size_t " nsops ,
-.BI "               const struct timespec *_Nullable " timeout );
 .fi
+.P
+.SY int\~semop(
+.BI int\~ semid ,
+.BI struct\~sembuf\~* sops ,
+.BI size_t\~ nsops );
+.YS .
+.SY int\~semtimedop(
+.BI int\~ semid ,
+.BI struct\~sembuf\~* sops ,
+.BI size_t\~ nsops ,
+.BI const\~struct\~timespec\~*_Nullable\~ timeout );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

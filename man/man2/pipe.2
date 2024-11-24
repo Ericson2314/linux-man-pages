@@ -12,25 +12,38 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
+.fi
 .P
-.BI "int pipe(int " pipefd [2]);
+.SY int\~pipe(
+.BI int\~ pipefd [2]);
+.YS .
 .P
+.nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .BR "#include <fcntl.h>" "              /* Definition of " O_* " constants */"
 .B #include <unistd.h>
+.fi
 .P
-.BI "int pipe2(int " pipefd "[2], int " flags );
+.SY int\~pipe2(
+.BI int\~ pipefd [2],
+.BI int\~ flags );
+.YS .
 .P
+.nf
 /* On Alpha, IA-64, MIPS, SuperH, and SPARC/SPARC64, pipe() has the
    following prototype; see VERSIONS */
 .P
 .B #include <unistd.h>
+.fi
 .P
+.EX
 .B struct fd_pair {
 .B "    long fd[2];"
-.B "};"
-.B struct fd_pair pipe(void);
-.fi
+.B };
+.EE
+.SY struct\~fd_pair\~pipe(
+.B void);
+.YS
 .SH DESCRIPTION
 .BR pipe ()
 creates a pipe, a unidirectional data channel that

@@ -12,10 +12,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "int chdir(const char *" path );
-.BI "int fchdir(int " fd );
 .fi
+.P
+.SY int\~chdir(
+.BI const\~char\~* path );
+.YS
+.SY int\~fchdir(
+.BI int\~ fd );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

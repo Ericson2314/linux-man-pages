@@ -12,11 +12,17 @@ Standard C library
 .nf
 .BR "#include <fcntl.h>" "          /* Definition of " AT_* " constants */"
 .B #include <sys/mount.h>
-.P
-.BI "int move_mount(int " from_dirfd ", const char *" from_path ,
-.BI "               int " to_dirfd ", const char *" to_path ,
-.BI "               unsigned int " flags );
 .fi
+.P
+.SY int\~move_mount(
+.BI int\~ from_dirfd ,
+.BI const\~char\~* from_path ,
+.br
+.BI int\~ to_dirfd ,
+.BI const\~char\~* to_path ,
+.br
+.BI unsigned\~int\~ flags );
+.YS
 .SH DESCRIPTION
 The
 .BR move_mount ()

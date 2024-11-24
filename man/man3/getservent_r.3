@@ -13,25 +13,47 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <netdb.h>
-.P
-.BR int\~getservent_r( size_t\~size;
-.BI "                 struct servent *restrict " result_buf ,
-.BI "                 char " buf "[restrict " size "], size_t " size ,
-.BI "                 struct servent **restrict " result );
-.BR int\~getservbyname_r( size_t\~size;
-.BI "                 const char *restrict " name ,
-.BI "                 const char *restrict " proto ,
-.BI "                 struct servent *restrict " result_buf ,
-.BI "                 char " buf "[restrict " size "], size_t " size ,
-.BI "                 struct servent **restrict " result );
-.BR int\~getservbyport_r( size_t\~size;
-.BI "                 int " port ,
-.BI "                 const char *restrict " proto ,
-.BI "                 struct servent *restrict " result_buf ,
-.BI "                 char " buf "[restrict " size "], size_t " size ,
-.BI "                 struct servent **restrict " result );
-.P
 .fi
+.P
+.SY int\~getservent_r(
+size_t\~size;
+.br
+.BI struct\~servent\~*restrict\~ result_buf ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~servent\~**restrict\~ result );
+.YS .
+.SY int\~getservbyname_r(
+size_t\~size;
+.br
+.BI const\~char\~*restrict\~ name ,
+.br
+.BI const\~char\~*restrict\~ proto ,
+.br
+.BI struct\~servent\~*restrict\~ result_buf ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~servent\~**restrict\~ result );
+.YS .
+.SY int\~getservbyport_r(
+size_t\~size;
+.br
+.BI int\~ port ,
+.br
+.BI const\~char\~*restrict\~ proto ,
+.br
+.BI struct\~servent\~*restrict\~ result_buf ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~servent\~**restrict\~ result );
+.YS
+.P
 .RS -4
 Feature Test Macro Requirements for glibc (see
 .BR feature_test_macros (7)):

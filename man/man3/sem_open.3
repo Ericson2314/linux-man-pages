@@ -15,11 +15,16 @@ POSIX threads library
 .BR "#include <fcntl.h>" "           /* For O_* constants */"
 .BR "#include <sys/stat.h>" "        /* For mode constants */"
 .B #include <semaphore.h>
-.P
-.BI "sem_t *sem_open(const char *" name ", int " oflag ", ..."
-.BI "                \f[R]/*\f[] mode_t " mode \
-", unsigned int " value " \f[R]*/\f[] );"
 .fi
+.P
+.SY sem_t\~*sem_open(
+.BI const\~char\~* name ,
+.BI int\~ oflag ,
+.B ...
+.br
+.BI \f[R]/*\f[]\~mode_t\~ mode ,
+.BI unsigned\~int\~ value \~\f[R]*/\f[]\~);
+.YS
 .SH DESCRIPTION
 .BR sem_open ()
 creates a new POSIX semaphore or opens an existing semaphore.

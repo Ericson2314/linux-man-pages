@@ -13,9 +13,12 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <semaphore.h>
-.P
-.BI "int sem_getvalue(sem_t *restrict " sem ", int *restrict " sval );
 .fi
+.P
+.SY int\~sem_getvalue(
+.BI sem_t\~*restrict\~ sem ,
+.BI int\~*restrict\~ sval );
+.YS
 .SH DESCRIPTION
 .BR sem_getvalue ()
 places the current value of the semaphore pointed to

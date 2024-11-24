@@ -12,10 +12,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "int gethostname(char *" name ", size_t " size );
-.BI "int sethostname(const char *" name ", size_t " size );
 .fi
+.P
+.SY int\~gethostname(
+.BI char\~* name ,
+.BI size_t\~ size );
+.YS
+.SY int\~sethostname(
+.BI const\~char\~* name ,
+.BI size_t\~ size );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

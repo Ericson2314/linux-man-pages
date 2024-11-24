@@ -10,28 +10,48 @@ sigprocmask, rt_sigprocmask \- examine and change blocked signals
 Standard C library
 .RI ( libc ,\~ \-lc )
 .SH SYNOPSIS
+.nf
 .B #include <signal.h>
 .P
-.nf
 /* Prototype for the glibc wrapper function */
-.BI "int sigprocmask(int " how ", const sigset_t *_Nullable restrict " set ,
-.BI "                           sigset_t *_Nullable restrict " oldset );
+.fi
+.SY int\~sigprocmask(
+.BI int\~ how ,
+.br
+.BI const\~sigset_t\~*_Nullable\~restrict\~ set ,
+.br
+.BI sigset_t\~*_Nullable\~restrict\~ oldset );
+.YS .
 .P
+.nf
 .BR "#include <signal.h>" "           /* Definition of " SIG_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
 .P
 /* Prototype for the underlying system call */
-.BI "int syscall(SYS_rt_sigprocmask, int " how ,
-.BI "                           const kernel_sigset_t *_Nullable " set ,
-.BI "                           kernel_sigset_t *_Nullable " oldset ,
-.BI "                           size_t " sigsetsize );
-.P
-/* Prototype for the legacy system call */
-.BI "[[deprecated]] int syscall(SYS_sigprocmask, int " how ,
-.BI "                           const old_kernel_sigset_t *_Nullable " set ,
-.BI "                           old_kernel_sigset_t *_Nullable " oldset );
 .fi
+.SY int\~syscall(
+.B SYS_rt_sigprocmask,
+.BI int\~ how ,
+.br
+.BI const\~kernel_sigset_t\~*_Nullable\~ set ,
+.br
+.BI kernel_sigset_t\~*_Nullable\~ oldset ,
+.br
+.BI size_t\~ sigsetsize );
+.YS .
+.P
+.nf
+/* Prototype for the legacy system call */
+.fi
+.SY [[deprecated]]\~int\~syscall(
+.B SYS_sigprocmask,
+.BI int\~ how ,
+.br
+.BI const\~old_kernel_sigset_t\~*_Nullable\~ set ,
+.br
+.BI old_kernel_sigset_t\~*_Nullable\~ oldset );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

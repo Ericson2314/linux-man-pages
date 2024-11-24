@@ -12,10 +12,12 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <time.h>
-.P
-.BI "int nanosleep(const struct timespec *" duration ,
-.BI "              struct timespec *_Nullable " rem );
 .fi
+.P
+.SY int\~nanosleep(
+.BI const\~struct\~timespec\~* duration ,
+.BI struct\~timespec\~*_Nullable\~ rem );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

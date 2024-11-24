@@ -16,9 +16,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_IO_FLUSHER, long " state ", 0L, 0L, 0L);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_IO_FLUSHER,
+.BI long\~ state ,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 If a user process is involved in the block layer or filesystem I/O path,
 and can allocate memory while processing I/O requests it must set

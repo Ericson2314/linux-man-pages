@@ -12,17 +12,31 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/time.h>
-.P
-.BI "void timeradd(struct timeval *" a ", struct timeval *" b ,
-.BI "              struct timeval *" res );
-.BI "void timersub(struct timeval *" a ", struct timeval *" b ,
-.BI "              struct timeval *" res );
-.P
-.BI "void timerclear(struct timeval *" tvp );
-.BI "int timerisset(struct timeval *" tvp );
-.P
-.BI "int timercmp(struct timeval *" a ", struct timeval *" b ", " CMP );
 .fi
+.P
+.SY void\~timeradd(
+.BI struct\~timeval\~* a ,
+.BI struct\~timeval\~* b ,
+.BI struct\~timeval\~* res );
+.YS .
+.SY void\~timersub(
+.BI struct\~timeval\~* a ,
+.BI struct\~timeval\~* b ,
+.BI struct\~timeval\~* res );
+.YS .
+.P
+.SY void\~timerclear(
+.BI struct\~timeval\~* tvp );
+.YS .
+.SY int\~timerisset(
+.BI struct\~timeval\~* tvp );
+.YS .
+.P
+.SY int\~timercmp(
+.BI struct\~timeval\~* a ,
+.BI struct\~timeval\~* b ,
+.IB CMP );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

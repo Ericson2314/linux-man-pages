@@ -14,20 +14,50 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/uio.h>
-.P
-.BI "ssize_t readv(int " fd ", const struct iovec *" iov ", int " iovcnt );
-.BI "ssize_t writev(int " fd ", const struct iovec *" iov ", int " iovcnt );
-.P
-.BI "ssize_t preadv(int " fd ", const struct iovec *" iov ", int " iovcnt ,
-.BI "                off_t " offset );
-.BI "ssize_t pwritev(int " fd ", const struct iovec *" iov ", int " iovcnt ,
-.BI "                off_t " offset );
-.P
-.BI "ssize_t preadv2(int " fd ", const struct iovec *" iov ", int " iovcnt ,
-.BI "                off_t " offset ", int " flags );
-.BI "ssize_t pwritev2(int " fd ", const struct iovec *" iov ", int " iovcnt ,
-.BI "                off_t " offset ", int " flags );
 .fi
+.P
+.SY ssize_t\~readv(
+.BI int\~ fd ,
+.BI const\~struct\~iovec\~* iov ,
+.BI int\~ iovcnt );
+.YS .
+.SY ssize_t\~writev(
+.BI int\~ fd ,
+.BI const\~struct\~iovec\~* iov ,
+.BI int\~ iovcnt );
+.YS .
+.P
+.SY ssize_t\~preadv(
+.BI int\~ fd ,
+.BI const\~struct\~iovec\~* iov ,
+.BI int\~ iovcnt ,
+.br
+.BI off_t\~ offset );
+.YS .
+.SY ssize_t\~pwritev(
+.BI int\~ fd ,
+.BI const\~struct\~iovec\~* iov ,
+.BI int\~ iovcnt ,
+.br
+.BI off_t\~ offset );
+.YS .
+.P
+.SY ssize_t\~preadv2(
+.BI int\~ fd ,
+.BI const\~struct\~iovec\~* iov ,
+.BI int\~ iovcnt ,
+.br
+.BI off_t\~ offset ,
+.BI int\~ flags );
+.YS .
+.SY ssize_t\~pwritev2(
+.BI int\~ fd ,
+.BI const\~struct\~iovec\~* iov ,
+.BI int\~ iovcnt ,
+.br
+.BI off_t\~ offset ,
+.BI int\~ flags );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

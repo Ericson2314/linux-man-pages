@@ -14,15 +14,33 @@ Math library
 .SH SYNOPSIS
 .nf
 .B #include <math.h>
-.P
-.BI "double scalbln(double " x ", long " e );
-.BI "float scalblnf(float " x ", long " e );
-.BI "long double scalblnl(long double " x ", long " e );
-.P
-.BI "double scalbn(double " x ", int " e );
-.BI "float scalbnf(float " x ", int " e );
-.BI "long double scalbnl(long double " x ", int " e );
 .fi
+.P
+.SY double\~scalbln(
+.BI double\~ x ,
+.BI long\~ e );
+.YS .
+.SY float\~scalblnf(
+.BI float\~ x ,
+.BI long\~ e );
+.YS .
+.SY long\~double\~scalblnl(
+.BI long\~double\~ x ,
+.BI long\~ e );
+.YS .
+.P
+.SY double\~scalbn(
+.BI double\~ x ,
+.BI int\~ e );
+.YS .
+.SY float\~scalbnf(
+.BI float\~ x ,
+.BI int\~ e );
+.YS .
+.SY long\~double\~scalbnl(
+.BI long\~double\~ x ,
+.BI int\~ e );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

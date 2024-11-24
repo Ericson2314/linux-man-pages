@@ -16,16 +16,27 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <pci.h>
-.P
-.BI "int pciconfig_read(unsigned long " bus ", unsigned long " dfn ,
-.BI "                   unsigned long " off ", unsigned long " size ,
-.BI "                   unsigned char *" buf );
-.BI "int pciconfig_write(unsigned long " bus ", unsigned long " dfn ,
-.BI "                   unsigned long " off ", unsigned long " size ,
-.BI "                   unsigned char *" buf );
-.BI "int pciconfig_iobase(int " which ", unsigned long " bus ,
-.BI "                   unsigned long " devfn );
 .fi
+.P
+.SY int\~pciconfig_read(
+.BI unsigned\~long\~ bus ,
+.BI unsigned\~long\~ dfn ,
+.BI unsigned\~long\~ off ,
+.BI unsigned\~long\~ size ,
+.BI unsigned\~char\~* buf );
+.YS .
+.SY int\~pciconfig_write(
+.BI unsigned\~long\~ bus ,
+.BI unsigned\~long\~ dfn ,
+.BI unsigned\~long\~ off ,
+.BI unsigned\~long\~ size ,
+.BI unsigned\~char\~* buf );
+.YS .
+.SY int\~pciconfig_iobase(
+.BI int\~ which ,
+.BI unsigned\~long\~ bus ,
+.BI unsigned\~long\~ devfn );
+.YS
 .SH DESCRIPTION
 Most of the interaction with PCI devices is already handled by the
 kernel PCI layer,

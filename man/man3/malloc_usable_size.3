@@ -13,9 +13,11 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <malloc.h>
-.P
-.BI "size_t malloc_usable_size(void *_Nullable " ptr );
 .fi
+.P
+.SY size_t\~malloc_usable_size(
+.BI void\~*_Nullable\~ ptr );
+.YS
 .SH DESCRIPTION
 This function can be used for
 diagnostics or statistics about allocations from

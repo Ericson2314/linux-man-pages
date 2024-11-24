@@ -12,10 +12,16 @@ convert between time structures
 .nf
 .B #define _GNU_SOURCE
 .B #include <sys/time.h>
-.P
-.BI "void TIMEVAL_TO_TIMESPEC(const struct timeval *" tv ", struct timespec *" ts );
-.BI "void TIMESPEC_TO_TIMEVAL(struct timeval *" tv ", const struct timespec *" ts );
 .fi
+.P
+.SY void\~TIMEVAL_TO_TIMESPEC(
+.BI const\~struct\~timeval\~* tv ,
+.BI struct\~timespec\~* ts );
+.YS
+.SY void\~TIMESPEC_TO_TIMEVAL(
+.BI struct\~timeval\~* tv ,
+.BI const\~struct\~timespec\~* ts );
+.YS
 .SH DESCRIPTION
 These macros convert from a
 .BR timeval (3type)

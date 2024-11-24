@@ -14,13 +14,21 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <arpa/inet.h>
-.P
-.BI "uint32_t htonl(uint32_t " hostlong );
-.BI "uint16_t htons(uint16_t " hostshort );
-.P
-.BI "uint32_t ntohl(uint32_t " netlong );
-.BI "uint16_t ntohs(uint16_t " netshort );
 .fi
+.P
+.SY uint32_t\~htonl(
+.BI uint32_t\~ hostlong );
+.YS
+.SY uint16_t\~htons(
+.BI uint16_t\~ hostshort );
+.YS
+.P
+.SY uint32_t\~ntohl(
+.BI uint32_t\~ netlong );
+.YS
+.SY uint16_t\~ntohs(
+.BI uint16_t\~ netshort );
+.YS
 .SH DESCRIPTION
 The
 .BR htonl ()

@@ -44,12 +44,24 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IP,\~int\~ opt ,
-.BI "               const\~void\~" val [ size ],\~size_t\~ size );
-.BI int\~getsockopt(int\~ sockfd ,\~IPPROTO_IP,\~int\~ opt ,
-.BI "               void\~" val [ size ],\~size_t\~ size );
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.BI int\~ opt ,
+.br
+.BI const\~void\~ val [ size ],
+.BI size_t\~ size );
+.YS
+.SY int\~getsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.BI int\~ opt ,
+.br
+.BI void\~ val [ size ],
+.BI size_t\~ size );
+.YS
 .SH DESCRIPTION
 IP supports some protocol-specific socket options that can be set with
 .BR setsockopt (2)

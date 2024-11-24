@@ -13,10 +13,16 @@ condition creation attributes
 .
 .
 .SH SYNOPSIS
+.nf
 .B #include <pthread.h>
+.fi
 .P
-.BI "int pthread_condattr_init(pthread_condattr_t *" attr ");"
-.BI "int pthread_condattr_destroy(pthread_condattr_t *" attr ");"
+.SY int\~pthread_condattr_init(
+.BI pthread_condattr_t\~* attr );
+.YS
+.SY int\~pthread_condattr_destroy(
+.BI pthread_condattr_t\~* attr );
+.YS
 .
 .
 .SH DESCRIPTION

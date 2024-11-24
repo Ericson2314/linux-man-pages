@@ -13,11 +13,17 @@ Standard C library
 .nf
 .BR "#include <linux/mount.h>" "  /* Definition of STATMOUNT_* constants */"
 .B #include <unistd.h>
+.fi
 .P
-.BI "int syscall(SYS_statmount, struct mnt_id_req *" req ,
-.BI "            struct statmount *" smbuf ", size_t " bufsize ,
-.BI "            unsigned int " flags );
+.SY int\~syscall(
+.B SYS_statmount,
+.BI struct\~mnt_id_req\~* req ,
+.BI struct\~statmount\~* smbuf ,
+.BI size_t\~ bufsize ,
+.BI unsigned\~int\~ flags );
+.YS
 .P
+.nf
 .B #include <linux/mount.h>
 .fi
 .P

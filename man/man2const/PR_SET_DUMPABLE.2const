@@ -15,9 +15,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_DUMPABLE, long " dumpable );
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_DUMPABLE,
+.BI long\~ dumpable );
+.YS
 .SH DESCRIPTION
 Set the state of the "dumpable" attribute,
 which determines whether core dumps are produced for the calling process

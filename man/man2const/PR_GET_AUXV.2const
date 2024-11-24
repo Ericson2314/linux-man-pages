@@ -14,10 +14,17 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BR int\~prctl( size_t\~size;
-.BI "          PR_GET_AUXV, void " auxv [ size "], unsigned long " size ", 0L, 0L);"
 .fi
+.P
+.SY int\~prctl(
+size_t\~size;
+.br
+.B PR_GET_AUXV,
+.BI void\~ auxv [ size ],
+.BI unsigned\~long\~ size ,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Get the auxiliary vector (auxv) into the buffer pointed to by
 .IR auxv ,

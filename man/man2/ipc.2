@@ -14,12 +14,17 @@ Standard C library
 .BR "#include <linux/ipc.h>" "        /* Definition of needed constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_ipc, unsigned int " call ", int " first ,
-.BI "            unsigned long " second ", unsigned long " third \
-", void *" ptr ,
-.BI "            long " fifth );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_ipc,
+.BI unsigned\~int\~ call ,
+.BI int\~ first ,
+.BI unsigned\~long\~ second ,
+.BI unsigned\~long\~ third ,
+.BI void\~* ptr ,
+.BI long\~ fifth );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

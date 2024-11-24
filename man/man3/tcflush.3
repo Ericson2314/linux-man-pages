@@ -15,9 +15,12 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <termios.h>
-.P
-.BI "int tcflush(int " fd ", int " queue_selector );
 .fi
+.P
+.SY int\~tcflush(
+.BI int\~ fd ,
+.BI int\~ queue_selector );
+.YS
 .SH DESCRIPTION
 .BR tcflush ()
 discards data written to the object referred to by

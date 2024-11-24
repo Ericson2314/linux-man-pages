@@ -13,9 +13,12 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/time.h>
-.P
-.BI "int adjtime(const struct timeval *" delta ", struct timeval *" olddelta );
 .fi
+.P
+.SY int\~adjtime(
+.BI const\~struct\~timeval\~* delta ,
+.BI struct\~timeval\~* olddelta );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

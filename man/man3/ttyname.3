@@ -13,11 +13,18 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "char *ttyname(int " fd );
-.BR int\~ttyname_r( size_t\~size;
-.BI "              int " fd ", char " buf [ size "], size_t " size );
 .fi
+.P
+.SY char\~*ttyname(
+.BI int\~ fd );
+.YS
+.SY int\~ttyname_r(
+size_t\~size;
+.br
+.BI int\~ fd ,
+.BI char\~ buf [ size ],
+.BI size_t\~ size );
+.YS
 .SH DESCRIPTION
 The function
 .BR ttyname ()

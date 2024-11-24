@@ -13,13 +13,22 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BR void\~*bsearch( size_t\~n,\~size_t\~size;
-.BI "              const void " key [ size "], const void " base [ size " * " n ],
-.BI "              size_t " n ", size_t " size ,
-.BI "              typeof(int (const void [" size "], const void [" size ]))
-.BI "                  *" compar );
 .fi
+.P
+.SY void\~*bsearch(
+size_t\~n,
+size_t\~size;
+.br
+.BI const\~void\~ key [ size ],
+.BI const\~void\~ base [ size \~*\~ n ],
+.br
+.BI size_t\~ n ,
+.BI size_t\~ size ,
+.br
+.BI typeof(int\~(const\~void\~[ size ],\~const\~void\~[ size ]))
+.br
+.BI \~\~\~\~* compar );
+.YS
 .SH DESCRIPTION
 The
 .BR bsearch ()

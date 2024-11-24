@@ -13,12 +13,18 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <semaphore.h>
-.P
-.BI "int sem_wait(sem_t *" sem );
-.BI "int sem_trywait(sem_t *" sem );
-.BI "int sem_timedwait(sem_t *restrict " sem ,
-.BI "                  const struct timespec *restrict " abs_timeout );
 .fi
+.P
+.SY int\~sem_wait(
+.BI sem_t\~* sem );
+.YS
+.SY int\~sem_trywait(
+.BI sem_t\~* sem );
+.YS
+.SY int\~sem_timedwait(
+.BI sem_t\~*restrict\~ sem ,
+.BI const\~struct\~timespec\~*restrict\~ abs_timeout );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -14,10 +14,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/cachectl.h>
-.P
-.B int __riscv_flush_icache(void *start, void *end, \
-unsigned long flags);
 .fi
+.P
+.SY int\~__riscv_flush_icache(
+.BI void\~* start ,
+.BI void\~* end ,
+.BI unsigned\~long\~ flags );
+.YS
 .SH DESCRIPTION
 .BR __riscv_flush_icache ()
 enforces ordering between stores and instruction cache fetches.

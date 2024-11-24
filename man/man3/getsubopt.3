@@ -33,10 +33,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "int getsubopt(char **restrict " optionp ", char *const *restrict " tokens ,
-.BI "              char **restrict " valuep );
 .fi
+.P
+.SY int\~getsubopt(
+.BI char\~**restrict\~ optionp ,
+.BI char\~*const\~*restrict\~ tokens ,
+.BI char\~**restrict\~ valuep );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

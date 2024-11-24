@@ -15,12 +15,18 @@ Standard C library
 .nf
 .BR "#include <linux/fs.h>" "  /* Definition of " PAGE* " and " PM_* " constants */"
 .B #include <sys/ioctl.h>
-.P
-.BI "int ioctl(int " pagemap_fd ", PAGEMAP_SCAN, struct pm_scan_arg *" arg );
-.P
-.B #include <linux/fs.h>
-.P
 .fi
+.P
+.SY int\~ioctl(
+.BI int\~ pagemap_fd ,
+.B PAGEMAP_SCAN,
+.BI struct\~pm_scan_arg\~* arg );
+.YS
+.P
+.nf
+.B #include <linux/fs.h>
+.fi
+.P
 .EX
 .B struct pm_scan_arg {
 .B "    __u64  size;"

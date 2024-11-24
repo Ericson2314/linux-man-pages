@@ -14,11 +14,15 @@ Standard C library
 .nf
 .BR "#include <netinet/in.h>" "  /* Definition of " IP* " constants */"
 .B #include <sys/socket.h>
-.P
-.BI int\~setsockopt(int\~ sockfd ,\~IPPROTO_IP,\~IP_MSFILTER,
-.BI "               const\~struct\~ip_msfilter\~*" val ,
-.B "               sizeof(struct\~ip_msfilter));"
 .fi
+.P
+.SY int\~setsockopt(
+.BI int\~ sockfd ,
+.B IPPROTO_IP,
+.B IP_MSFILTER,
+.BI const\~struct\~ip_msfilter\~* val ,
+.B sizeof(struct\~ip_msfilter));
+.YS
 .P
 .EX
 struct ip_msfilter {

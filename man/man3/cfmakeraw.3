@@ -16,9 +16,11 @@ Standard C library
 .nf
 .BR #define\~_DEFAULT_SOURCE "  /* See feature_test_macros(7) */"
 .B #include <termios.h>
-.P
-.BI "void cfmakeraw(struct termios *" termios_p );
 .fi
+.P
+.SY void\~cfmakeraw(
+.BI struct\~termios\~* termios_p );
+.YS
 .SH DESCRIPTION
 .BR cfmakeraw ()
 sets the terminal to something like the

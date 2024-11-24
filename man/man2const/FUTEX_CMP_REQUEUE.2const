@@ -15,11 +15,19 @@ Standard C library
 .BR "#include <linux/futex.h>" "  /* Definition of " FUTEX_* " constants */"
 .BR "#include <sys/syscall.h>" "  /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_futex, uint32_t *" uaddr ", FUTEX_CMP_REQUEUE,"
-.BI "             uint32_t " val ", uint32_t " val2 ", uint32_t *" uaddr2 ,
-.BI "             uint32_t " val3 );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_futex,
+.BI uint32_t\~* uaddr ,
+.B FUTEX_CMP_REQUEUE,
+.br
+.BI uint32_t\~ val ,
+.BI uint32_t\~ val2 ,
+.BI uint32_t\~* uaddr2 ,
+.br
+.BI uint32_t\~ val3 );
+.YS
 .SH DESCRIPTION
 This operation first checks whether the location
 .I uaddr

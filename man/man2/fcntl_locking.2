@@ -18,15 +18,39 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <fcntl.h>
-.P
-.BI "int fcntl(int " fd ", F_GETLK, struct flock *" lock );
-.BI "int fcntl(int " fd ", F_SETLK, const struct flock *" lock );
-.BI "int fcntl(int " fd ", F_SETLKW, const struct flock *" lock );
-.P
-.BI "int fcntl(int " fd ", F_OFD_GETLK, struct flock *" lock );
-.BI "int fcntl(int " fd ", F_OFD_SETLK, const struct flock *" lock );
-.BI "int fcntl(int " fd ", F_OFD_SETLKW, const struct flock *" lock );
 .fi
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_GETLK,
+.BI struct\~flock\~* lock );
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_SETLK,
+.BI const\~struct\~flock\~* lock );
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_SETLKW,
+.BI const\~struct\~flock\~* lock );
+.YS
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_OFD_GETLK,
+.BI struct\~flock\~* lock );
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_OFD_SETLK,
+.BI const\~struct\~flock\~* lock );
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_OFD_SETLKW,
+.BI const\~struct\~flock\~* lock );
+.YS
 .SH DESCRIPTION
 .SS Advisory record locking
 Linux implements traditional ("process-associated") UNIX record locks,

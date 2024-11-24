@@ -16,9 +16,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_MCE_KILL, PR_MCE_KILL_SET, long " pol ", 0L, 0L);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_MCE_KILL,
+.B PR_MCE_KILL_SET,
+.BI long\~ pol ,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Use a thread-specific memory corruption kill policy.
 .P

@@ -12,9 +12,12 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "int pthread_join(pthread_t " thread ", void **" retval );
 .fi
+.P
+.SY int\~pthread_join(
+.BI pthread_t\~ thread ,
+.BI void\~** retval );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_join ()

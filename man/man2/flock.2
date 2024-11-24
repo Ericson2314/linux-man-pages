@@ -16,9 +16,12 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/file.h>
-.P
-.BI "int flock(int " fd ", int " op );
 .fi
+.P
+.SY int\~flock(
+.BI int\~ fd ,
+.BI int\~ op );
+.YS
 .SH DESCRIPTION
 Apply or remove an advisory lock on the open file specified by
 .IR fd .

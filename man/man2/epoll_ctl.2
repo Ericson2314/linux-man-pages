@@ -13,10 +13,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/epoll.h>
-.P
-.BI "int epoll_ctl(int " epfd ", int " op ", int " fd ,
-.BI "              struct epoll_event *_Nullable " event );
 .fi
+.P
+.SY int\~epoll_ctl(
+.BI int\~ epfd ,
+.BI int\~ op ,
+.BI int\~ fd ,
+.BI struct\~epoll_event\~*_Nullable\~ event );
+.YS
 .SH DESCRIPTION
 This system call is used to add, modify, or remove
 entries in the interest list of the

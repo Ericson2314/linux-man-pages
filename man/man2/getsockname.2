@@ -12,10 +12,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/socket.h>
-.P
-.BI "int getsockname(int " sockfd ", struct sockaddr *restrict " addr ,
-.BI "                socklen_t *restrict " addrlen );
 .fi
+.P
+.SY int\~getsockname(
+.BI int\~ sockfd ,
+.BI struct\~sockaddr\~*restrict\~ addr ,
+.BI socklen_t\~*restrict\~ addrlen );
+.YS
 .SH DESCRIPTION
 .BR getsockname ()
 returns the current address to which the socket

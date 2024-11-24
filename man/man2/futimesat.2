@@ -14,10 +14,13 @@ Standard C library
 .nf
 .BR "#include <fcntl.h>" "            /* Definition of " AT_* " constants */"
 .B #include <sys/time.h>
-.P
-.BI "[[deprecated]] int futimesat(int " dirfd ", const char *" path ,
-.BI "                             const struct timeval " times [2]);
 .fi
+.P
+.SY [[deprecated]]\~int\~futimesat(
+.BI int\~ dirfd ,
+.BI const\~char\~* path ,
+.BI const\~struct\~timeval\~ times [2]);
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

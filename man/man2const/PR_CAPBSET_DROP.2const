@@ -15,9 +15,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_CAPBSET_DROP, long " cap );
 .fi
+.P
+.SY int\~prctl(
+.B PR_CAPBSET_DROP,
+.BI long\~ cap );
+.YS
 .SH DESCRIPTION
 Drop the capability specified by
 .I cap

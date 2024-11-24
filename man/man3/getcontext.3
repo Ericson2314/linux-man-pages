@@ -13,10 +13,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <ucontext.h>
-.P
-.BI "int getcontext(ucontext_t *" ucp );
-.BI "int setcontext(const ucontext_t *" ucp );
 .fi
+.P
+.SY int\~getcontext(
+.BI ucontext_t\~* ucp );
+.YS
+.SY int\~setcontext(
+.BI const\~ucontext_t\~* ucp );
+.YS
 .SH DESCRIPTION
 In a System V-like environment, one has the two types
 .I mcontext_t

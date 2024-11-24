@@ -13,10 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <signal.h>
-.P
-.BI "void psignal(int " sig ", const char *" s );
-.BI "void psiginfo(const siginfo_t *" pinfo ", const char *" s );
 .fi
+.P
+.SY void\~psignal(
+.BI int\~ sig ,
+.BI const\~char\~* s );
+.YS .
+.SY void\~psiginfo(
+.BI const\~siginfo_t\~* pinfo ,
+.BI const\~char\~* s );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

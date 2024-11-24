@@ -13,9 +13,11 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <semaphore.h>
-.P
-.BI "int sem_post(sem_t *" sem );
 .fi
+.P
+.SY int\~sem_post(
+.BI sem_t\~* sem );
+.YS
 .SH DESCRIPTION
 .BR sem_post ()
 increments (unlocks) the semaphore pointed to by

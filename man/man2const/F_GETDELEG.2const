@@ -15,10 +15,18 @@ Standard C library
 .nf
 .B #define _GNU_SOURCE
 .B #include <fcntl.h>
-.P
-.BI "int fcntl(int " fd ", F_SETDELEG, const struct delegation *" deleg );
-.BI "int fcntl(int " fd ", F_GETDELEG, struct delegation *" deleg );
 .fi
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_SETDELEG,
+.BI const\~struct\~delegation\~* deleg );
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_GETDELEG,
+.BI struct\~delegation\~* deleg );
+.YS
 .P
 .EX
 struct delegation {

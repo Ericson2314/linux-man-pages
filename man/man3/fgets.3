@@ -13,10 +13,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
-.P
-.BR char\~*fgets( int\~size;
-.BI "            char " s "[restrict " size "], int " size ", FILE *restrict " stream );
 .fi
+.P
+.SY char\~*fgets(
+int\~size;
+.br
+.BI char\~ s [restrict\~ size ],
+.BI int\~ size ,
+.BI FILE\~*restrict\~ stream );
+.YS
 .SH DESCRIPTION
 .BR fgets ()
 reads in at most one less than

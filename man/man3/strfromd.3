@@ -13,17 +13,32 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BR int\~strfromd( size_t\~n;
-.BI "             char " str "[restrict " n "], size_t " n ,
-.BI "             const char *restrict " format ", double " fp ");"
-.BR int\~strfromf( size_t\~n;
-.BI "             char " str "[restrict " n "], size_t " n ,
-.BI "             const char *restrict " format ", float "fp ");"
-.BR int\~strfroml( size_t\~n;
-.BI "             char " str "[restrict " n "], size_t " n ,
-.BI "             const char *restrict " format ", long double " fp ");"
 .fi
+.P
+.SY int\~strfromd(
+size_t\~n;
+.br
+.BI char\~ str [restrict\~ n ],
+.BI size_t\~ n ,
+.BI const\~char\~*restrict\~ format ,
+.BI double\~ fp );
+.YS .
+.SY int\~strfromf(
+size_t\~n;
+.br
+.BI char\~ str [restrict\~ n ],
+.BI size_t\~ n ,
+.BI const\~char\~*restrict\~ format ,
+.BI float\~ fp );
+.YS .
+.SY int\~strfroml(
+size_t\~n;
+.br
+.BI char\~ str [restrict\~ n ],
+.BI size_t\~ n ,
+.BI const\~char\~*restrict\~ format ,
+.BI long\~double\~ fp );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -13,16 +13,33 @@ Math library
 .SH SYNOPSIS
 .nf
 .B #include <math.h>
+.fi
 .P
-.BI "double lgamma(double " x );
-.BI "float lgammaf(float " x );
-.BI "long double lgammal(long double " x );
+.SY double\~lgamma(
+.BI double\~ x );
+.YS
+.SY float\~lgammaf(
+.BI float\~ x );
+.YS
+.SY long\~double\~lgammal(
+.BI long\~double\~ x );
+.YS
 .P
-.BI "double lgamma_r(double " x ", int *" signp );
-.BI "float lgammaf_r(float " x ", int *" signp );
-.BI "long double lgammal_r(long double " x ", int *" signp );
+.SY double\~lgamma_r(
+.BI double\~ x ,
+.BI int\~* signp );
+.YS
+.SY float\~lgammaf_r(
+.BI float\~ x ,
+.BI int\~* signp );
+.YS
+.SY long\~double\~lgammal_r(
+.BI long\~double\~ x ,
+.BI int\~* signp );
+.YS
 .P
-.BI "extern int " signgam ;
+.nf
+.BI extern\~int\~\~ signgam ;
 .fi
 .P
 .RS -4

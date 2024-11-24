@@ -15,10 +15,13 @@ Standard C library
 .BR "#include <sys/syscall.h>         " \
 "/* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_s390_guarded_storage, int " command ,
-.BI "            struct gs_cb *" gs_cb );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_s390_guarded_storage,
+.BI int\~ command ,
+.BI struct\~gs_cb\~* gs_cb );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

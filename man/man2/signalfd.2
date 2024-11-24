@@ -12,9 +12,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/signalfd.h>
-.P
-.BI "int signalfd(int " fd ", const sigset_t *" mask ", int " flags );
 .fi
+.P
+.SY int\~signalfd(
+.BI int\~ fd ,
+.BI const\~sigset_t\~* mask ,
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 .BR signalfd ()
 creates a file descriptor that can be used to accept signals

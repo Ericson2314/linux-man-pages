@@ -21,92 +21,201 @@ Resolver library
 .B #include <arpa/nameser.h>
 .B #include <resolv.h>
 .P
-.B struct __res_state;
-.B typedef struct __res_state *res_state;
-.P
-.BI "int res_ninit(res_state " statep );
-.P
-.BI "void res_nclose(res_state " statep );
-.P
-.BR int\~res_nquery( int\~anslen;
-.BI "           res_state " statep ,
-.BI "           const char *" dname ,
-.BI "           int " class ", int " type ,
-.BI "           unsigned char " answer [ anslen "], int " anslen );
-.P
-.BR int\~res_nsearch( int\~anslen;
-.BI "           res_state " statep ,
-.BI "           const char *" dname ,
-.BI "           int " class ", int " type ,
-.BI "           unsigned char " answer [ anslen "], int " anslen );
-.P
-.BR int\~res_nquerydomain( int\~anslen;
-.BI "           res_state " statep ,
-.BI "           const char *" name ", const char *" domain ,
-.BI "           int " class ", int " type ,
-.BI "           unsigned char " answer [ anslen "], int " anslen );
-.P
-.BR int\~res_nmkquery( int\~datalen,\~int\~buflen;
-.BI "           res_state " statep ", int " op ,
-.BI "           const char *" dname ,
-.BI "           int " class ", int " type ,
-.BI "           const unsigned char " data [ datalen "], int " datalen ,
-.BI "           const unsigned char *" newrr ,
-.BI "           unsigned char " buf [ buflen "], int " buflen );
-.P
-.BR int\~res_nsend( int\~msglen,\~int\~anslen;
-.BI "           res_state " statep ,
-.BI "           const unsigned char " msg [ msglen "], int " msglen ,
-.BI "           unsigned char " answer [ anslen "], int " anslen );
-.P
-.BR int\~dn_comp( int\~length;
-.BI "           const char *" exp_dn ,
-.BI "           unsigned char " comp_dn [ length "], int " length ,
-.BI "           unsigned char **" dnptrs ,
-.BI "           unsigned char **" lastdnptr );
-.P
-.BR int\~dn_expand( int\~length;
-.BI "           const unsigned char *" msg ,
-.BI "           const unsigned char *" eomorig ,
-.BI "           const unsigned char *" comp_dn ,
-.BI "           char " exp_dn [ length "], int " length );
-.P
-.B [[deprecated]] extern struct __res_state _res;
-.P
-.B [[deprecated]] int res_init(void);
-.P
-.B [[deprecated]]
-.BR int\~res_query( int\~anslen;
-.BI "           const char *" dname ,
-.BI "           int " class ", int " type ,
-.BI "           unsigned char " answer [ anslen "], int " anslen );
-.P
-.B [[deprecated]]
-.BR int\~res_search( int\~anslen;
-.BI "           const char *" dname ,
-.BI "           int " class ", int " type ,
-.BI "           unsigned char " answer [ anslen "], int " anslen );
-.P
-.B [[deprecated]]
-.BR int\~res_querydomain( int\~anslen;
-.BI "           const char *" name ", const char *" domain ,
-.BI "           int " class ", int " type ,
-.BI "           unsigned char " answer [ anslen "], int " anslen );
-.P
-.B [[deprecated]]
-.BR int\~res_mkquery( int\~datalen,\~int\~buflen;
-.BI "           int " op ,
-.BI "           const char *" dname ,
-.BI "           int " class ", int " type ,
-.BI "           const unsigned char " data [ datalen "], int " datalen ,
-.BI "           const unsigned char *" newrr ,
-.BI "           unsigned char " buf [ buflen "], int " buflen );
-.P
-.B [[deprecated]]
-.BR int\~res_send( int\~msglen,\~int\~anslen;
-.BI "           const unsigned char " msg [ msglen "], int " msglen ,
-.BI "           unsigned char " answer [ anslen "], int " anslen );
+.B struct\~__res_state;
+.B typedef\~struct\~__res_state\~*res_state;
 .fi
+.P
+.SY int\~res_ninit(
+.BI res_state\~ statep );
+.YS
+.P
+.SY void\~res_nclose(
+.BI res_state\~ statep );
+.YS
+.P
+.SY int\~res_nquery(
+int\~anslen;
+.br
+.BI res_state\~ statep ,
+.br
+.BI const\~char\~* dname ,
+.br
+.BI int\~ class ,
+.BI int\~ type ,
+.br
+.BI unsigned\~char\~ answer [ anslen ],
+.BI int\~ anslen );
+.YS .
+.P
+.SY int\~res_nsearch(
+int\~anslen;
+.br
+.BI res_state\~ statep ,
+.br
+.BI const\~char\~* dname ,
+.br
+.BI int\~ class ,
+.BI int\~ type ,
+.br
+.BI unsigned\~char\~ answer [ anslen ],
+.BI int\~ anslen );
+.YS .
+.P
+.SY int\~res_nquerydomain(
+int\~anslen;
+.br
+.BI res_state\~ statep ,
+.br
+.BI const\~char\~* name ,
+.BI const\~char\~* domain ,
+.br
+.BI int\~ class ,
+.BI int\~ type ,
+.br
+.BI unsigned\~char\~ answer [ anslen ],
+.BI int\~ anslen );
+.YS .
+.P
+.SY int\~res_nmkquery(
+int\~datalen,
+int\~buflen;
+.br
+.BI res_state\~ statep ,
+.BI int\~ op ,
+.br
+.BI const\~char\~* dname ,
+.br
+.BI int\~ class ,
+.BI int\~ type ,
+.br
+.BI const\~unsigned\~char\~ data [ datalen ],
+.BI int\~ datalen ,
+.br
+.BI const\~unsigned\~char\~* newrr ,
+.br
+.BI unsigned\~char\~ buf [ buflen ],
+.BI int\~ buflen );
+.YS .
+.P
+.SY int\~res_nsend(
+int\~msglen,
+int\~anslen;
+.br
+.BI res_state\~ statep ,
+.br
+.BI const\~unsigned\~char\~ msg [ msglen ],
+.BI int\~ msglen ,
+.br
+.BI unsigned\~char\~ answer [ anslen ],
+.BI int\~ anslen );
+.YS .
+.P
+.SY int\~dn_comp(
+int\~length;
+.br
+.BI const\~char\~* exp_dn ,
+.br
+.BI unsigned\~char\~ comp_dn [ length ],
+.BI int\~ length ,
+.br
+.BI unsigned\~char\~** dnptrs ,
+.BI unsigned\~char\~** lastdnptr );
+.YS .
+.P
+.SY int\~dn_expand(
+int\~length;
+.br
+.BI const\~unsigned\~char\~* msg ,
+.BI const\~unsigned\~char\~* eomorig ,
+.BI const\~unsigned\~char\~* comp_dn ,
+.br
+.BI char\~ exp_dn [ length ],
+.BI int\~ length );
+.YS .
+.P
+.B [[deprecated]]\~extern\~struct\~__res_state\~_res;
+.P
+.SY [[deprecated]]\~int\~res_init(
+.B void);
+.YS .
+.P
+.B [[deprecated]]
+.br
+.SY int\~res_query(
+int\~anslen;
+.br
+.BI const\~char\~* dname ,
+.br
+.BI int\~ class ,
+.BI int\~ type ,
+.br
+.BI unsigned\~char\~ answer [ anslen ],
+.BI int\~ anslen );
+.YS .
+.P
+.B [[deprecated]]
+.br
+.SY int\~res_search(
+int\~anslen;
+.br
+.BI const\~char\~* dname ,
+.br
+.BI int\~ class ,
+.BI int\~ type ,
+.br
+.BI unsigned\~char\~ answer [ anslen ],
+.BI int\~ anslen );
+.YS .
+.P
+.B [[deprecated]]
+.br
+.SY int\~res_querydomain(
+int\~anslen;
+.br
+.BI const\~char\~* name ,
+.BI const\~char\~* domain ,
+.br
+.BI int\~ class ,
+.BI int\~ type ,
+.br
+.BI unsigned\~char\~ answer [ anslen ],
+.BI int\~ anslen );
+.YS .
+.P
+.B [[deprecated]]
+.br
+.SY int\~res_mkquery(
+int\~datalen,
+int\~buflen;
+.br
+.BI int\~ op ,
+.br
+.BI const\~char\~* dname ,
+.br
+.BI int\~ class ,
+.BI int\~ type ,
+.br
+.BI const\~unsigned\~char\~ data [ datalen ],
+.BI int\~ datalen ,
+.br
+.BI const\~unsigned\~char\~* newrr ,
+.br
+.BI unsigned\~char\~ buf [ buflen ],
+.BI int\~ buflen );
+.YS .
+.P
+.B [[deprecated]]
+.br
+.SY int\~res_send(
+int\~msglen,
+int\~anslen;
+.br
+.BI const\~unsigned\~char\~ msg [ msglen ],
+.BI int\~ msglen ,
+.br
+.BI unsigned\~char\~ answer [ anslen ],
+.BI int\~ anslen );
+.YS
 .SH DESCRIPTION
 .B Note:
 This page is incomplete (various resolver functions provided by glibc

@@ -12,11 +12,18 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "char *ptsname(int " fd );
-.BR int\~ptsname_r( size_t\~size;
-.BI "              int " fd ", char " buf [ size "], size_t " size );
 .fi
+.P
+.SY char\~*ptsname(
+.BI int\~ fd );
+.YS
+.SY int\~ptsname_r(
+size_t\~size;
+.br
+.BI int\~ fd ,
+.BI char\~ buf [ size ],
+.BI size_t\~ size );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

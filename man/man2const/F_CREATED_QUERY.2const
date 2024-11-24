@@ -14,9 +14,12 @@ Standard C library
 .nf
 .B #define _GNU_SOURCE
 .B #include <fcntl.h>
-.P
-.BI int\~fcntl(int\~ fd ", F_CREATED_QUERY);"
 .fi
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_CREATED_QUERY);
+.YS
 .SH DESCRIPTION
 A call to
 .BR open (2)

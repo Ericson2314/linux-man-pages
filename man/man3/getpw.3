@@ -15,9 +15,12 @@ Standard C library
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <sys/types.h>
 .B #include <pwd.h>
-.P
-.BI "[[deprecated]] int getpw(uid_t " uid ", char *" buf );
 .fi
+.P
+.SY [[deprecated]]\~int\~getpw(
+.BI uid_t\~ uid ,
+.BI char\~* buf );
+.YS
 .SH DESCRIPTION
 The
 .BR getpw ()

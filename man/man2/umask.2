@@ -12,9 +12,11 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/stat.h>
-.P
-.BI "mode_t umask(mode_t " mask );
 .fi
+.P
+.SY mode_t\~umask(
+.BI mode_t\~ mask );
+.YS
 .SH DESCRIPTION
 .BR umask ()
 sets the calling process's file mode creation mask (umask) to

@@ -17,10 +17,15 @@ Standard C library
 .BR "#include <linux/futex.h>" "  /* Definition of " FUTEX_* " constants */"
 .BR "#include <sys/syscall.h>" "  /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_futex, uint32_t *" uaddr ", FUTEX_WAIT, uint32_t " val ,
-.BI "             const struct timespec *_Nullable " timeout );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_futex,
+.BI uint32_t\~* uaddr ,
+.B FUTEX_WAIT,
+.BI uint32_t\~ val ,
+.BI const\~struct\~timespec\~*_Nullable\~ timeout );
+.YS
 .SH DESCRIPTION
 This operation tests that the value at the
 futex word pointed to by the address

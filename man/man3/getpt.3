@@ -15,9 +15,11 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <stdlib.h>
-.P
-.B "int getpt(void);"
 .fi
+.P
+.SY int\~getpt(
+.B void);
+.YS
 .SH DESCRIPTION
 .BR getpt ()
 opens a new pseudoterminal device and returns a file descriptor

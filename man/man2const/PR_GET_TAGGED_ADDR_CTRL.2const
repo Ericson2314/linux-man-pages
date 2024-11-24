@@ -15,9 +15,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_GET_TAGGED_ADDR_CTRL, 0L, 0L, 0L, 0L);
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_TAGGED_ADDR_CTRL,
+.B 0L,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Returns the current tagged address mode
 for the calling thread.

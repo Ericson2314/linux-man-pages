@@ -15,9 +15,15 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.B int prctl(PR_SET_NO_NEW_PRIVS, 1L, 0L, 0L, 0L);
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_NO_NEW_PRIVS,
+.B 1L,
+.B 0L,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 Set the calling thread's
 .I no_new_privs

@@ -13,20 +13,43 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <netdb.h>
-.P
-.BR int\~getrpcent_r( size_t\~size;
-.BI "                struct rpcent *" result_buf ", char " buf [ size ],
-.BI "                size_t " size ", struct rpcent **" result );
-.BR int\~getrpcbyname_r( size_t\~size;
-.BI "                const char *" name ,
-.BI "                struct rpcent *" result_buf ", char " buf [ size ],
-.BI "                size_t " size ", struct rpcent **" result );
-.BR int\~getrpcbynumber_r( size_t\~size;
-.BI "                int " number ,
-.BI "                struct rpcent *" result_buf ", char " buf [ size ],
-.BI "                size_t " size ", struct rpcent **" result );
-.P
 .fi
+.P
+.SY int\~getrpcent_r(
+size_t\~size;
+.br
+.BI struct\~rpcent\~* result_buf ,
+.br
+.BI char\~ buf [ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~rpcent\~** result );
+.YS .
+.SY int\~getrpcbyname_r(
+size_t\~size;
+.br
+.BI const\~char\~* name ,
+.br
+.BI struct\~rpcent\~* result_buf ,
+.br
+.BI char\~ buf [ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~rpcent\~** result );
+.YS .
+.SY int\~getrpcbynumber_r(
+size_t\~size;
+.br
+.BI int\~ number ,
+.br
+.BI struct\~rpcent\~* result_buf ,
+.br
+.BI char\~ buf [ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~rpcent\~** result );
+.YS
+.P
 .RS -4
 Feature Test Macro Requirements for glibc (see
 .BR feature_test_macros (7)):

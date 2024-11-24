@@ -14,21 +14,39 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <search.h>
+.fi
 .P
-.BI "int hcreate(size_t " nel );
-.B "void hdestroy(void);"
+.SY int\~hcreate(
+.BI size_t\~ nel );
+.YS
+.SY void\~hdestroy(
+.B void);
+.YS
 .P
-.BI "ENTRY *hsearch(ENTRY " item ", ACTION " action );
+.SY ENTRY\~*hsearch(
+.BI ENTRY\~ item ,
+.BI ACTION\~ action );
+.YS .
 .P
+.nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <search.h>
-.P
-.BI "int hcreate_r(size_t " nel ", struct hsearch_data *" htab );
-.BI "void hdestroy_r(struct hsearch_data *" htab );
-.P
-.BI "int hsearch_r(ENTRY " item ", ACTION " action ", ENTRY **" retval ,
-.BI "              struct hsearch_data *" htab );
 .fi
+.P
+.SY int\~hcreate_r(
+.BI size_t\~ nel ,
+.BI struct\~hsearch_data\~* htab );
+.YS .
+.SY void\~hdestroy_r(
+.BI struct\~hsearch_data\~* htab );
+.YS .
+.P
+.SY int\~hsearch_r(
+.BI ENTRY\~ item ,
+.BI ACTION\~ action ,
+.BI ENTRY\~** retval ,
+.BI struct\~hsearch_data\~* htab );
+.YS
 .SH DESCRIPTION
 The three functions
 .BR hcreate (),

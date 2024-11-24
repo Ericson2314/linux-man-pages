@@ -13,11 +13,17 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <sys/mman.h>
-.P
-.BR [[deprecated]]\~int\~remap_file_pages( size_t\~size;
-.BI "                                    void " addr [ size "], size_t " size ,
-.BI "                                    int " prot ", size_t " pgoff ", int " flags );
 .fi
+.P
+.SY [[deprecated]]\~int\~remap_file_pages(
+size_t\~size;
+.br
+.BI void\~ addr [ size ],
+.BI size_t\~ size ,
+.BI int\~ prot ,
+.BI size_t\~ pgoff ,
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 .BR Note :
 .\" commit 33041a0d76d3c3e0aff28ac95a2ffdedf1282dbc

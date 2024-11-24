@@ -13,10 +13,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <wchar.h>
-.P
-.BI "size_t wcrtomb(char *restrict " s ", wchar_t " wc \
-", mbstate_t *restrict " ps );
 .fi
+.P
+.SY size_t\~wcrtomb(
+.BI char\~*restrict\~ s ,
+.BI wchar_t\~ wc ,
+.BI mbstate_t\~*restrict\~ ps );
+.YS
 .SH DESCRIPTION
 The main case for this function is when
 .I s

@@ -13,12 +13,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <wchar.h>
-.P
-.BR wchar_t\~*wcsncpy( size_t\~n;
-.BI "                 wchar_t " dest "[restrict " n ],
-.BI "                 const wchar_t *restrict " src ,
-.BI "                 size_t " n );
 .fi
+.P
+.SY wchar_t\~*wcsncpy(
+size_t\~n;
+.br
+.BI wchar_t\~ dest [restrict\~ n ],
+.BI const\~wchar_t\~*restrict\~ src ,
+.BI size_t\~ n );
+.YS
 .SH DESCRIPTION
 The
 .BR wcsncpy ()

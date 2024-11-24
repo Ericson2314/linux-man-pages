@@ -17,11 +17,18 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BR long\~syscall( size_t\~size;
-.BI "             SYS_keyctl, KEYCTL_UPDATE, key_serial_t " key ,
-.BI "             void " payload [ size "], size_t " size );
 .fi
+.P
+.SY long\~syscall(
+size_t\~size;
+.br
+.B SYS_keyctl,
+.B KEYCTL_UPDATE,
+.BI key_serial_t\~ key ,
+.br
+.BI void\~ payload [ size ],
+.BI size_t\~ size );
+.YS
 .SH DESCRIPTION
 Update a key's data payload.
 .P

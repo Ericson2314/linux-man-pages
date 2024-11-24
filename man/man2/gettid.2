@@ -14,9 +14,11 @@ Standard C library
 .nf
 .B #define _GNU_SOURCE
 .B #include <unistd.h>
-.P
-.B pid_t gettid(void);
 .fi
+.P
+.SY pid_t\~gettid(
+.B void);
+.YS
 .SH DESCRIPTION
 .BR gettid ()
 returns the caller's thread ID (TID).

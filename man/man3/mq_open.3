@@ -15,11 +15,18 @@ Real-time library
 .BR "#include <fcntl.h>" "           /* For O_* constants */"
 .BR "#include <sys/stat.h>" "        /* For mode constants */"
 .B #include <mqueue.h>
-.P
-.BI "mqd_t mq_open(const char *" name ", int " oflag );
-.BI "mqd_t mq_open(const char *" name ", int " oflag ", mode_t " mode ,
-.BI "              struct mq_attr *" attr );
 .fi
+.P
+.SY mqd_t\~mq_open(
+.BI const\~char\~* name ,
+.BI int\~ oflag );
+.YS
+.SY mqd_t\~mq_open(
+.BI const\~char\~* name ,
+.BI int\~ oflag ,
+.BI mode_t\~ mode ,
+.BI struct\~mq_attr\~* attr );
+.YS
 .SH DESCRIPTION
 .BR mq_open ()
 creates a new POSIX message queue or opens an existing queue.

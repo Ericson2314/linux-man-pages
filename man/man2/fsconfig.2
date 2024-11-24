@@ -11,11 +11,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/mount.h>
-.P
-.BI "int fsconfig(int " fd ", unsigned int " cmd ,
-.BI "             const char *_Nullable " key ,
-.BI "             const void *_Nullable " value ", int " aux );
 .fi
+.P
+.SY int\~fsconfig(
+.BI int\~ fd ,
+.BI unsigned\~int\~ cmd ,
+.br
+.BI const\~char\~*_Nullable\~ key ,
+.BI const\~void\~*_Nullable\~ value ,
+.BI int\~ aux );
+.YS
 .SH DESCRIPTION
 The
 .BR fsconfig ()

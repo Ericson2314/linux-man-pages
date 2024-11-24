@@ -13,13 +13,28 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "[[deprecated]] char *qecvt(long double " number ", int " ndigits ,
-.BI "                           int *restrict " decpt ", int *restrict " sign );
-.BI "[[deprecated]] char *qfcvt(long double " number ", int " ndigits ,
-.BI "                           int *restrict " decpt ", int *restrict " sign );
-.BI "[[deprecated]] char *qgcvt(long double " number ", int " ndigit ", char *" buf );
 .fi
+.P
+.B [[deprecated]]
+.SY char\~*qecvt(
+.BI long\~double\~ number ,
+.BI int\~ ndigits ,
+.BI int\~*restrict\~ decpt ,
+.BI int\~*restrict\~ sign );
+.YS .
+.B [[deprecated]]
+.SY char\~*qfcvt(
+.BI long\~double\~ number ,
+.BI int\~ ndigits ,
+.BI int\~*restrict\~ decpt ,
+.BI int\~*restrict\~ sign );
+.YS .
+.B [[deprecated]]
+.SY char\~*qgcvt(
+.BI long\~double\~ number ,
+.BI int\~ ndigit ,
+.BI char\~* buf );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

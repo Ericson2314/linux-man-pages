@@ -15,9 +15,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_CAPBSET_READ, long " cap );
 .fi
+.P
+.SY int\~prctl(
+.B PR_CAPBSET_READ,
+.BI long\~ cap );
+.YS
 .SH DESCRIPTION
 Return 1 if the capability specified in
 .I cap

@@ -12,10 +12,14 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <unistd.h>
-.P
-.BI "int brk(void *" addr );
-.BI "void *sbrk(intptr_t " increment );
 .fi
+.P
+.SY int\~brk(
+.BI void\~* addr );
+.YS
+.SY void\~*sbrk(
+.BI intptr_t\~ increment );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

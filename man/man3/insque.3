@@ -14,10 +14,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <search.h>
-.P
-.BI "void insque(void *" elem ", void *" prev );
-.BI "void remque(void *" elem );
 .fi
+.P
+.SY void\~insque(
+.BI void\~* elem ,
+.BI void\~* prev );
+.YS
+.SY void\~remque(
+.BI void\~* elem );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

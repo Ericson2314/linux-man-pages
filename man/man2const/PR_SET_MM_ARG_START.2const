@@ -19,12 +19,36 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_SET_MM, PR_SET_MM_ARG_START, unsigned long " addr ", 0L, 0L);"
-.BI "int prctl(PR_SET_MM, PR_SET_MM_ARG_END, unsigned long " addr ", 0L, 0L);"
-.BI "int prctl(PR_SET_MM, PR_SET_MM_ENV_START, unsigned long " addr ", 0L, 0L);"
-.BI "int prctl(PR_SET_MM, PR_SET_MM_ENV_END, unsigned long " addr ", 0L, 0L);"
 .fi
+.P
+.SY int\~prctl(
+.B PR_SET_MM,
+.B PR_SET_MM_ARG_START,
+.BI unsigned\~long\~ addr ,
+.B 0L,
+.B 0L);
+.YS
+.SY int\~prctl(
+.B PR_SET_MM,
+.B PR_SET_MM_ARG_END,
+.BI unsigned\~long\~ addr ,
+.B 0L,
+.B 0L);
+.YS
+.SY int\~prctl(
+.B PR_SET_MM,
+.B PR_SET_MM_ENV_START,
+.BI unsigned\~long\~ addr ,
+.B 0L,
+.B 0L);
+.YS
+.SY int\~prctl(
+.B PR_SET_MM,
+.B PR_SET_MM_ENV_END,
+.BI unsigned\~long\~ addr ,
+.B 0L,
+.B 0L);
+.YS
 .SH DESCRIPTION
 .TP
 .B PR_SET_MM_ARG_START

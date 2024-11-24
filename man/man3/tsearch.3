@@ -13,29 +13,55 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <search.h>
+.fi
 .P
-.B typedef enum { preorder, postorder, endorder, leaf } VISIT;
+.B typedef\~enum\~{\~preorder,\~postorder,\~endorder,\~leaf\~}\~VISIT;
 .P
-.BI "void *tfind(const void *" key ", void *const *" rootp ,
-.BI "            typeof(int (const void *, const void *)) *" compar );
-.BI "void *tsearch(const void *" key ", void **" rootp ,
-.BI "            typeof(int (const void *, const void *)) *" compar );
-.BI "void *tdelete(const void *restrict " key ", void **restrict " rootp ,
-.BI "            typeof(int (const void *, const void *)) *" compar );
-.BI "void twalk(const void *" root ,
-.BI "            typeof(void (const void *" nodep ", VISIT " which ", int " depth ))
-.BI "                *" action );
+.SY void\~*tfind(
+.BI const\~void\~* key ,
+.BI void\~*const\~* rootp ,
+.br
+.BI typeof(int\~(const\~void\~*,\~const\~void\~*))\~* compar );
+.YS .
+.SY void\~*tsearch(
+.BI const\~void\~* key ,
+.BI void\~** rootp ,
+.br
+.BI typeof(int\~(const\~void\~*,\~const\~void\~*))\~* compar );
+.YS .
+.SY void\~*tdelete(
+.BI const\~void\~*restrict\~ key ,
+.BI void\~**restrict\~ rootp ,
+.br
+.BI typeof(int\~(const\~void\~*,\~const\~void\~*))\~* compar );
+.YS .
+.SY void\~twalk(
+.BI const\~void\~* root ,
+.br
+.BI typeof(void\~(const\~void\~* nodep ,\~VISIT\~ which ,\~int\~ depth ))
+.br
+.BI \~\~\~\~* action );
+.YS .
 .P
+.nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
 .B #include <search.h>
-.P
-.BI "void twalk_r(const void *" root ,
-.BI "            typeof(void (const void *" nodep ", VISIT " which ", void *" closure ))
-.BI "                *" action ,
-.BI "            void *" closure );
-.BI "void tdestroy(void *" root ,
-.BI "            typeof(void (void *" nodep ")) *" free_node );
 .fi
+.P
+.SY void\~twalk_r(
+.BI const\~void\~* root ,
+.br
+.BI typeof(void\~(const\~void\~* nodep ,\~VISIT\~ which ,\~void\~* closure ))
+.br
+.BI \~\~\~\~* action ,
+.br
+.BI void\~* closure );
+.YS .
+.SY void\~tdestroy(
+.BI void\~* root ,
+.br
+.BI typeof(void\~(void\~* nodep ))\~* free_node );
+.YS
 .SH DESCRIPTION
 .BR tsearch (),
 .BR tfind (),

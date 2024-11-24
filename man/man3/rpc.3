@@ -30,14 +30,14 @@ To take use of these routines, include the header file
 The prototypes below make use of the following types:
 .P
 .RS 4
-.EX
+.nf
 .BI "typedef int " bool_t ;
 .P
 .BI "typedef typeof(bool_t (XDR *, void *, ...))  *" xdrproc_t ;
 .P
 .BI "typedef typeof(bool_t (caddr_t " resp ", struct sockaddr_in *" raddr )
 .BI "    *" resultproc_t ;
-.EE
+.fi
 .RE
 .P
 See the header files for the declarations of the
@@ -48,9 +48,9 @@ and
 .I XDR
 types.
 .P
-.nf
-.BI "void auth_destroy(AUTH *" auth );
-.fi
+.SY void\~auth_destroy(
+.BI AUTH\~* auth );
+.YS
 .IP
 A macro that destroys the authentication information associated with
 .IR auth .
@@ -60,19 +60,23 @@ The use of
 is undefined after calling
 .BR auth_destroy ().
 .P
-.nf
-.B AUTH *authnone_create(void);
-.fi
+.SY AUTH\~*authnone_create(
+.B void);
+.YS
 .IP
 Create and return an RPC
 authentication handle that passes nonusable authentication
 information with each remote procedure call.
 This is the default authentication used by RPC.
 .P
-.nf
-.BI "AUTH *authunix_create(char *" host ", uid_t " uid ", gid_t " gid ,
-.BI "                      int " n ", gid_t " aup_gids [ n ]);
-.fi
+.SY AUTH\~*authunix_create(
+.BI char\~* host ,
+.BI uid_t\~ uid ,
+.BI gid_t\~ gid ,
+.br
+.BI int\~ n ,
+.BI gid_t\~ aup_gids [ n ]);
+.YS
 .IP
 Create and return an RPC authentication handle that contains
 authentication information.
@@ -89,20 +93,28 @@ and
 refer to a counted array of groups to which the user belongs.
 It is easy to impersonate a user.
 .P
-.nf
-.B AUTH *authunix_create_default(void);
-.fi
+.SY AUTH\~*authunix_create_default(
+.B void);
+.YS
 .IP
 Calls
 .BR authunix_create ()
 with the appropriate parameters.
 .P
-.nf
-.BI "int callrpc(char *" host ", unsigned long " prognum ,
-.BI "            unsigned long " versnum ", unsigned long " procnum ,
-.BI "            xdrproc_t " inproc ", const char *" in ,
-.BI "            xdrproc_t " outproc ", char *" out );
-.fi
+.SY int\~callrpc(
+.BI char\~* host ,
+.br
+.BI unsigned\~long\~ prognum ,
+.br
+.BI unsigned\~long\~ versnum ,
+.BI unsigned\~long\~ procnum ,
+.br
+.BI xdrproc_t\~ inproc ,
+.BI const\~char\~* in ,
+.br
+.BI xdrproc_t\~ outproc ,
+.BI char\~* out );
+.YS
 .IP
 Call the remote procedure associated with
 .IR prognum ,
@@ -135,13 +147,20 @@ see
 for restrictions.
 You do not have control of timeouts or authentication using this routine.
 .P
-.nf
-.BI "enum clnt_stat clnt_broadcast(unsigned long " prognum ,
-.BI "                     unsigned long " versnum ", unsigned long " procnum ,
-.BI "                     xdrproc_t " inproc ", char *" in ,
-.BI "                     xdrproc_t " outproc ", char *" out ,
-.BI "                     resultproc_t " eachresult );
-.fi
+.SY enum\~clnt_stat\~clnt_broadcast(
+.BI unsigned\~long\~ prognum ,
+.br
+.BI unsigned\~long\~ versnum ,
+.BI unsigned\~long\~ procnum ,
+.br
+.BI xdrproc_t\~ inproc ,
+.BI char\~* in ,
+.br
+.BI xdrproc_t\~ outproc ,
+.BI char\~* out ,
+.br
+.BI resultproc_t\~ eachresult );
+.YS
 .IP
 Like
 .BR callrpc (),
@@ -152,9 +171,10 @@ Each time it receives a response, this routine calls
 whose form is:
 .IP
 .in +4n
-.EX
-.BI "eachresult(char *" out ", struct sockaddr_in *" addr );
-.EE
+.SY eachresult(
+.BI char\~* out ,
+.BI struct\~sockaddr_in\~* addr );
+.YS
 .in
 .IP
 where
@@ -179,12 +199,18 @@ maximum transfer unit of the data link.
 For ethernet,
 this value is 1500 bytes.
 .P
-.nf
-.BI "enum clnt_stat clnt_call(CLIENT *" clnt ", unsigned long " procnum ,
-.BI "                    xdrproc_t " inproc ", char *" in ,
-.BI "                    xdrproc_t " outproc ", char *" out ,
-.BI "                    struct timeval " tout );
-.fi
+.SY enum\~clnt_stat\~clnt_call(
+.BI CLIENT\~* clnt ,
+.BI unsigned\~long\~ procnum ,
+.br
+.BI xdrproc_t\~ inproc ,
+.BI char\~* in ,
+.br
+.BI xdrproc_t\~ outproc ,
+.BI char\~* out ,
+.br
+.BI struct\~timeval\~ tout );
+.YS
 .IP
 A macro that calls the remote procedure
 .I procnum
@@ -204,9 +230,9 @@ is used to decode the procedure's results;
 .I tout
 is the time allowed for results to come back.
 .P
-.nf
-.BI "clnt_destroy(CLIENT *" clnt );
-.fi
+.SY clnt_destroy(
+.BI CLIENT\~* clnt );
+.YS
 .IP
 A macro that destroys the client's RPC handle.
 Destruction usually involves deallocation
@@ -220,10 +246,12 @@ is undefined after calling
 If the RPC library opened the associated socket, it will close it also.
 Otherwise, the socket remains open.
 .P
-.nf
-.BI "CLIENT *clnt_create(const char *" host ", unsigned long " prog ,
-.BI "                    unsigned long " vers ", const char *" proto );
-.fi
+.SY CLIENT\~*clnt_create(
+.BI const\~char\~* host ,
+.BI unsigned\~long\~ prog ,
+.BI unsigned\~long\~ vers ,
+.BI const\~char\~* proto );
+.YS
 .IP
 Generic client creation routine.
 .I host
@@ -241,9 +269,11 @@ Since UDP-based RPC messages can hold only up to 8 Kbytes of encoded data,
 this transport cannot be used for
 procedures that take large arguments or return huge results.
 .P
-.nf
-.BI "bool_t clnt_control(CLIENT *" cl ", int " req ", char *" info );
-.fi
+.SY bool_t\~clnt_control(
+.BI CLIENT\~* cl ,
+.BI int\~ req ,
+.BI char\~* info );
+.YS
 .IP
 A macro used to change or retrieve various information
 about a client object.
@@ -288,9 +318,11 @@ The retry timeout is the time that "UDP RPC"
 waits for the server to reply before
 retransmitting the request.
 .P
-.nf
-.BI "clnt_freeres(CLIENT * " clnt ", xdrproc_t " outproc ", char *" out );
-.fi
+.SY clnt_freeres(
+.BI CLIENT\~* clnt ,
+.BI xdrproc_t\~ outproc ,
+.BI char\~* out );
+.YS
 .IP
 A macro that frees any data allocated by the RPC/XDR
 system when it decoded the results of an RPC call.
@@ -302,17 +334,18 @@ is the XDR routine describing the results.
 This routine returns one if the results were successfully freed,
 and zero otherwise.
 .P
-.nf
-.BI "void clnt_geterr(CLIENT *" clnt ", struct rpc_err *" errp );
-.fi
+.SY void\~clnt_geterr(
+.BI CLIENT\~* clnt ,
+.BI struct\~rpc_err\~* errp );
+.YS
 .IP
 A macro that copies the error structure out of the client
 handle to the structure at address
 .IR errp .
 .P
-.nf
-.BI "void clnt_pcreateerror(const char *" s );
-.fi
+.SY void\~clnt_pcreateerror(
+.BI const\~char\~* s );
+.YS
 .IP
 Print a message to standard error indicating why a client RPC
 handle could not be created.
@@ -327,9 +360,9 @@ or
 .BR clntudp_create ()
 call fails.
 .P
-.nf
-.BI "void clnt_perrno(enum clnt_stat " stat );
-.fi
+.SY void\~clnt_perrno(
+.BI enum\~clnt_stat\~ stat );
+.YS
 .IP
 Print a message to standard error corresponding
 to the condition indicated by
@@ -337,9 +370,10 @@ to the condition indicated by
 Used after
 .BR callrpc ().
 .P
-.nf
-.BI "clnt_perror(CLIENT *" clnt ", const char *" s );
-.fi
+.SY clnt_perror(
+.BI CLIENT\~* clnt ,
+.BI const\~char\~* s );
+.YS
 .IP
 Print a message to standard error indicating why an RPC call failed;
 .I clnt
@@ -350,9 +384,9 @@ and a colon.
 Used after
 .BR clnt_call ().
 .P
-.nf
-.BI "char *clnt_spcreateerror(const char *" s );
-.fi
+.SY char\~*clnt_spcreateerror(
+.BI const\~char\~* s );
+.YS
 .IP
 Like
 .BR clnt_pcreateerror (),
@@ -360,9 +394,9 @@ except that it returns a string instead of printing to the standard error.
 .IP
 Bugs: returns pointer to static data that is overwritten on each call.
 .P
-.nf
-.BI "char *clnt_sperrno(enum clnt_stat " stat );
-.fi
+.SY char\~*clnt_sperrno(
+.BI enum\~clnt_stat\~ stat );
+.YS
 .IP
 Take the same arguments as
 .BR clnt_perrno (),
@@ -388,9 +422,10 @@ and
 returns pointer to static data, but the
 result will not get overwritten on each call.
 .P
-.nf
-.BI "char *clnt_sperror(CLIENT *" rpch ", const char *" s );
-.fi
+.SY char\~*clnt_sperror(
+.BI CLIENT\~* rpch ,
+.BI const\~char\~* s );
+.YS
 .IP
 Like
 .BR clnt_perror (),
@@ -400,10 +435,10 @@ it returns a string instead of printing to standard error.
 .IP
 Bugs: returns pointer to static data that is overwritten on each call.
 .P
-.nf
-.BI "CLIENT *clntraw_create(unsigned long " prognum \
-", unsigned long " versnum );
-.fi
+.SY CLIENT\~*clntraw_create(
+.BI unsigned\~long\~ prognum ,
+.BI unsigned\~long\~ versnum );
+.YS
 .IP
 This routine creates a toy RPC client for the remote program
 .IR prognum ,
@@ -420,12 +455,18 @@ such as round trip times,
 without any kernel interference.
 This routine returns NULL if it fails.
 .P
-.nf
-.BI "CLIENT *clnttcp_create(struct sockaddr_in *" addr ,
-.BI "                unsigned long " prognum ", unsigned long " versnum ,
-.BI "                int *" sockp ", unsigned int " sendsz \
-", unsigned int " recvsz );
-.fi
+.SY CLIENT\~*clnttcp_create(
+.BI struct\~sockaddr_in\~* addr ,
+.br
+.BI unsigned\~long\~ prognum ,
+.br
+.BI unsigned\~long\~ versnum ,
+.br
+.BI int\~* sockp ,
+.br
+.BI unsigned\~int\~ sendsz ,
+.BI unsigned\~int\~ recvsz );
+.YS
 .IP
 This routine creates an RPC client for the remote program
 .IR prognum ,
@@ -457,11 +498,16 @@ and
 values of zero choose suitable defaults.
 This routine returns NULL if it fails.
 .P
-.nf
-.BI "CLIENT *clntudp_create(struct sockaddr_in *" addr ,
-.BI "                unsigned long " prognum ", unsigned long " versnum ,
-.BI "                struct timeval " wait ", int *" sockp );
-.fi
+.SY CLIENT\~*clntudp_create(
+.BI struct\~sockaddr_in\~* addr ,
+.br
+.BI unsigned\~long\~ prognum ,
+.br
+.BI unsigned\~long\~ versnum ,
+.br
+.BI struct\~timeval\~ wait ,
+.BI int\~* sockp );
+.YS
 .IP
 This routine creates an RPC client for the remote program
 .IR prognum ,
@@ -495,12 +541,20 @@ up to 8 Kbytes of encoded data,
 this transport cannot be used for
 procedures that take large arguments or return huge results.
 .P
-.nf
-.BI "CLIENT *clntudp_bufcreate(struct sockaddr_in *" addr ,
-.BI "            unsigned long " prognum ", unsigned long " versnum ,
-.BI "            struct timeval " wait ", int *" sockp ,
-.BI "            unsigned int " sendsize ", unsigned int "recosize );
-.fi
+.SY CLIENT\~*clntudp_bufcreate(
+.BI struct\~sockaddr_in\~* addr ,
+.br
+.BI unsigned\~long\~ prognum ,
+.br
+.BI unsigned\~long\~ versnum ,
+.br
+.BI struct\~timeval\~ wait ,
+.br
+.BI int\~* sockp ,
+.br
+.BI unsigned\~int\~ sendsize ,
+.BI unsigned\~int\~ recosize );
+.YS
 .IP
 This routine creates an RPC client for the remote program
 .IR prognum ,
@@ -531,9 +585,9 @@ The total time for the call to time out is specified by
 This allows the user to specify the maximum packet
 size for sending and receiving UDP-based RPC messages.
 .P
-.nf
-.BI "void get_myaddress(struct sockaddr_in *" addr );
-.fi
+.SY void\~get_myaddress(
+.BI struct\~sockaddr_in\~* addr );
+.YS
 .IP
 Stuff the machine's IP address into
 .IR *addr ,
@@ -542,9 +596,9 @@ without consulting the library routines that deal with
 The port number is always set to
 .BR htons(PMAPPORT) .
 .P
-.nf
-.BI "struct pmaplist *pmap_getmaps(struct sockaddr_in *" addr );
-.fi
+.SY struct\~pmaplist\~*pmap_getmaps(
+.BI struct\~sockaddr_in\~* addr );
+.YS
 .IP
 A user interface to the
 .B portmap
@@ -556,11 +610,15 @@ The command
 .I rpcinfo\~\-p
 uses this routine.
 .P
-.nf
-.BI "unsigned short pmap_getport(struct sockaddr_in *" addr ,
-.BI "                    unsigned long " prognum ", unsigned long " versnum ,
-.BI "                    unsigned int " protocol );
-.fi
+.SY unsigned\~short\~pmap_getport(
+.BI struct\~sockaddr_in\~* addr ,
+.br
+.BI unsigned\~long\~ prognum ,
+.br
+.BI unsigned\~long\~ versnum ,
+.br
+.BI unsigned\~int\~ protocol );
+.YS
 .IP
 A user interface to the
 .B portmap
@@ -585,14 +643,23 @@ In the latter case, the global variable
 .I rpc_createerr
 contains the RPC status.
 .P
-.nf
-.BI "enum clnt_stat pmap_rmtcall(struct sockaddr_in *" addr ,
-.BI "                    unsigned long " prognum ", unsigned long " versnum ,
-.BI "                    unsigned long " procnum ,
-.BI "                    xdrproc_t " inproc ", char *" in ,
-.BI "                    xdrproc_t " outproc ", char *" out ,
-.BI "                    struct timeval " tout ", unsigned long *" portp );
-.fi
+.SY enum\~clnt_stat\~pmap_rmtcall(
+.BI struct\~sockaddr_in\~* addr ,
+.br
+.BI unsigned\~long\~ prognum ,
+.br
+.BI unsigned\~long\~ versnum ,
+.BI unsigned\~long\~ procnum ,
+.br
+.BI xdrproc_t\~ inproc ,
+.BI char\~* in ,
+.br
+.BI xdrproc_t\~ outproc ,
+.BI char\~* out ,
+.br
+.BI struct\~timeval\~ tout ,
+.BI unsigned\~long\~* portp );
+.YS
 .IP
 A user interface to the
 .B portmap
@@ -613,10 +680,15 @@ This procedure should be used for a \[lq]ping\[rq] and nothing else.
 See also
 .BR clnt_broadcast ().
 .P
-.nf
-.BI "bool_t pmap_set(unsigned long " prognum ", unsigned long " versnum ,
-.BI "                int " protocol ", unsigned short " port );
-.fi
+.SY
+.SY bool_t\~pmap_set(
+.BI unsigned\~long\~ prognum ,
+.br
+.BI unsigned\~long\~ versnum ,
+.br
+.BI int\~ protocol ,
+.BI unsigned\~short\~ port );
+.YS
 .IP
 A user interface to the
 .B portmap
@@ -637,9 +709,10 @@ This routine returns one if it succeeds, zero otherwise.
 Automatically done by
 .BR svc_register ().
 .P
-.nf
-.BI "bool_t pmap_unset(unsigned long " prognum ", unsigned long " versnum );
-.fi
+.SY bool_t\~pmap_unset(
+.BI unsigned\~long\~ prognum ,
+.BI unsigned\~long\~ versnum );
+.YS
 .IP
 A user interface to the
 .B portmap
@@ -652,11 +725,17 @@ on the machine's
 service.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "int registerrpc(unsigned long " prognum ", unsigned long " versnum ,
-.BI "                unsigned long " procnum ", typeof(char *(char *)) *" procname ,
-.BI "                xdrproc_t " inproc ", xdrproc_t " outproc );
-.fi
+.SY int\~registerrpc(
+.BI unsigned\~long\~ prognum ,
+.br
+.BI unsigned\~long\~ versnum ,
+.BI unsigned\~long\~ procnum ,
+.br
+.BI typeof(char\~*(char\~*))\~* procname ,
+.br
+.BI xdrproc_t\~ inproc ,
+.BI xdrproc_t\~ outproc );
+.YS
 .IP
 Register procedure
 .I procname
@@ -685,7 +764,7 @@ see
 for restrictions.
 .P
 .nf
-.BI "struct rpc_createerr " rpc_createerr ;
+.BI struct\~rpc_createerr\~ rpc_createerr ;
 .fi
 .IP
 A global variable whose value is set by any RPC client creation routine
@@ -694,9 +773,9 @@ Use the routine
 .BR clnt_pcreateerror ()
 to print the reason why.
 .P
-.nf
-.BI "void svc_destroy(SVCXPRT *" xprt );
-.fi
+.SY void\~svc_destroy(
+.BI SVCXPRT\~* xprt );
+.YS
 .IP
 A macro that destroys the RPC service transport handle,
 .IR xprt .
@@ -709,7 +788,7 @@ Use of
 is undefined after calling this routine.
 .P
 .nf
-.BI "fd_set " svc_fdset ;
+.BI fd_set\~ svc_fdset ;
 .fi
 .IP
 A global variable reflecting the RPC service side's
@@ -730,7 +809,7 @@ yet it may change after calls to
 or any creation routines.
 .P
 .nf
-.BI "int " svc_fds ;
+.BI int\~ svc_fds ;
 .fi
 .IP
 Similar to
@@ -739,9 +818,11 @@ but limited to 32 file descriptors.
 This interface is obsoleted by
 .BR svc_fdset .
 .P
-.nf
-.BI "svc_freeargs(SVCXPRT *" xprt ", xdrproc_t " inproc ", char *" in );
-.fi
+.SY svc_freeargs(
+.BI SVCXPRT\~* xprt ,
+.BI xdrproc_t\~ inproc ,
+.BI char\~* in );
+.YS
 .IP
 A macro that frees any data allocated by the RPC/XDR
 system when it decoded the arguments to a service procedure using
@@ -749,9 +830,11 @@ system when it decoded the arguments to a service procedure using
 This routine returns 1 if the results were successfully freed,
 and zero otherwise.
 .P
-.nf
-.BI "svc_getargs(SVCXPRT *" xprt ", xdrproc_t " inproc ", char *" in );
-.fi
+.SY svc_getargs(
+.BI SVCXPRT\~* xprt ,
+.BI xdrproc_t\~ inproc ,
+.BI char\~* in );
+.YS
 .IP
 A macro that decodes the arguments of an RPC request
 associated with the RPC service transport handle,
@@ -763,17 +846,17 @@ is the address where the arguments will be placed;
 is the XDR routine used to decode the arguments.
 This routine returns one if decoding succeeds, and zero otherwise.
 .P
-.nf
-.BI "struct sockaddr_in *svc_getcaller(SVCXPRT *" xprt );
-.fi
+.SY struct\~sockaddr_in\~*svc_getcaller(
+.BI SVCXPRT\~* xprt );
+.YS
 .IP
 The approved way of getting the network address of the caller
 of a procedure associated with the RPC service transport handle,
 .IR xprt .
 .P
-.nf
-.BI "void svc_getreqset(fd_set *" rdfds );
-.fi
+.SY void\~svc_getreqset(
+.BI fd_set\~* rdfds );
+.YS
 .IP
 This routine is of interest only if a service implementor does not call
 .BR svc_run (),
@@ -788,9 +871,9 @@ The routine returns when all sockets associated with the value of
 .I rdfds
 have been serviced.
 .P
-.nf
-.BI "void svc_getreq(int " rdfds );
-.fi
+.SY void\~svc_getreq(
+.BI int\~ rdfds );
+.YS
 .IP
 Similar to
 .BR svc_getreqset (),
@@ -798,12 +881,13 @@ but limited to 32 file descriptors.
 This interface is obsoleted by
 .BR svc_getreqset ().
 .P
-.nf
-.BI "bool_t svc_register(SVCXPRT *" xprt ", unsigned long " prognum ,
-.BI "                    unsigned long " versnum ,
-.BI "                    typeof(void (struct svc_req *, SVCXPRT *)) *" dispatch ,
-.BI "                    unsigned long " protocol );
-.fi
+.SY bool_t\~svc_register(
+.BI SVCXPRT\~* xprt ,
+.BI unsigned\~long\~ prognum ,
+.BI unsigned\~long\~ versnum ,
+.BI typeof(void\~(struct\~svc_req\~*,\~SVCXPRT\~*))\~* dispatch ,
+.BI unsigned\~long\~ protocol );
+.YS
 .IP
 Associates
 .I prognum
@@ -835,18 +919,19 @@ The procedure
 has the following form:
 .IP
 .in +4n
-.EX
-dispatch(struct svc_req *request, SVCXPRT *xprt);
-.EE
+.SY dispatch(
+.BI struct\~svc_req\~* request,
+.BI SVCXPRT\~* xprt );
+.YS
 .in
 .IP
 The
 .BR svc_register ()
 routine returns one if it succeeds, and zero otherwise.
 .P
-.nf
-.B "void svc_run(void);"
-.fi
+.SY void\~svc_run(
+.B void);
+.YS
 .IP
 This routine never returns.
 It waits for RPC requests to arrive, and calls the appropriate service
@@ -857,10 +942,11 @@ This procedure is usually waiting for a
 .BR select (2)
 system call to return.
 .P
-.nf
-.BI "bool_t svc_sendreply(SVCXPRT *" xprt ", xdrproc_t " outproc \
-", char *" out );
-.fi
+.SY bool_t\~svc_sendreply(
+.BI SVCXPRT\~* xprt ,
+.BI xdrproc_t\~ outproc ,
+.BI char\~* out );
+.YS
 .IP
 Called by an RPC service's dispatch routine to send the results of a
 remote procedure call.
@@ -874,9 +960,10 @@ and
 is the address of the results.
 This routine returns one if it succeeds, zero otherwise.
 .P
-.nf
-.BI "void svc_unregister(unsigned long " prognum ", unsigned long " versnum );
-.fi
+.SY void\~svc_unregister(
+.BI unsigned\~long\~ prognum ,
+.BI unsigned\~long\~ versnum );
+.YS
 .IP
 Remove all mapping of the double
 .RI [ prognum , versnum ]
@@ -884,67 +971,70 @@ to dispatch routines, and of the triple
 .RI [ prognum , versnum , * ]
 to port number.
 .P
-.nf
-.BI "void svcerr_auth(SVCXPRT *" xprt ", enum auth_stat " why );
-.fi
+.SY void\~svcerr_auth(
+.BI SVCXPRT\~* xprt ,
+.BI enum\~auth_stat\~ why );
+.YS
 .IP
 Called by a service dispatch routine that refuses to perform
 a remote procedure call due to an authentication error.
 .P
-.nf
-.BI "void svcerr_decode(SVCXPRT *" xprt );
-.fi
+.SY void\~svcerr_decode(
+.BI SVCXPRT\~* xprt );
+.YS
 .IP
 Called by a service dispatch routine that cannot successfully
 decode its parameters.
 See also
 .BR svc_getargs ().
 .P
-.nf
-.BI "void svcerr_noproc(SVCXPRT *" xprt );
-.fi
+.SY void\~svcerr_noproc(
+.BI SVCXPRT\~* xprt );
+.YS
 .IP
 Called by a service dispatch routine that does not implement
 the procedure number that the caller requests.
 .P
-.nf
-.BI "void svcerr_noprog(SVCXPRT *" xprt );
-.fi
+.SY void\~svcerr_noprog(
+.BI SVCXPRT\~* xprt );
+.YS
 .IP
 Called when the desired program is not registered with the RPC package.
 Service implementors usually do not need this routine.
 .P
-.nf
-.BI "void svcerr_progvers(SVCXPRT *" xprt ", unsigned long " low_vers ,
-.BI "                     unsigned long " high_vers );
-.fi
+.SY void\~svcerr_progvers(
+.BI SVCXPRT\~* xprt ,
+.BI unsigned\~long\~ low_vers ,
+.BI unsigned\~long\~ high_vers );
+.YS
 .IP
 Called when the desired version of a program is not registered
 with the RPC package.
 Service implementors usually do not need this routine.
 .P
-.nf
-.BI "void svcerr_systemerr(SVCXPRT *" xprt );
-.fi
+.SY void\~svcerr_systemerr(
+.BI SVCXPRT\~* xprt );
+.YS
 .IP
 Called by a service dispatch routine when it detects a system
 error not covered by any particular protocol.
 For example, if a service can no longer allocate storage,
 it may call this routine.
 .P
-.nf
-.BI "void svcerr_weakauth(SVCXPRT *" xprt );
-.fi
+.SY void\~svcerr_weakauth(
+.BI SVCXPRT\~* xprt );
+.YS
 .IP
 Called by a service dispatch routine that refuses to perform
 a remote procedure call due to insufficient authentication parameters.
 The routine calls
 .BR "svcerr_auth(xprt, AUTH_TOOWEAK)" .
 .P
-.nf
-.BI "SVCXPRT *svcfd_create(int " fd ", unsigned int " sendsize ,
-.BI "                      unsigned int " recvsize );
-.fi
+.SY SVCXPRT\~*svcfd_create(
+.BI int\~ fd ,
+.BI unsigned\~int\~ sendsize ,
+.BI unsigned\~int\~ recvsize );
+.YS
 .IP
 Create a service on top of any open file descriptor.
 Typically, this file descriptor is a connected socket for a stream protocol such
@@ -955,9 +1045,9 @@ and
 indicate sizes for the send and receive buffers.
 If they are zero, a reasonable default is chosen.
 .P
-.nf
-.B SVCXPRT *svcraw_create(void);
-.fi
+.SY SVCXPRT\~*svcraw_create(
+.B void);
+.YS
 .IP
 This routine creates a toy RPC
 service transport, to which it returns a pointer.
@@ -970,10 +1060,11 @@ This routine allows simulation of RPC and acquisition of RPC overheads
 without any kernel interference.
 This routine returns NULL if it fails.
 .P
-.nf
-.BI "SVCXPRT *svctcp_create(int " sock ", unsigned int " send_buf_size ,
-.BI "                       unsigned int " recv_buf_size );
-.fi
+.SY SVCXPRT\~*svctcp_create(
+.BI int\~ sock ,
+.BI unsigned\~int\~ send_buf_size ,
+.BI unsigned\~int\~ recv_buf_size );
+.YS
 .IP
 This routine creates a TCP/IP-based RPC
 service transport, to which it returns a pointer.
@@ -996,10 +1087,11 @@ users may specify the size of buffers;
 values of zero
 choose suitable defaults.
 .P
-.nf
-.BI "SVCXPRT *svcudp_bufcreate(int " sock ", unsigned int " sendsize ,
-.BI "                          unsigned int " recosize );
-.fi
+.SY SVCXPRT\~*svcudp_bufcreate(
+.BI int\~ sock ,
+.BI unsigned\~int\~ sendsize ,
+.BI unsigned\~int\~ recosize );
+.YS
 .IP
 This routine creates a UDP/IP-based RPC
 service transport, to which it returns a pointer.
@@ -1020,59 +1112,65 @@ This routine returns NULL if it fails.
 This allows the user to specify the maximum packet size for sending and
 receiving UDP-based RPC messages.
 .P
-.nf
-.BI "SVCXPRT *svcudp_create(int " sock );
-.fi
+.SY SVCXPRT\~*svcudp_create(
+.BI int\~ sock );
+.YS
 .IP
 This call is equivalent to
 .I svcudp_bufcreate(sock,SZ,SZ)
 for some default size
 .IR SZ .
 .P
-.nf
-.BI "bool_t xdr_accepted_reply(XDR *" xdrs ", struct accepted_reply *" ar );
-.fi
+.SY bool_t\~xdr_accepted_reply(
+.BI XDR\~* xdrs ,
+.BI struct\~accepted_reply\~* ar );
+.YS
 .IP
 Used for encoding RPC reply messages.
 This routine is useful for users who wish to generate
 RPC-style messages without using the RPC package.
 .P
-.nf
-.BI "bool_t xdr_authunix_parms(XDR *" xdrs ", struct authunix_parms *" aupp );
-.fi
+.SY bool_t\~xdr_authunix_parms(
+.BI XDR\~* xdrs ,
+.BI struct\~authunix_parms\~* aupp );
+.YS
 .IP
 Used for describing UNIX credentials.
 This routine is useful for users
 who wish to generate these credentials without using the RPC
 authentication package.
 .P
-.nf
-.BI "void xdr_callhdr(XDR *" xdrs ", struct rpc_msg *" chdr );
-.fi
+.SY void\~xdr_callhdr(
+.BI XDR\~* xdrs ,
+.BI struct\~rpc_msg\~* chdr );
+.YS
 .IP
 Used for describing RPC call header messages.
 This routine is useful for users who wish to generate
 RPC-style messages without using the RPC package.
 .P
-.nf
-.BI "bool_t xdr_callmsg(XDR *" xdrs ", struct rpc_msg *" cmsg );
-.fi
+.SY bool_t\~xdr_callmsg(
+.BI XDR\~* xdrs ,
+.BI struct\~rpc_msg\~* cmsg );
+.YS
 .IP
 Used for describing RPC call messages.
 This routine is useful for users who wish to generate RPC-style
 messages without using the RPC package.
 .P
-.nf
-.BI "bool_t xdr_opaque_auth(XDR *" xdrs ", struct opaque_auth *" ap );
-.fi
+.SY bool_t\~xdr_opaque_auth(
+.BI XDR\~* xdrs ,
+.BI struct\~opaque_auth\~* ap );
+.YS
 .IP
 Used for describing RPC authentication information messages.
 This routine is useful for users who wish to generate
 RPC-style messages without using the RPC package.
 .P
-.nf
-.BI "bool_t xdr_pmap(XDR *" xdrs ", struct pmap *" regs );
-.fi
+.SY bool_t\~xdr_pmap(
+.BI XDR\~* xdrs ,
+.BI struct\~pmap\~* regs );
+.YS
 .IP
 Used for describing parameters to various
 .B portmap
@@ -1082,9 +1180,10 @@ these parameters without using the
 .B pmap
 interface.
 .P
-.nf
-.BI "bool_t xdr_pmaplist(XDR *" xdrs ", struct pmaplist **" rp );
-.fi
+.SY bool_t\~xdr_pmaplist(
+.BI XDR\~* xdrs ,
+.BI struct\~pmaplist\~** rp );
+.YS
 .IP
 Used for describing a list of port mappings, externally.
 This routine is useful for users who wish to generate
@@ -1092,25 +1191,27 @@ these parameters without using the
 .B pmap
 interface.
 .P
-.nf
-.BI "bool_t xdr_rejected_reply(XDR *" xdrs ", struct rejected_reply *" rr );
-.fi
+.SY bool_t\~xdr_rejected_reply(
+.BI XDR\~* xdrs ,
+.BI struct\~rejected_reply\~* rr );
+.YS
 .IP
 Used for describing RPC reply messages.
 This routine is useful for users who wish to generate
 RPC-style messages without using the RPC package.
 .P
-.nf
-.BI "bool_t xdr_replymsg(XDR *" xdrs ", struct rpc_msg *" rmsg );
-.fi
+.SY bool_t\~xdr_replymsg(
+.BI XDR\~* xdrs ,
+.BI struct\~rpc_msg\~* rmsg );
+.YS
 .IP
 Used for describing RPC reply messages.
 This routine is useful for users who wish to generate
 RPC style messages without using the RPC package.
 .P
-.nf
-.BI "void xprt_register(SVCXPRT *" xprt );
-.fi
+.SY void\~xprt_register(
+.BI SVCXPRT\~* xprt );
+.YS
 .IP
 After RPC service transport handles are created,
 they should register themselves with the RPC service package.
@@ -1118,9 +1219,9 @@ This routine modifies the global variable
 .IR svc_fds .
 Service implementors usually do not need this routine.
 .P
-.nf
-.BI "void xprt_unregister(SVCXPRT *" xprt );
-.fi
+.SY void\~xprt_unregister(
+.BI SVCXPRT\~* xprt );
+.YS
 .IP
 Before an RPC service transport handle is destroyed,
 it should unregister itself with the RPC service package.

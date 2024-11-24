@@ -13,10 +13,14 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "int pthread_mutexattr_init(pthread_mutexattr_t *" attr ");"
-.BI "int pthread_mutexattr_destroy(pthread_mutexattr_t *" attr ");"
 .fi
+.P
+.SY int\~pthread_mutexattr_init(
+.BI pthread_mutexattr_t\~* attr );
+.YS
+.SY int\~pthread_mutexattr_destroy(
+.BI pthread_mutexattr_t\~* attr );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_mutexattr_init ()

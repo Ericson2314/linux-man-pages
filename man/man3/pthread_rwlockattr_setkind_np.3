@@ -13,14 +13,23 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "int pthread_rwlockattr_setkind_np(pthread_rwlockattr_t *" attr ,
-.BI "                       int " pref );
-.B int pthread_rwlockattr_getkind_np(
-.BI "                       const pthread_rwlockattr_t *restrict " attr ,
-.BI "                       int *restrict " pref );
-.P
 .fi
+.P
+.B int
+.br
+.SY pthread_rwlockattr_setkind_np(
+.BI pthread_rwlockattr_t\~* attr ,
+.br
+.BI int\~ pref );
+.YS .
+.B int
+.br
+.SY pthread_rwlockattr_getkind_np(
+.BI const\~pthread_rwlockattr_t\~*restrict\~ attr ,
+.br
+.BI int\~*restrict\~ pref );
+.YS
+.P
 .RS -4
 Feature Test Macro Requirements for glibc (see
 .BR feature_test_macros (7)):

@@ -14,10 +14,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <wctype.h>
-.P
-.BI "wint_t towlower(wint_t " wc );
-.BI "wint_t towlower_l(wint_t " wc ", locale_t " locale );
 .fi
+.P
+.SY wint_t\~towlower(
+.BI wint_t\~ wc );
+.YS
+.SY wint_t\~towlower_l(
+.BI wint_t\~ wc ,
+.BI locale_t\~ locale );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

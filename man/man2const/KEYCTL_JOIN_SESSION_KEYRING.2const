@@ -17,10 +17,13 @@ Standard C library
 .BR "#include <linux/keyctl.h>" "  /* Definition of " KEY* " constants */"
 .BR "#include <sys/syscall.h>" "   /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.B long syscall(SYS_keyctl, KEYCTL_JOIN_SESSION_KEYRING,
-.BI "             char *_Nullable " desc );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_keyctl,
+.B KEYCTL_JOIN_SESSION_KEYRING,
+.BI char\~*_Nullable\~ desc );
+.YS
 .SH DESCRIPTION
 Replace the session keyring this process subscribes to with
 a new session keyring.

@@ -13,11 +13,17 @@ Math library
 .SH SYNOPSIS
 .nf
 .B #include <complex.h>
-.P
-.BI "double carg(double complex " z ");"
-.BI "float cargf(float complex " z ");"
-.BI "long double cargl(long double complex " z ");"
 .fi
+.P
+.SY double\~carg(
+.BI double\~complex\~ z );
+.YS
+.SY float\~cargf(
+.BI float\~complex\~ z );
+.YS
+.SY long\~double\~cargl(
+.BI long\~double\~complex\~ z );
+.YS
 .SH DESCRIPTION
 These functions calculate the complex argument (also called phase angle) of
 .IR z ,

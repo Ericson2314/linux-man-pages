@@ -13,9 +13,11 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/fsuid.h>
-.P
-.BI "[[deprecated]] int setfsgid(gid_t " fsgid );
 .fi
+.P
+.SY [[deprecated]]\~int\~setfsgid(
+.BI gid_t\~ fsgid );
+.YS
 .SH DESCRIPTION
 On Linux, a process has both a filesystem group ID and an effective group ID.
 The (Linux-specific) filesystem group ID is used

@@ -11,10 +11,16 @@ perfmonctl \- interface to IA-64 performance monitoring unit
 .nf
 .B #include <syscall.h>
 .B #include <perfmon.h>
-.P
-.BR long\~perfmonctl( int\~narg;
-.BI "                int " fd ", int " cmd ", void " arg [ narg "], int " narg );
 .fi
+.P
+.SY long\~perfmonctl(
+int\~narg;
+.br
+.BI int\~ fd ,
+.BI int\~ cmd ,
+.BI void\~ arg [ narg ],
+.BI int\~ narg );
+.YS
 .P
 .IR Note :
 There is no glibc wrapper for this system call;

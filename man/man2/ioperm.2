@@ -11,9 +11,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/io.h>
-.P
-.BI "int ioperm(unsigned long " from ", unsigned long " num ", int " turn_on );
 .fi
+.P
+.SY int\~ioperm(
+.BI unsigned\~long\~ from ,
+.BI unsigned\~long\~ num ,
+.BI int\~ turn_on );
+.YS
 .SH DESCRIPTION
 .BR ioperm ()
 sets the calling thread's access permission for

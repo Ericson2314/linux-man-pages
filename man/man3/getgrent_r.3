@@ -13,16 +13,29 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <grp.h>
-.P
-.BR int\~getgrent_r( size_t\~size;
-.BI "               struct group *restrict " gbuf ,
-.BI "               char " buf "[restrict " size "], size_t " size ,
-.BI "               struct group **restrict " gbufp );
-.BR int\~fgetgrent_r( size_t\~size;
-.BI "               FILE *restrict " stream ", struct group *restrict " gbuf ,
-.BI "               char " buf "[restrict " size "], size_t " size ,
-.BI "               struct group **restrict " gbufp );
 .fi
+.P
+.SY int\~getgrent_r(
+size_t\~size;
+.br
+.BI struct\~group\~*restrict\~ gbuf ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.BI struct\~group\~**restrict\~ gbufp );
+.YS .
+.SY int\~fgetgrent_r(
+size_t\~size;
+.br
+.BI FILE\~*restrict\~ stream ,
+.br
+.BI struct\~group\~*restrict\~ gbuf ,
+.br
+.BI char\~ buf [restrict\~ size ],
+.BI size_t\~ size ,
+.br
+.BI struct\~group\~**restrict\~ gbufp );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

@@ -14,11 +14,17 @@ Standard C library
 .nf
 .B #include <sys/types.h>
 .B #include <pwd.h>
-.P
-.B struct passwd *getpwent(void);
-.B void setpwent(void);
-.B void endpwent(void);
 .fi
+.P
+.SY struct\~passwd\~*getpwent(
+.B void);
+.YS
+.SY void\~setpwent(
+.B void);
+.YS
+.SY void\~endpwent(
+.B void);
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

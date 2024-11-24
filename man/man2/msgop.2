@@ -12,16 +12,28 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/msg.h>
-.P
-.BR ssize_t\~msgrcv( size_t\~msgsz;
-.BI "               int " msqid ", void " msgp [ msgsz "], size_t " msgsz \
-", long " msgtyp ,
-.BI "               int " msgflg );
-.P
-.BR int\~msgsnd( size_t\~msgsz;
-.BI "               int " msqid ", const void " msgp [ msgsz "], size_t " msgsz ,
-.BI "               int " msgflg );
 .fi
+.P
+.SY int\~msgsnd(
+size_t\~msgsz;
+.br
+.BI int\~ msqid ,
+.BI const\~void\~ msgp [ msgsz ],
+.BI size_t\~ msgsz ,
+.br
+.BI int\~ msgflg );
+.YS .
+.P
+.SY ssize_t\~msgrcv(
+size_t\~msgsz;
+.br
+.BI int\~ msqid ,
+.BI void\~ msgp [ msgsz ],
+.BI size_t\~ msgsz ,
+.br
+.BI long\~ msgtyp ,
+.BI int\~ msgflg );
+.YS
 .SH DESCRIPTION
 The
 .BR msgsnd ()

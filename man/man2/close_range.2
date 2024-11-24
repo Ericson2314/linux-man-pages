@@ -13,14 +13,16 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .BR "#define _GNU_SOURCE" "         /* See feature_test_macros(7) */"
-.B #include <unistd.h>
-.P
 .BR "#include <linux/close_range.h>" " /* Definition of " CLOSE_RANGE_*
 .BR "" "                                  constants */"
-.P
-.BI "int close_range(unsigned int " first ", unsigned int " last \
-", int " flags );
+.B #include <unistd.h>
 .fi
+.P
+.SY int\~close_range(
+.BI unsigned\~int\~ first ,
+.BI unsigned\~int\~ last ,
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 The
 .BR close_range ()

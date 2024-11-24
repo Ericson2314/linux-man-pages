@@ -15,9 +15,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdlib.h>
-.P
-.BI "int posix_memalign(void **" memptr ", size_t " alignment ", size_t " size );
 .fi
+.P
+.SY int\~posix_memalign(
+.BI void\~** memptr ,
+.BI size_t\~ alignment ,
+.BI size_t\~ size );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

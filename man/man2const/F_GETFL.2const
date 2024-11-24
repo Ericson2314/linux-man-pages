@@ -14,10 +14,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <fcntl.h>
-.P
-.BI "int fcntl(int " fd ", F_GETFL);"
-.BI "int fcntl(int " fd ", F_SETFL, int " arg );
 .fi
+.P
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_GETFL);
+.YS
+.SY int\~fcntl(
+.BI int\~ fd ,
+.B F_SETFL,
+.BI int\~ arg );
+.YS
 .SH DESCRIPTION
 Each open file description has certain associated status flags,
 initialized by

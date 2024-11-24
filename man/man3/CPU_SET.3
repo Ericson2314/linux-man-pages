@@ -18,46 +18,116 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "             /* See feature_test_macros(7) */"
 .B #include <sched.h>
-.P
-.BI "void CPU_ZERO(cpu_set_t *" set );
-.P
-.BI "void CPU_SET(int " cpu ", cpu_set_t *" set );
-.BI "void CPU_CLR(int " cpu ", cpu_set_t *" set );
-.BI "int  CPU_ISSET(int " cpu ", cpu_set_t *" set );
-.P
-.BI "int  CPU_COUNT(cpu_set_t *" set );
-.P
-.BI "void CPU_AND(cpu_set_t *" destset ,
-.BI "             cpu_set_t *" srcset1 ", cpu_set_t *" srcset2 );
-.BI "void CPU_OR(cpu_set_t *" destset ,
-.BI "             cpu_set_t *" srcset1 ", cpu_set_t *" srcset2 );
-.BI "void CPU_XOR(cpu_set_t *" destset ,
-.BI "             cpu_set_t *" srcset1 ", cpu_set_t *" srcset2 );
-.P
-.BI "int  CPU_EQUAL(cpu_set_t *" set1 ", cpu_set_t *" set2 );
-.P
-.BI "cpu_set_t *CPU_ALLOC(int " num_cpus );
-.BI "void CPU_FREE(cpu_set_t *" set );
-.BI "size_t CPU_ALLOC_SIZE(int " num_cpus );
-.P
-.BI "void CPU_ZERO_S(size_t " setsize ", cpu_set_t *" set );
-.P
-.BI "void CPU_SET_S(int " cpu ", size_t " setsize ", cpu_set_t *" set );
-.BI "void CPU_CLR_S(int " cpu ", size_t " setsize ", cpu_set_t *" set );
-.BI "int  CPU_ISSET_S(int " cpu ", size_t " setsize ", cpu_set_t *" set );
-.P
-.BI "int  CPU_COUNT_S(size_t " setsize ", cpu_set_t *" set );
-.P
-.BI "void CPU_AND_S(size_t " setsize ", cpu_set_t *" destset ,
-.BI "             cpu_set_t *" srcset1 ", cpu_set_t *" srcset2 );
-.BI "void CPU_OR_S(size_t " setsize ", cpu_set_t *" destset ,
-.BI "             cpu_set_t *" srcset1 ", cpu_set_t *" srcset2 );
-.BI "void CPU_XOR_S(size_t " setsize ", cpu_set_t *" destset ,
-.BI "             cpu_set_t *" srcset1 ", cpu_set_t *" srcset2 );
-.P
-.BI "int  CPU_EQUAL_S(size_t " setsize ", cpu_set_t *" set1 \
-", cpu_set_t *" set2 );
 .fi
+.P
+.SY void\~CPU_ZERO(
+.BI cpu_set_t\~* set );
+.YS .
+.P
+.SY void\~CPU_SET(
+.BI int\~ cpu ,
+.BI cpu_set_t\~* set );
+.YS .
+.SY void\~CPU_CLR(
+.BI int\~ cpu ,
+.BI cpu_set_t\~* set );
+.YS .
+.SY int\~\~CPU_ISSET(
+.BI int\~ cpu ,
+.BI cpu_set_t\~* set );
+.YS .
+.P
+.SY int\~\~CPU_COUNT(
+.BI cpu_set_t\~* set );
+.YS .
+.P
+.SY void\~CPU_AND(
+.BI cpu_set_t\~* destset ,
+.br
+.BI cpu_set_t\~* srcset1 ,
+.BI cpu_set_t\~* srcset2 );
+.YS .
+.SY void\~CPU_OR(
+.BI cpu_set_t\~* destset ,
+.br
+.BI cpu_set_t\~* srcset1 ,
+.BI cpu_set_t\~* srcset2 );
+.YS .
+.SY void\~CPU_XOR(
+.BI cpu_set_t\~* destset ,
+.br
+.BI cpu_set_t\~* srcset1 ,
+.BI cpu_set_t\~* srcset2 );
+.YS .
+.P
+.SY int\~\~CPU_EQUAL(
+.BI cpu_set_t\~* set1 ,
+.BI cpu_set_t\~* set2 );
+.YS .
+.P
+.SY cpu_set_t\~*CPU_ALLOC(
+.BI int\~ num_cpus );
+.YS .
+.SY void\~CPU_FREE(
+.BI cpu_set_t\~* set );
+.YS .
+.SY size_t\~CPU_ALLOC_SIZE(
+.BI int\~ num_cpus );
+.YS .
+.P
+.SY void\~CPU_ZERO_S(
+.BI size_t\~ setsize ,
+.BI cpu_set_t\~* set );
+.YS .
+.P
+.SY void\~CPU_SET_S(
+.BI int\~ cpu ,
+.BI size_t\~ setsize ,
+.BI cpu_set_t\~* set );
+.YS .
+.SY void\~CPU_CLR_S(
+.BI int\~ cpu ,
+.BI size_t\~ setsize ,
+.BI cpu_set_t\~* set );
+.YS .
+.SY int\~\~CPU_ISSET_S(
+.BI int\~ cpu ,
+.BI size_t\~ setsize ,
+.BI cpu_set_t\~* set );
+.YS .
+.P
+.SY int\~\~CPU_COUNT_S(
+.BI size_t\~ setsize ,
+.BI cpu_set_t\~* set );
+.YS .
+.P
+.SY void\~CPU_AND_S(
+.BI size_t\~ setsize ,
+.BI cpu_set_t\~* destset ,
+.br
+.BI cpu_set_t\~* srcset1 ,
+.BI cpu_set_t\~* srcset2 );
+.YS .
+.SY void\~CPU_OR_S(
+.BI size_t\~ setsize ,
+.BI cpu_set_t\~* destset ,
+.br
+.BI cpu_set_t\~* srcset1 ,
+.BI cpu_set_t\~* srcset2 );
+.YS .
+.SY void\~CPU_XOR_S(
+.BI size_t\~ setsize ,
+.BI cpu_set_t\~* destset ,
+.br
+.BI cpu_set_t\~* srcset1 ,
+.BI cpu_set_t\~* srcset2 );
+.YS .
+.P
+.SY int\~\~CPU_EQUAL_S(
+.BI size_t\~ setsize ,
+.BI cpu_set_t\~* set1 ,
+.BI cpu_set_t\~* set2 );
+.YS
 .SH DESCRIPTION
 The
 .I cpu_set_t

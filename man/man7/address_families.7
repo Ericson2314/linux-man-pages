@@ -11,9 +11,13 @@ address_families \- socket address families (domains)
 .nf
 .BR "#include <sys/types.h>" "          /* See NOTES */"
 .B #include <sys/socket.h>
-.P
-.BI "int socket(int " domain ", int " type ", int " protocol );
 .fi
+.P
+.SY int\~socket(
+.BI int\~ domain ,
+.BI int\~ type ,
+.BI int\~ protocol );
+.YS
 .SH DESCRIPTION
 The
 .I domain

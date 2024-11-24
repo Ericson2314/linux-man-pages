@@ -14,15 +14,25 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/resource.h>
-.P
-.BI "int getrlimit(int " resource ", struct rlimit *" rlim );
-.BI "int setrlimit(int " resource ", const struct rlimit *" rlim );
-.P
-.BI "int prlimit(pid_t "  pid ", int " resource ,
-.BI "            const struct rlimit *_Nullable " new_limit ,
-.BI "            struct rlimit *_Nullable " old_limit );
-.P
 .fi
+.P
+.SY int\~getrlimit(
+.BI int\~ resource ,
+.BI struct\~rlimit\~* rlim );
+.YS .
+.SY int\~setrlimit(
+.BI int\~ resource ,
+.BI const\~struct\~rlimit\~* rlim );
+.YS .
+.P
+.SY int\~prlimit(
+.BI pid_t\~  pid ,
+.BI int\~ resource ,
+.br
+.BI const\~struct\~rlimit\~*_Nullable\~ new_limit ,
+.BI struct\~rlimit\~*_Nullable\~ old_limit );
+.YS
+.P
 .EX
 .B struct rlimit {
 .BR "    rlim_t  rlim_cur;" "  /* Soft limit */"

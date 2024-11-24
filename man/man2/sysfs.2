@@ -7,11 +7,18 @@
 .SH NAME
 sysfs \- get filesystem type information
 .SH SYNOPSIS
-.nf
-.BI "[[deprecated]] int sysfs(int " option ", const char *" fsname );
-.BI "[[deprecated]] int sysfs(int " option ", unsigned int " fs_index ", char *" buf );
-.BI "[[deprecated]] int sysfs(int " option );
-.fi
+.SY [[deprecated]]\~int\~sysfs(
+.BI int\~ option ,
+.BI const\~char\~* fsname );
+.YS
+.SY [[deprecated]]\~int\~sysfs(
+.BI int\~ option ,
+.BI unsigned\~int\~ fs_index ,
+.BI char\~* buf );
+.YS
+.SY [[deprecated]]\~int\~sysfs(
+.BI int\~ option );
+.YS
 .SH DESCRIPTION
 .BR "Note" :
 if you are looking for information about the

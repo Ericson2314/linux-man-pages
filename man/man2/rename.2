@@ -14,18 +14,33 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <stdio.h>
+.fi
 .P
-.BI "int rename(const char *" oldpath ", const char *" newpath );
+.SY int\~rename(
+.BI const\~char\~* oldpath ,
+.BI const\~char\~* newpath );
+.YS
 .P
+.nf
 .BR "#include <fcntl.h>           " "/* Definition of " AT_* " constants */"
 .B #include <stdio.h>
-.P
-.BI "int renameat(int " olddirfd ", const char *" oldpath ,
-.BI "             int " newdirfd ", const char *" newpath );
-.BI "int renameat2(int " olddirfd ", const char *" oldpath ,
-.BI "             int " newdirfd ", const char *" newpath \
-", unsigned int " flags );
 .fi
+.P
+.SY int\~renameat(
+.BI int\~ olddirfd ,
+.BI const\~char\~* oldpath ,
+.br
+.BI int\~ newdirfd ,
+.BI const\~char\~* newpath );
+.YS .
+.SY int\~renameat2(
+.BI int\~ olddirfd ,
+.BI const\~char\~* oldpath ,
+.br
+.BI int\~ newdirfd ,
+.BI const\~char\~* newpath ,
+.BI unsigned\~int\~ flags );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

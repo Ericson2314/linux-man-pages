@@ -15,9 +15,12 @@ Standard C library
 .nf
 .BR "#include <linux/prctl.h>" "  /* Definition of " PR_* " constants */"
 .B #include <sys/prctl.h>
-.P
-.BI "int prctl(PR_GET_TID_ADDRESS, int **" addrp );
 .fi
+.P
+.SY int\~prctl(
+.B PR_GET_TID_ADDRESS,
+.BI int\~** addrp );
+.YS
 .SH DESCRIPTION
 Return the
 .I clear_child_tid

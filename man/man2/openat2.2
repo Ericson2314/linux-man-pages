@@ -16,10 +16,15 @@ Standard C library
 .BR "#include <linux/openat2.h>" "  /* Definition of " RESOLVE_* " constants */"
 .BR "#include <sys/syscall.h>" "    /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_openat2, int " dirfd ", const char *" path ,
-.BI "             struct open_how *" how ", size_t " size );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_openat2,
+.BI int\~ dirfd ,
+.BI const\~char\~* path ,
+.BI struct\~open_how\~* how ,
+.BI size_t\~ size );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

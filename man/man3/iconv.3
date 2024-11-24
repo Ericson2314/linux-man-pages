@@ -13,11 +13,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <iconv.h>
-.P
-.BI "size_t iconv(iconv_t " cd ,
-.BI "             char **restrict " inbuf ", size_t *restrict " inbytesleft ,
-.BI "             char **restrict " outbuf ", size_t *restrict " outbytesleft );
 .fi
+.P
+.SY size_t\~iconv(
+.BI iconv_t\~ cd ,
+.br
+.BI char\~**restrict\~ inbuf ,
+.BI size_t\~*restrict\~ inbytesleft ,
+.br
+.BI char\~**restrict\~ outbuf ,
+.BI size_t\~*restrict\~ outbytesleft );
+.YS
 .SH DESCRIPTION
 The
 .BR iconv ()

@@ -13,9 +13,12 @@ Standard C library
 .nf
 .BR "#define _GNU_SOURCE" "  /* See feature_test_macros(7) */"
 .B #include <string.h>
-.P
-.BI "char *strchrnul(const char *" s ", int " c );
 .fi
+.P
+.SY char\~*strchrnul(
+.BI const\~char\~* s ,
+.BI int\~ c );
+.YS
 .SH DESCRIPTION
 The
 .BR strchrnul ()

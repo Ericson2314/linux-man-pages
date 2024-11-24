@@ -13,9 +13,12 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/eventfd.h>
-.P
-.BI "int eventfd(unsigned int " initval ", int " flags );
 .fi
+.P
+.SY int\~eventfd(
+.BI unsigned\~int\~ initval ,
+.BI int\~ flags );
+.YS
 .SH DESCRIPTION
 .BR eventfd ()
 creates an "eventfd object" that can be used as

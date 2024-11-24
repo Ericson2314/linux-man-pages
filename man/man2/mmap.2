@@ -14,14 +14,24 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/mman.h>
-.P
-.BR void\~*mmap( size_t\~length;
-.BI "           void " addr [ length "], size_t " length \
-", int " prot ", int " flags ,
-.BI "           int " fd ", off_t " offset );
-.BR int\~munmap( size_t\~length;
-.BI "           void " addr [ length "], size_t " length );
 .fi
+.P
+.SY void\~*mmap(
+size_t\~length;
+.br
+.BI void\~ addr [ length ],
+.BI size_t\~ length ,
+.BI int\~ prot ,
+.BI int\~ flags ,
+.BI int\~ fd ,
+.BI off_t\~ offset );
+.YS .
+.SY int\~munmap(
+size_t\~length;
+.br
+.BI void\~ addr [ length ],
+.BI size_t\~ length );
+.YS
 .P
 See VERSIONS for information on feature test macro requirements.
 .SH DESCRIPTION

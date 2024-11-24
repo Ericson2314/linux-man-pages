@@ -14,11 +14,15 @@ Standard C library
 .BR "#include <asm/sthyi.h>" "        /* Definition of " STHYI_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "int syscall(SYS_s390_sthyi, unsigned long " function_code ,
-.BI "            void *" resp_buffer ", uint64_t *" return_code ,
-.BI "            unsigned long " flags );
 .fi
+.P
+.SY int\~syscall(
+.B SYS_s390_sthyi,
+.BI unsigned\~long\~ function_code ,
+.BI void\~* resp_buffer ,
+.BI uint64_t\~* return_code ,
+.BI unsigned\~long\~ flags );
+.YS
 .P
 .IR Note :
 glibc provides no wrapper for

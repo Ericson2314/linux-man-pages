@@ -12,9 +12,11 @@ POSIX threads library
 .SH SYNOPSIS
 .nf
 .B #include <pthread.h>
-.P
-.BI "[[noreturn]] void pthread_exit(void *" retval );
 .fi
+.P
+.SY [[noreturn]]\~void\~pthread_exit(
+.BI void\~* retval );
+.YS
 .SH DESCRIPTION
 The
 .BR pthread_exit ()

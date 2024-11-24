@@ -12,9 +12,11 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/times.h>
-.P
-.BI "clock_t times(struct tms *" buf );
 .fi
+.P
+.SY clock_t\~times(
+.BI struct\~tms\~* buf );
+.YS
 .SH DESCRIPTION
 .BR times ()
 stores the current process times in the

@@ -13,14 +13,23 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/timerfd.h>
-.P
-.BI "int timerfd_create(int " clockid ", int " flags );
-.P
-.BI "int timerfd_settime(int " fd ", int " flags ,
-.BI "                    const struct itimerspec *" new_value ,
-.BI "                    struct itimerspec *_Nullable " old_value );
-.BI "int timerfd_gettime(int " fd ", struct itimerspec *" curr_value );
 .fi
+.P
+.SY int\~timerfd_create(
+.BI int\~ clockid ,
+.BI int\~ flags );
+.YS
+.P
+.SY int\~timerfd_settime(
+.BI int\~ fd ,
+.BI int\~ flags ,
+.BI const\~struct\~itimerspec\~* new_value ,
+.BI struct\~itimerspec\~*_Nullable\~ old_value );
+.YS
+.SY int\~timerfd_gettime(
+.BI int\~ fd ,
+.BI struct\~itimerspec\~* curr_value );
+.YS
 .SH DESCRIPTION
 These system calls create and operate on a timer
 that delivers timer expiration notifications via a file descriptor.

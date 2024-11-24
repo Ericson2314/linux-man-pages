@@ -15,11 +15,14 @@ Before glibc 2.17,
 Real-time library
 .RI ( librt ,\~ \-lrt )
 .SH SYNOPSIS
-.B #include <time.h>
 .nf
-.P
-.BI "int clock_getcpuclockid(pid_t " pid ", clockid_t *" clockid );
+.B #include <time.h>
 .fi
+.P
+.SY int\~clock_getcpuclockid(
+.BI pid_t\~ pid ,
+.BI clockid_t\~* clockid );
+.YS
 .P
 .ad l
 .RS -4

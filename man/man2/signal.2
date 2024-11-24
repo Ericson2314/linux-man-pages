@@ -14,10 +14,13 @@ Standard C library
 .nf
 .B #include <signal.h>
 .P
-.B "typedef typeof(void (int))  *sighandler_t;"
-.P
-.BI "sighandler_t signal(int " signum ", sighandler_t " handler );
+.B typedef\~typeof(void\~(int))\~ *sighandler_t;
 .fi
+.P
+.SY sighandler_t\~signal(
+.BI int\~ signum ,
+.BI sighandler_t\~ handler );
+.YS
 .SH DESCRIPTION
 .BR WARNING :
 the behavior of

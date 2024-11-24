@@ -12,11 +12,15 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/fanotify.h>
-.P
-.BI "int fanotify_mark(int " fanotify_fd ", unsigned int " flags ,
-.BI "                  uint64_t " mask ", int " dirfd ,
-.BI "                  const char *_Nullable " path );
 .fi
+.P
+.SY int\~fanotify_mark(
+.BI int\~ fanotify_fd ,
+.BI unsigned\~int\~ flags ,
+.BI uint64_t\~ mask ,
+.BI int\~ dirfd ,
+.BI const\~char\~*_Nullable\~ path );
+.YS
 .SH DESCRIPTION
 For an overview of the fanotify API, see
 .BR fanotify (7).

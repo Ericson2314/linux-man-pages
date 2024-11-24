@@ -16,15 +16,27 @@ Standard C library
 .BR "#include <linux/kexec.h>" "      /* Definition of " KEXEC_* " constants */"
 .BR "#include <sys/syscall.h>" "      /* Definition of " SYS_* " constants */"
 .B #include <unistd.h>
-.P
-.BI "long syscall(SYS_kexec_load, unsigned long " entry ,
-.BI "             unsigned long " nr_segments ,
-.BI "             struct kexec_segment " segments [ nr_segments ],
-.BI "             unsigned long " flags );
-.BI "long syscall(SYS_kexec_file_load, int " kernel_fd ", int " initrd_fd ,
-.BI "             unsigned long " cmdline_len ", const char " cmdline [ cmdline_len ],
-.BI "             unsigned long " flags );
 .fi
+.P
+.SY long\~syscall(
+.B SYS_kexec_load,
+.BI unsigned\~long\~ entry ,
+.br
+.BI unsigned\~long\~ nr_segments ,
+.BI struct\~kexec_segment\~ segments [ nr_segments ],
+.br
+.BI unsigned\~long\~ flags );
+.YS
+.SY long\~syscall(
+.B SYS_kexec_file_load,
+.BI int\~ kernel_fd ,
+.BI int\~ initrd_fd ,
+.br
+.BI unsigned\~long\~ cmdline_len ,
+.BI const\~char\~ cmdline [ cmdline_len ],
+.br
+.BI unsigned\~long\~ flags );
+.YS
 .P
 .IR Note :
 glibc provides no wrappers for these system calls,

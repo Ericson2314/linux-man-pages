@@ -20,10 +20,13 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <sys/socket.h>
-.P
-.BI "int bind(int " sockfd ", const struct sockaddr *" addr ,
-.BI "         socklen_t " addrlen );
 .fi
+.P
+.SY int\~bind(
+.BI int\~ sockfd ,
+.BI const\~struct\~sockaddr\~* addr ,
+.BI socklen_t\~ addrlen );
+.YS
 .SH DESCRIPTION
 When a socket is created with
 .BR socket (2),

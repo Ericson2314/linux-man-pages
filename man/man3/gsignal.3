@@ -13,13 +13,18 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <signal.h>
-.P
-.B "typedef typeof(void (int))  *sighandler_t;"
-.P
-.BI "[[deprecated]] int gsignal(int " signum );
-.P
-.BI "[[deprecated]] sighandler_t ssignal(int " signum ", sighandler_t " action );
 .fi
+.P
+.B typedef\~typeof(void\~(int))\~\~*sighandler_t;
+.P
+.SY [[deprecated]]\~int\~gsignal(
+.BI int\~ signum );
+.YS
+.P
+.SY [[deprecated]]\~sighandler_t\~ssignal(
+.BI int\~ signum ,
+.BI sighandler_t\~ action );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see

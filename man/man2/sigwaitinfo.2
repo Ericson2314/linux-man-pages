@@ -13,13 +13,17 @@ Standard C library
 .SH SYNOPSIS
 .nf
 .B #include <signal.h>
-.P
-.BI "int sigwaitinfo(const sigset_t *restrict " set ,
-.BI "                siginfo_t *_Nullable restrict " info );
-.BI "int sigtimedwait(const sigset_t *restrict " set ,
-.BI "                siginfo_t *_Nullable restrict " info ,
-.BI "                const struct timespec *restrict " timeout );
 .fi
+.P
+.SY int\~sigwaitinfo(
+.BI const\~sigset_t\~*restrict\~ set ,
+.BI siginfo_t\~*_Nullable\~restrict\~ info );
+.YS .
+.SY int\~sigtimedwait(
+.BI const\~sigset_t\~*restrict\~ set ,
+.BI siginfo_t\~*_Nullable\~restrict\~ info ,
+.BI const\~struct\~timespec\~*restrict\~ timeout );
+.YS
 .P
 .RS -4
 Feature Test Macro Requirements for glibc (see
