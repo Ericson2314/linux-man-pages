@@ -6,5 +6,6 @@ STYLE: referenced manual not found: Xr
 UNSUPP: ignoring macro in table:
 WARNING: empty block: UR
 WARNING: missing date, using "": TH
+WARNING: skipping paragraph macro: PP empty
 WARNING: undefined escape, printing literally: \\\\
 WARNING: cross reference to self: Xr
