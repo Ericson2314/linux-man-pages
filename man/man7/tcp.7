@@ -1190,7 +1190,11 @@ portable.
 .\" Precisely: since Linux 2.3.18
 Set the number of SYN retransmits that TCP should send before
 aborting the attempt to connect.
-It cannot exceed 255.
+The value must be between 1 and 127;
+otherwise,
+.BR setsockopt (2)
+fails with the error
+.BR EINVAL .
 This option should not be used in code intended to be portable.
 .TP
 .BR TCP_SAVE_SYN " (since Linux 4.3)"
