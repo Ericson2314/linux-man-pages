@@ -465,9 +465,11 @@ See NOTES.
 .TP
 .B EINVAL
 .I new_value
-is not properly initialized (one of the
-.I tv_nsec
-falls outside the range zero to 999,999,999).
+is not properly initialized
+.RI ( tv_nsec
+> 999,999,999 or
+.I tv_sec
+< 0).
 .TP
 .B EINVAL
 .\" This case only checked since Linux 2.6.29, and Linux 2.2.2[78].some-stable-version.
