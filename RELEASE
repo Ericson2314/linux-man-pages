@@ -83,6 +83,10 @@ Description
 
                    $ make -Bj4 dist
 
+            -  Upload the tarball:
+
+                   $ make dist-push
+
             -  Create the PDF book:
 
                    $ make -Bj4 build-pdf-book
@@ -92,11 +96,6 @@ Description
                    $ cd .tmp/
                    $ gpg --detach-sign --armor man-pages-$new.pdf
                    $ gpg --verify man-pages-$new.pdf{.asc,}
-
-            -  Upload the tarball:
-
-                   $ kup put man-pages-$new.tar.{xz,asc} \
-                             /pub/linux/docs/man-pages/
 
             -  Upload the book:
 
