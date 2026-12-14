@@ -79,13 +79,9 @@ Description
             makefiles included by that one.  See the "Versions" section
             below.
 
-            -  Create the tarball (and sign it, and verify it):
+            -  Create the tarball, sign it, and upload it:
 
-                   $ make -Bj4 dist
-
-            -  Upload the tarball:
-
-                   $ make dist-push
+                   $ make -Bj4 dist-push
 
             -  Create the PDF book:
 
