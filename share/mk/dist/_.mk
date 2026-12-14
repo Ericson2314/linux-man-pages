@@ -19,7 +19,7 @@ $(builddir)/dist/%/:
 
 
 .PHONY: dist
-dist: dist-tar dist-z;
+dist: dist-sign dist-z;
 
 
 endif  # include guard
