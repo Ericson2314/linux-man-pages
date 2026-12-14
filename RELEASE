@@ -79,28 +79,18 @@ Description
             makefiles included by that one.  See the "Versions" section
             below.
 
-            -  Create the tarball:
+            -  Create the tarball (and sign it, and verify it):
 
                    $ make -Bj4 dist
-
-               Alternatively, you may want to only create a specific
-               kind of tarball with one of the following targets:
-
-                   $ make -Bj4 dist-tar dist-xz dist-gz
 
             -  Create the PDF book:
 
                    $ make -Bj4 build-pdf-book
 
-            -  Sign the tarball and book:
+            -  Sign and verify the book:
 
                    $ cd .tmp/
-                   $ gpg --detach-sign --armor man-pages-$new.tar
                    $ gpg --detach-sign --armor man-pages-$new.pdf
-
-            -  Verify the signatures:
-
-                   $ gpg --verify man-pages-$new.tar{.asc,}
                    $ gpg --verify man-pages-$new.pdf{.asc,}
 
             -  Upload the tarball:
