@@ -14,6 +14,7 @@ include $(MAKEFILEDIR)/dist/z.mk
 .PHONY: dist-push
 dist-push: $(_DISTFILE).xz $(_DISTFILE).asc;
 	$(info	$(INFO_)KUP PUT		$<)
+	$(GPG) --verify $(_DISTFILE).asc
 	$(KUP) put $^ /pub/linux/docs/man-pages/
 
 
