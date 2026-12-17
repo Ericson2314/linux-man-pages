@@ -324,8 +324,8 @@ a 'ramdisk=N' parameter to tell its size.
 (This could also be set in the kernel image at compile time.)
 These days ram disks use the buffer cache, and grow dynamically.
 For a lot of information on the current ramdisk
-setup, see the kernel source file
-.IR Documentation/blockdev/ramdisk.rst .
+setup, see
+.IR linux.git/Documentation/blockdev/ramdisk.rst .
 .IP
 There are four parameters, two boolean and two integral.
 .TP
@@ -372,8 +372,8 @@ the usual boot sequence
 is performed.
 .IP
 For a detailed description of the initrd feature,
-see the kernel source file
-.IR Documentation/admin\-guide/initrd.rst .
+see
+.IR linux.git/Documentation/admin\-guide/initrd.rst .
 .IP
 The 'noinitrd' option tells the kernel that although it was compiled for
 operation with initrd, it should not go through the above steps, but
@@ -466,8 +466,8 @@ st=32,30,2
 .EE
 .in
 .IP
-Full details can be found in the file
-.IR Documentation/scsi/st.rst .
+Full details can be found in
+.IR linux.git/Documentation/scsi/st.rst .
 .SS Hard disks
 .TP
 .B "IDE Disk/CD-ROM Driver Parameters"
@@ -590,16 +590,14 @@ Interested readers should refer to
 the section in that document on their particular card.
 .SS The floppy disk driver
 There are many floppy driver options, and they are all listed in
-.IR Documentation/blockdev/floppy.rst .
+.IR linux.git/Documentation/blockdev/floppy.rst .
 See that file for the details.
 .SS The sound driver
 The sound driver can also accept boot arguments to override the compiled-in
 values.
 This is not recommended, as it is rather complex.
-It is described in the Linux kernel source file
-.I Documentation/sound/oss/README.OSS
-.RI ( drivers/sound/Readme.linux
-in older kernel versions).
+It is described in
+.IR linux.git/Documentation/sound/oss/README.OSS .
 It accepts
 a boot argument of the form:
 .P
@@ -658,5 +656,5 @@ lp=0.
 .BR klogd (8),
 .BR mount (8)
 .P
-For up-to-date information, see the kernel source file
-.IR Documentation/admin\-guide/kernel\-parameters.txt .
+For up-to-date information, see
+.IR linux.git/Documentation/admin\-guide/kernel\-parameters.txt .

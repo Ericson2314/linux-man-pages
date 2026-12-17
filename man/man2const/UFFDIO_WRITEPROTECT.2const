@@ -95,5 +95,4 @@ See
 .BR ioctl_userfaultfd (2),
 .BR userfaultfd (2)
 .P
-.I Documentation/admin\-guide/mm/userfaultfd.rst
-in the Linux kernel source tree
+.I linux.git/Documentation/admin\-guide/mm/userfaultfd.rst

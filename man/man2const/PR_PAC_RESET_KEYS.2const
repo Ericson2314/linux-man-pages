@@ -85,5 +85,4 @@ Don't use it unless you know what you are doing.
 .SH SEE ALSO
 .BR prctl (2)
 .P
-For more information, see the kernel source file
-.IR Documentation/arch/arm64/pointer\-authentication.rst .
+.IR linux.git/Documentation/arch/arm64/pointer\-authentication.rst .

@@ -71,5 +71,4 @@ Linux 3.4.
 .SH SEE ALSO
 .BR prctl (2)
 .P
-For further information, see the kernel source file
-.IR Documentation/\:admin\-guide/\:LSM/\:Yama.rst .
+.IR linux.git/Documentation/\:admin\-guide/\:LSM/\:Yama.rst .

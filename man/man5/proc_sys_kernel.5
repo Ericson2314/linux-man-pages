@@ -170,8 +170,8 @@ The default value in this file is
 (PowerPC only) If this file is set to a nonzero value,
 the PowerPC htab
 .\" removed in commit 1b483a6a7b2998e9c98ad985d7494b9b725bd228, before Linux 2.6.28
-(see kernel file
-.IR Documentation/powerpc/ppc_htab.txt )
+(see
+.IR linux.git/Documentation/powerpc/ppc_htab.txt )
 is pruned
 each time the system hits the idle loop.
 .TP
@@ -222,8 +222,8 @@ The file is present only if the kernel is built with the
 .RB ( CONFIG_KMOD
 in Linux 2.6.26 and earlier)
 option enabled.
-It is described by the Linux kernel source file
-.I Documentation/kmod.txt
+It is described by
+.I linux.git/Documentation/kmod.txt
 (present only in Linux 2.4 and earlier).
 .TP
 .IR /proc/sys/kernel/modules_disabled " (since Linux 2.6.31)"
@@ -360,7 +360,7 @@ Each read from this read-only file returns a randomly generated 128-bit UUID,
 as a string in the standard UUID format.
 .TP
 .IR /proc/sys/kernel/randomize_va_space " (since Linux 2.6.12)"
-.\" Some further details can be found in Documentation/sysctl/kernel.rst
+.\" Some further details can be found in linux.git/Documentation/sysctl/kernel.rst
 Select the address space layout randomization (ASLR) policy for the system
 (on architectures that support ASLR).
 Three values are supported for this file:
@@ -393,8 +393,8 @@ This value is the default if the kernel was not configured with
 .RE
 .TP
 .I /proc/sys/kernel/real\-root\-dev
-This file is documented in the Linux kernel source file
-.IR Documentation/admin\-guide/initrd.rst .
+This file is documented in
+.IR linux.git/Documentation/admin\-guide/initrd.rst .
 .TP
 .IR /proc/sys/kernel/reboot\-cmd " (Sparc only)"
 This file seems to be a way to give an argument to the SPARC
@@ -481,7 +481,7 @@ However, there shouldn't be any reason to change this value.
 .TP
 .IR /proc/sys/kernel/shm_rmid_forced " (since Linux 3.1)"
 .\" commit b34a6b1da371ed8af1221459a18c67970f7e3d53
-.\" See also Documentation/sysctl/kernel.rst
+.\" See also linux.git/Documentation/sysctl/kernel.rst
 If this file is set to 1, all System V shared memory segments will
 be marked for destruction as soon as the number of attached processes
 falls to zero;
@@ -636,8 +636,8 @@ Allow nicing of all real-time tasks
 This file is present only if the
 .B CONFIG_MAGIC_SYSRQ
 kernel configuration option is enabled.
-For further details see the Linux kernel source file
-.IR Documentation/admin\-guide/sysrq.rst .
+For further details see
+.IR linux.git/Documentation/admin\-guide/sysrq.rst .
 .TP
 .I /proc/sys/kernel/version
 This file contains a string such as:

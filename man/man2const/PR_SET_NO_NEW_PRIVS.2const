@@ -72,5 +72,4 @@ Linux 3.5.
 .BR PR_GET_NO_NEW_PRIVS (2const),
 .BR seccomp (2)
 .P
-For more information, see the kernel source file
-.IR Documentation/\:userspace\-api/\:no_new_privs.rst .
+.IR linux.git/Documentation/\:userspace\-api/\:no_new_privs.rst .

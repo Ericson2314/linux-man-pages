@@ -721,8 +721,7 @@ as for a bind operation on each mount in the subtree.
 (Unbindable mounts are automatically pruned at the target mount point.)
 .P
 For further details, see
-.I Documentation/filesystems/sharedsubtree.rst
-in the kernel source tree.
+.IR linux.git/Documentation/filesystems/sharedsubtree.rst .
 .\"
 .SS Move (MS_MOVE) semantics
 Suppose that the following command is performed:
@@ -763,8 +762,7 @@ dest(B)	shared	shared	shared	slave+shared	invalid
 Note: moving a mount that resides under a shared mount is invalid.
 .P
 For further details, see
-.I Documentation/filesystems/sharedsubtree.rst
-in the kernel source tree.
+.IR linux.git/Documentation/filesystems/sharedsubtree.rst .
 .\"
 .SS Mount semantics
 Suppose that we use the following command to create a mount:
@@ -1060,7 +1058,7 @@ For a discussion of propagation types when moving mounts
 and creating bind mounts
 .RB ( MS_BIND ),
 see
-.IR Documentation/filesystems/sharedsubtree.rst .
+.IR linux.git/Documentation/filesystems/sharedsubtree.rst .
 .\"
 .\" ============================================================
 .\"
@@ -1370,5 +1368,4 @@ See
 .BR pivot_root (8),
 .BR umount (8)
 .P
-.I Documentation/filesystems/sharedsubtree.rst
-in the kernel source tree.
+.I linux.git/Documentation/filesystems/sharedsubtree.rst

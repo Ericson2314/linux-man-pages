@@ -407,8 +407,7 @@ equal to
 .IP
 Packet sockets implement multiple variants of the packet ring.
 The implementation details are described in
-.I Documentation/networking/packet_mmap.rst
-in the Linux kernel source tree.
+.IR linux.git/Documentation/networking/packet_mmap.rst .
 .TP
 .B PACKET_STATISTICS
 Retrieve packet socket statistics in the form of a structure
@@ -433,8 +432,7 @@ By default, this is a software generated timestamp generated when the
 packet is copied into the ring.
 This integer option selects the type of timestamp.
 Besides the default, it support the two hardware formats described in
-.I Documentation/networking/timestamping.rst
-in the Linux kernel source tree.
+.IR linux.git/Documentation/networking/timestamping.rst .
 .TP
 .BR PACKET_TX_RING " (since Linux 2.6.31)"
 .\" commit 69e3c75f4d541a6eb151b3ef91f34033cb3ad6e1
@@ -683,10 +681,9 @@ The
 .I <linux/if_ether.h>
 include file for physical-layer protocols.
 .P
-The Linux kernel source tree.
-.I Documentation/networking/filter.rst
+.I linux.git/Documentation/networking/filter.rst
 describes how to apply Berkeley Packet Filters to packet sockets.
-.I tools/testing/selftests/net/psock_tpacket.c
+.I linux.git/tools/testing/selftests/net/psock_tpacket.c
 contains example source code for all available versions of
 .B PACKET_RX_RING
 and

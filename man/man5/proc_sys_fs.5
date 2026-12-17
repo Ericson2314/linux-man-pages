@@ -37,10 +37,7 @@ of any kernel data structures.
 .I /proc/sys/fs/binfmt_misc
 Documentation for files in this directory can be found
 in the Linux kernel source in the file
-.I Documentation/admin\-guide/binfmt\-misc.rst
-(or in
-.I Documentation/binfmt_misc.txt
-on older kernels).
+.IR linux.git/Documentation/admin\-guide/binfmt\-misc.rst .
 .TP
 .IR /proc/sys/fs/dentry\-state " (since Linux 2.2)"
 This file contains information about the status of the
@@ -398,7 +395,7 @@ Setting the value to 1 avoids a longstanding class of security issues
 based on time-of-check, time-of-use races when accessing symbolic links.
 .TP
 .IR /proc/sys/fs/suid_dumpable " (since Linux 2.6.13)"
-.\" The following is based on text from Documentation/sysctl/kernel.txt
+.\" The following is based on text from linux.git/Documentation/sysctl/kernel.txt
 The value in this file is assigned to a process's "dumpable" flag
 in the circumstances described in
 .BR prctl (2).

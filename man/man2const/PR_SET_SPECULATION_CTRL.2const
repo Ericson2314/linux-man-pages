@@ -67,8 +67,8 @@ This parameter may enforce a read-only policy which will result in the
 .BR prctl ()
 call failing with the error
 .BR ENXIO .
-For further details, see the kernel source file
-.IR Documentation/\:admin\-guide/\:kernel\-parameters.rst .
+For further details, see
+.IR linux.git/Documentation/\:admin\-guide/\:kernel\-parameters.rst .
 .SH RETURN VALUE
 On success,
 0 is returned.

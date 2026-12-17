@@ -149,5 +149,4 @@ Don't use it unless you really know what you are doing.
 .BR prctl (2),
 .BR PR_SVE_GET_VL (2const)
 .P
-For more information, see the kernel source file
-.IR Documentation/arch/arm64/sve.rst .
+.IR linux.git/Documentation/arch/arm64/sve.rst .

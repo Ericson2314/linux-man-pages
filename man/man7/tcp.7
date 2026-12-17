@@ -318,7 +318,7 @@ The default value for this list is "reno" plus the default setting of
 .TP
 .IR tcp_autocorking " (Boolean; default: enabled; since Linux 3.14)"
 .\" commit f54b311142a92ea2e42598e347b84e1655caf8e3
-.\" Text heavily based on Documentation/networking/ip-sysctl.rst
+.\" Text heavily based on linux.git/Documentation/networking/ip-sysctl.rst
 If this option is enabled, the kernel tries to coalesce small writes
 (from consecutive
 .BR write (2)
@@ -1540,7 +1540,7 @@ IPv6 is not described.
 .\" .SH AUTHORS
 .\" This man page was originally written by Andi Kleen.
 .\" It was updated for 2.4 by Nivedita Singhvi with input from
-.\" Alexey Kuznetsov's Documentation/networking/ip-sysctl.rst
+.\" Alexey Kuznetsov's linux.git/Documentation/networking/ip-sysctl.rst
 .\" document.
 .SH SEE ALSO
 .BR accept (2),
@@ -1555,8 +1555,7 @@ IPv6 is not described.
 .BR ip (7),
 .BR socket (7)
 .P
-The kernel source file
-.IR Documentation/networking/ip\-sysctl.rst .
+.I linux.git/Documentation/networking/ip\-sysctl.rst
 .P
 RFC\ 793 for the TCP specification.
 .br

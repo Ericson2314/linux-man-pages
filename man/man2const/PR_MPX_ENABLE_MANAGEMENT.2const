@@ -118,5 +118,4 @@ are not supported in Linux 5.4 and later.
 .SH SEE ALSO
 .BR prctl (2)
 .P
-For further information on Intel MPX, see the kernel source file
-.IR Documentation/\:x86/\:intel_mpx.rst .
+.IR linux.git/Documentation/\:x86/\:intel_mpx.rst .

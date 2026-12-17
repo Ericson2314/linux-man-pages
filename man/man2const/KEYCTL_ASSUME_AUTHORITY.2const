@@ -79,8 +79,8 @@ that was created as a consequence of a call to
 .BR request_key (2).
 For further information, see
 .BR request_key (2)
-and the kernel source file
-.IR Documentation/security/keys/request\-key.rst .
+and
+.IR linux.git/Documentation/security/keys/request\-key.rst .
 .SH RETURN VALUE
 On success,
 either 0, if the ID given was 0,

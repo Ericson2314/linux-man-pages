@@ -126,5 +126,4 @@ Don't use it unless you know what you are doing.
 .BR prctl (2),
 .BR PR_SET_TAGGED_ADDR_CTRL (2const)
 .P
-For more information, see the kernel source file
-.IR Documentation/arm64/tagged\-address\-abi.rst .
+.I linux.git/Documentation/arm64/tagged\-address\-abi.rst
