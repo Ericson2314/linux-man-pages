@@ -58,7 +58,7 @@ but only if the permitted capabilities
 gained exceed those already permitted for the process.
 .\" Also certain namespace operations;
 .P
-Processes that are not dumpable can not be attached via
+Processes that are not dumpable can not be attached to via
 .BR ptrace (2)
 .BR PTRACE_ATTACH ;
 see
