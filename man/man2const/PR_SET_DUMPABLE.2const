@@ -79,7 +79,7 @@ is set to indicate the error.
 .SH ERRORS
 .TP
 .B EINVAL
-.I arg2
+.I dumpable
 is neither
 .B SUID_DUMP_DISABLE
 nor
