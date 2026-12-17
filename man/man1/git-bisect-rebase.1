@@ -220,6 +220,11 @@ git bisect-rebase --continue;
 #	... rinse and repease (goto loop)
 .EE
 .in
+.P
+The commit 'old' must be an ancestor of 'master'.
+To backport onto a branch that has diverged from master,
+first backport to a merge base of both,
+and then rebase (forwards) with 'Rebase a single branch' from above.
 .SH SEE ALSO
 .BR git-bisect (1),
 .BR git-rebase (1)
