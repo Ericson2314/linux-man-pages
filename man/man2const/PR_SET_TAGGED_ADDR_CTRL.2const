@@ -23,7 +23,7 @@ Controls support for passing tagged user-space addresses to the kernel
 (i.e., addresses where bits 56\[em]63 are not all zero).
 .P
 The level of support is selected by
-.IR support ,
+.IR mode ,
 which can be one of the following:
 .TP
 .B 0L
