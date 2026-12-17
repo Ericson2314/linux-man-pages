@@ -89,7 +89,7 @@ The modify_instruction() function
 replaces an add with zero with an add with one,
 causing the instruction sequence in get_value() to change from
 returning a zero to returning a one.
-.SS Program source: cmodx.c
+.SS Program source: \f[I]cmodx.c\f[]
 .\" SRC BEGIN (cmodx.c)
 .EX
 #include <stdio.h>
@@ -121,7 +121,7 @@ main(void)
 }
 .EE
 .\" SRC END
-.SS Program source: cmodx.S
+.SS Program source: \f[I]cmodx.S\f[]
 .EX
 \&.option norvc
 \&
