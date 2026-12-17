@@ -84,7 +84,8 @@ Standard C library
 These functions serve to extend and/or modify the behavior of the
 .BR printf (3)
 family of functions.
-.SS register_printf_specifier()
+.SS
+.BR register_printf_specifier ()
 This function registers a custom conversion specifier for the
 .BR printf (3)
 family of functions.
@@ -194,9 +195,11 @@ is called before
 .IR func ,
 and prepares some information needed to call
 .IR func .
-.SS register_printf_modifier()
+.SS
+.BR register_printf_modifier ()
 TODO
-.SS register_printf_type()
+.SS
+.BR register_printf_type ()
 TODO
 .SH RETURN VALUE
 .BR \%register_printf_specifier (),
