@@ -41,7 +41,7 @@ flag in
 .B SSI_NVPAIRS
 operation of the
 .BR setsysinfo ()
-system call on Tru64).
+system call on Tru64 UNIX).
 .SH RETURN VALUE
 On success,
 0 is returned.

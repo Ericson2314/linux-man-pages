@@ -105,7 +105,7 @@ Some systems (but not Linux/glibc),
 have a broken
 .BR timercmp ()
 implementation,
-.\" HP-UX, Tru64, Irix have a definition like:
+.\" HP-UX, Tru64 UNIX, Irix have a definition like:
 .\"#define timercmp(tvp, uvp, cmp) \
 .\"    ((tvp)->tv_sec cmp (uvp)->tv_sec || \
 .\"    (tvp)->tv_sec == (uvp)->tv_sec && (tvp)->tv_usec cmp (uvp)->tv_usec)
