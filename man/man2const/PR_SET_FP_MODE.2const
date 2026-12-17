@@ -95,7 +95,9 @@ mode and the lower 32-bit parts of odd-numbered 64-bit registers in
 .B FR=1
 mode.)
 Enabling this bit is necessary when code with the O32 FP32 ABI should operate
-with code with compatible the O32 FPXX or O32 FP64A ABIs (which require
+with code which is compatible with
+the O32 FPXX or O32 FP64A ABIs
+(which require
 .B FR=1
 FPU mode) or when it is executed on newer hardware (MIPS R6 onwards)
 which lacks
