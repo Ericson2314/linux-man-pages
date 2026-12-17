@@ -203,6 +203,21 @@ git tag \-d tmpA;
 #	.\|.\|.\& rinse and repeat (goto loop)
 .EE
 .in
+.SS Backporting a branch
+Algorithm for backporting a branch 'b' from 'master' onto 'old'.
+.P
+.in +4n
+.EX
+git bisect-rebase --onto old master b;
+#	loop:
+#	if no conflicts, done
+#	if we want to prepend the branch with the conflicting commit:
+git rebase --abort;
+#	else, resolve conflicts and
+git rebase --continue;
+#	fi
+git bisect-rebase --continue;
+#	... rinse and repease (goto loop)
 .SH SEE ALSO
 .BR git-bisect (1),
 .BR git-rebase (1)
