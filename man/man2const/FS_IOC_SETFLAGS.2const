@@ -73,7 +73,7 @@ one exception is
 .BR FS_DIRSYNC_FL " \[aq]D\[aq] (since Linux 2.6.0)"
 Write directory changes synchronously to disk.
 This flag provides semantics equivalent to the
-.BR mount  (2)
+.BR mount (2)
 .B MS_DIRSYNC
 option, but on a per-directory basis.
 This flag can be applied only to directories.
