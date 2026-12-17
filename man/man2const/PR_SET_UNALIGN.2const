@@ -21,7 +21,7 @@ Standard C library
 .fi
 .SH DESCRIPTION
 Set unaligned access control bits to
-.IR arg2 .
+.IR flag .
 .P
 Pass
 .B PR_UNALIGN_NOPRINT
