@@ -34,7 +34,7 @@ that does not exceed the value specified.
 In particular, specifying
 .B SVE_VL_MAX
 (defined in
-.I <asm/sigcontext.h>)
+.IR <asm/sigcontext.h> )
 for the
 .B PR_SVE_VL_LEN_MASK
 bits requests the maximum supported vector length.
