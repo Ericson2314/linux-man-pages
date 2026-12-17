@@ -164,8 +164,8 @@ Algorithm for rebasing a branch 'x' on top of 'master'.
 .in +4n
 .EX
 git bisect\-rebase master x;
-#	if no conflicts, done
 #	loop:
+#	if no conflicts, done
 #	resolve conflicts
 git rebase \-\-continue;
 git bisect\-rebase \-\-continue;
