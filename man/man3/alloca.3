@@ -88,11 +88,12 @@ space allocated by
 .P
 By necessity,
 .BR alloca ()
-is a compiler built-in, also known as
+is a compiler built-in function, also known as
 .BR __builtin_alloca ().
 By default, modern compilers automatically translate all uses of
 .BR alloca ()
-into the built-in, but this is forbidden if standards conformance is requested
+into the built-in function,
+but this is forbidden if standards conformance is requested
 .RI ( "\-ansi" ,
 .IR "\-std=c*" ),
 in which case
@@ -101,7 +102,7 @@ is required, lest a symbol dependency be emitted.
 .P
 The fact that
 .BR alloca ()
-is a built-in means it is impossible to take its address
+is a built-in function means it is impossible to take its address
 or to change its behavior by linking with a different library.
 .P
 Variable length arrays (VLAs) are part of the C99 standard,
