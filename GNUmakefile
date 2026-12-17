@@ -60,7 +60,7 @@ help:
 	$(info	$(INFO_)	help-list-targets	List all targets)
 	$(info	$(INFO_)	help-list-variables	List configurable variables)
 	$(info	$(INFO_)	install			Install the usual stuff)
-	$(info	$(INFO_)	install-all		Install everything)
+	$(info	$(INFO_)	install-everything	Install everything)
 	$(info	$(INFO_)	lint			Lint the source code)
 	$(info	$(INFO_)	nothing			Do nothing; useful for debugging)
 	$(info	)
