@@ -10,7 +10,7 @@ include $(MAKEFILEDIR)/configure/build-depends/coreutils/install.mk
 include $(MAKEFILEDIR)/configure/directory_variables/build.mk
 
 
-_DISTDIR ::= $(builddir)/dist
+_DISTFILESDIR ::= $(builddir)/dist
 
 
 $(builddir)/dist/%/:

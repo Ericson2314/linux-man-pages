@@ -23,10 +23,10 @@ $(_DISTFILE): $(_DISTFILES) $(MK) | $$(@D)/
 	$(info	$(INFO_)TAR		$@)
 	$(TAR) $(TARFLAGS_) -cf $@ -T /dev/null
 	$(DISTFILESCMD) \
-	| $(SED) 's,^$(srcdir)/,$(_DISTDIR)/,' \
+	| $(SED) 's,^$(srcdir)/,$(_DISTFILESDIR)/,' \
 	| $(SORT) \
 	| $(XARGS) $(TAR) $(TARFLAGS_) -rf $@ -C $(srcdir) \
-		--transform 's,^$(patsubst /%,%,$(_DISTDIR)),$(DISTNAME),'
+		--transform 's,^$(patsubst /%,%,$(_DISTFILESDIR)),$(DISTNAME),'
 
 
 .PHONY: dist-tar

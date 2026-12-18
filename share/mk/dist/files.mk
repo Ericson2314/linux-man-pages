@@ -19,9 +19,9 @@ include $(MAKEFILEDIR)/dist/_.mk
 
 
 DISTFILES    ::= $(shell $(DISTFILESCMD) | $(SED) 's,:,\\:,g')
-_DISTFILES   ::= $(patsubst $(srcdir)/%, $(_DISTDIR)/%, $(DISTFILES))
-_DISTPAGES   ::= $(filter $(_DISTDIR)/man/%, $(_DISTFILES))
-_DISTVERSION ::= $(_DISTDIR)/share/mk/configure/version.mk
+_DISTFILES   ::= $(patsubst $(srcdir)/%, $(_DISTFILESDIR)/%, $(DISTFILES))
+_DISTPAGES   ::= $(filter $(_DISTFILESDIR)/man/%, $(_DISTFILES))
+_DISTVERSION ::= $(_DISTFILESDIR)/share/mk/configure/version.mk
 _DISTOTHERS  ::= $(filter-out $(_DISTPAGES) $(_DISTVERSION), $(_DISTFILES))
 
 
@@ -40,7 +40,7 @@ FORCE_DISTVERSION ::= \
 	)
 
 
-$(_DISTPAGES): $(_DISTDIR)/man/%: $(srcdir)/man/% $(MK) | $$(@D)/
+$(_DISTPAGES): $(_DISTFILESDIR)/man/%: $(srcdir)/man/% $(MK) | $$(@D)/
 	$(info	$(INFO_)SED		$@)
 	$(SED) "/^\.TH/s/(date)/$$($(MANPAGEDATECMD))/" <$< >$@
 
@@ -51,7 +51,7 @@ $(_DISTVERSION): $(MAKEFILEDIR)/configure/version.mk $(MK) $(FORCE_DISTVERSION) 
 	| $(SED) 's/^DISTDATE *::=.*/DISTDATE ::= $(DISTDATE)/' \
 	| $(INSTALL_DATA) -T /dev/stdin $@
 
-$(_DISTOTHERS): $(_DISTDIR)/%: $(srcdir)/% $(MK) | $$(@D)/
+$(_DISTOTHERS): $(_DISTFILESDIR)/%: $(srcdir)/% $(MK) | $$(@D)/
 	$(info	$(INFO_)CP		$@)
 	$(CP) -dT $< $@
 
