@@ -10,13 +10,14 @@ include $(MAKEFILEDIR)/configure/build-depends/coreutils/sort.mk
 include $(MAKEFILEDIR)/configure/build-depends/findutils/xargs.mk
 include $(MAKEFILEDIR)/configure/build-depends/sed/sed.mk
 include $(MAKEFILEDIR)/configure/build-depends/tar/tar.mk
+include $(MAKEFILEDIR)/configure/directory_variables/dist.mk
 include $(MAKEFILEDIR)/configure/version.mk
 include $(MAKEFILEDIR)/dist/_.mk
 include $(MAKEFILEDIR)/dist/files.mk
 
 
 DISTFILE  ::= $(DISTNAME).tar
-_DISTFILE ::= $(builddir)/$(DISTFILE)
+_DISTFILE ::= $(distdir)/$(DISTFILE)
 
 
 $(_DISTFILE): $(_DISTFILES) $(MK) | $$(@D)/

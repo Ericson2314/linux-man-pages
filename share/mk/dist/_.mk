@@ -8,12 +8,17 @@ MAKEFILE_DIST_INCLUDED ::= 1
 
 include $(MAKEFILEDIR)/configure/build-depends/coreutils/install.mk
 include $(MAKEFILEDIR)/configure/directory_variables/build.mk
+include $(MAKEFILEDIR)/configure/directory_variables/dist.mk
 
 
 _DISTFILESDIR ::= $(builddir)/dist
 
 
 $(builddir)/dist/%/:
+	+$(info	$(INFO_)MKDIR		$@)
+	+$(INSTALL_DIR) $@
+
+$(distdir)/:
 	+$(info	$(INFO_)MKDIR		$@)
 	+$(INSTALL_DIR) $@
 

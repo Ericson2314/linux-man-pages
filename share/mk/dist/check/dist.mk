@@ -11,7 +11,7 @@ include $(MAKEFILEDIR)/dist/check/_.mk
 include $(MAKEFILEDIR)/dist/check/tar.mk
 
 
-REDIST ::= $(_DISTCHECKBUILDDIR)/$(DISTNAME).tar
+REDIST ::= $(_DISTCHECKDISTDIR)/$(DISTNAME).tar
 
 
 $(REDIST): $(_DISTCHECKSRCDIR) $(MK) | $$(@D)/
