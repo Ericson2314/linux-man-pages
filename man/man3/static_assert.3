@@ -19,7 +19,7 @@ Standard C library
 .fi
 .SH DESCRIPTION
 This macro is similar to
-.BR \%assert (3),
+.BR assert (3),
 but it works at compile time,
 generating a compilation error (with an optional message)
 when the input is false (i.e., compares equal to zero).
@@ -32,7 +32,7 @@ must be a string literal.
 Since C23, this argument is optional.
 .P
 There's a keyword,
-.BR \%_Static_assert (),
+.BR _Static_assert (),
 that behaves identically,
 and can be used without including
 .IR <assert.h> .

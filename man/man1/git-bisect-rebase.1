@@ -16,7 +16,7 @@ git\-bisect\-rebase \- Rebase a branch bisecting to find conflicting commits
 .RI [ \-\-abort | \-\-continue | \-\-quit ]
 .YS
 .SH DESCRIPTION
-.BR \%git\-bisect\-rebase (1)
+.BR git\-bisect\-rebase (1)
 rebases
 .I branch
 on top of
@@ -27,17 +27,17 @@ stopping at each commit from
 which introduces a conflict.
 .P
 It uses
-.BR \%git\-bisect (1)
+.BR git\-bisect (1)
 to find the conflicts efficiently,
 and
-.BR \%git\-rebase (1)
+.BR git\-rebase (1)
 to perform the rebase operations.
 .SH PARAMETERS
 .I \%upstream
 and
 .I branch
 are interpreted as if by
-.BR \%git-rebase (1).
+.BR git-rebase (1).
 .SH OPTIONS
 .SS Mode options
 .TP
@@ -55,7 +55,7 @@ Abort the bisect-rebase operation,
 but HEAD is not reset.
 .SS git\-bisect(1) options
 The following options are interpreted as if by
-.BR \%git\-bisect (1).
+.BR git\-bisect (1).
 .TP
 .B \-\-first\-parent
 .SS git-rebase(1) options
@@ -69,7 +69,7 @@ must be an an ancestor of
 .IR branch .
 .P
 The following options are interpreted as if by
-.BR \%git\-rebase (1).
+.BR git\-rebase (1).
 .TP
 .BR \-\-rebase\-merges [=\f[I]arg\f[]]
 .TQ

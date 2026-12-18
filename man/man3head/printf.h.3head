@@ -227,15 +227,15 @@ The specifier was not a valid character.
 .SH STANDARDS
 GNU.
 .SH HISTORY
-.BR \%register_printf_function (3)
+.BR register_printf_function (3)
 is an older function similar to
-.BR \%register_printf_specifier (),
+.BR register_printf_specifier (),
 and is now deprecated.
 That function can't handle user-defined types.
 .P
-.BR \%register_printf_specifier ()
+.BR register_printf_specifier ()
 supersedes
-.BR \%register_printf_function (3).
+.BR register_printf_function (3).
 .SH EXAMPLES
 The following example program registers the 'b' and 'B' specifiers
 to print integers in binary format,
