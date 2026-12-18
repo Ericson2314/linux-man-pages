@@ -1,2 +1,4 @@
 # Default $builddir:
 /.tmp/
+# Default $distdir:
+/.dist/
