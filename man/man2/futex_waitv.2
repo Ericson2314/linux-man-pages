@@ -330,6 +330,11 @@ futex_waitv: my_futex_waitv: Connection timed out
 #include <time.h>
 #include <unistd.h>
 .P
+#define my_futex_waitv_a(w, ...)                 \[rs]
+(                                                \[rs]
+	my_futex_waitv(w, countof(w), __VA_ARGS__)  \[rs]
+)
+.P
 static inline long
 my_futex_wake_private(_Atomic uint32_t *uaddr, uint32_t val)
 {
@@ -385,7 +390,7 @@ main(void)
 		clock_gettime(CLOCK_MONOTONIC, &timeout);
 		timeout.tv_sec += 1;
 \&
-		woke = my_futex_waitv(waiters, countof(futexes), 0, &timeout, CLOCK_MONOTONIC);
+		woke = my_futex_waitv_a(waiters, 0, &timeout, CLOCK_MONOTONIC);
 		if (woke == \-1 && (errno != EAGAIN && errno != EWOULDBLOCK))
 			err(EXIT_FAILURE, "my_futex_waitv");
 \&
