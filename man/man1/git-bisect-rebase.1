@@ -8,7 +8,7 @@ git\-bisect\-rebase \- Rebase a branch bisecting to find conflicting commits
 .SH SYNOPSIS
 .SY git\~bisect\-rebase
 .RI [ option\~ .\|.\|.\&]
-.RB [ --onto=\f[I]newbase\f[] ]
+.RB [ \-\-onto=\f[I]newbase\f[] ]
 .RI [ upstream
 .RI [ branch ]]
 .YS
@@ -37,7 +37,7 @@ to perform the rebase operations.
 and
 .I branch
 are interpreted as if by
-.BR git-rebase (1).
+.BR git\-rebase (1).
 .SH OPTIONS
 .SS Mode options
 .TP
@@ -58,11 +58,11 @@ The following options are interpreted as if by
 .BR git\-bisect (1).
 .TP
 .B \-\-first\-parent
-.SS git-rebase(1) options
+.SS git\-rebase(1) options
 .TP
 .BI \-\-onto =\f[I]newbase\f[]
 It is interpreted as if by
-.BR git-rebase (1),
+.BR git\-rebase (1),
 but with the extra requirement that
 .I newbase
 must be an an ancestor of
@@ -142,9 +142,9 @@ The following options are interpreted as if by
 Run
 .I cmd
 at the target commit found by
-.BR git-bisect (1),
+.BR git\-bisect (1),
 before every
-.BR git-rebase (1)
+.BR git\-rebase (1)
 operation.
 The exit code will be interpreted as if by
 .IR git\~bisect\~run\~cmd .
@@ -153,7 +153,7 @@ The exit code will be interpreted as if by
 Run
 .I cmd
 after a
-.BR git-rebase (1)
+.BR git\-rebase (1)
 operation finishes successfully.
 The exit code will be interpreted as if by
 .IR git\~bisect\~run\~cmd .
@@ -208,15 +208,15 @@ Algorithm for backporting a branch 'b' from 'master' onto 'old'.
 .P
 .in +4n
 .EX
-git bisect-rebase --onto old master b;
+git bisect\-rebase \-\-onto old master b;
 #	loop:
 #	if no conflicts, done
 #	if we want to prepend the branch with the conflicting commit:
-git rebase --abort;
+git rebase \-\-abort;
 #	else, resolve conflicts and
-git rebase --continue;
+git rebase \-\-continue;
 #	fi
-git bisect-rebase --continue;
+git bisect\-rebase \-\-continue;
 #	... rinse and repease (goto loop)
 .EE
 .in
@@ -226,5 +226,5 @@ To backport onto a branch that has diverged from master,
 first backport to a merge base of both,
 and then rebase (forwards) with 'Rebase a single branch' from above.
 .SH SEE ALSO
-.BR git-bisect (1),
-.BR git-rebase (1)
+.BR git\-bisect (1),
+.BR git\-rebase (1)
