@@ -242,7 +242,8 @@ main(void)
             errc(EXIT_FAILURE, s, "pthread_mutex_unlock");
 \&
         exit(EXIT_SUCCESS);
-    } else if (s == 0) {
+    }
+    if (s == 0) {
         printf("[main] pthread_mutex_lock() unexpectedly succeeded\[rs]n");
         exit(EXIT_FAILURE);
     } else {
