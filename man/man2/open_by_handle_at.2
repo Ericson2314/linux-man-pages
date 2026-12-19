@@ -611,7 +611,6 @@ open_by_handle_at: Stale NFS file handle
 .EE
 .in
 .SS Program source: t_name_to_handle_at.c
-\&
 .\" SRC BEGIN (t_name_to_handle_at.c)
 .EX
 #define _GNU_SOURCE
@@ -620,7 +619,7 @@ open_by_handle_at: Stale NFS file handle
 #include <fcntl.h>
 #include <stdio.h>
 #include <stdlib.h>
-\&
+.P
 int
 main(int argc, char *argv[])
 {
@@ -681,7 +680,6 @@ main(int argc, char *argv[])
 .EE
 .\" SRC END
 .SS Program source: t_open_by_handle_at.c
-\&
 .\" SRC BEGIN (t_open_by_handle_at.c)
 .EX
 #define _GNU_SOURCE
@@ -693,9 +691,9 @@ main(int argc, char *argv[])
 #include <string.h>
 #include <sys/types.h>
 #include <unistd.h>
-\&
+.P
 #define streq(...)  (strcmp(__VA_ARGS__) == 0)
-\&
+.P
 /* Scan /proc/self/mountinfo to find the line whose mount ID matches
    \[aq]mount_id\[aq].  (An easier way to do this is to install and use the
    \[aq]libmount\[aq] library provided by the \[aq]util\-linux\[aq] project.)
@@ -744,7 +742,7 @@ open_mount_path_by_id(int mount_id)
 \&
     return open(mount_path, O_RDONLY);
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

@@ -216,11 +216,11 @@ exposed via the Linux-specific read-only file,
 #include <stdlib.h>
 #include <sys/types.h>
 #include <unistd.h>
-\&
+.P
 #define MALLOC(n, T)  ((T *) reallocarray(NULL, n, sizeof(T)))
-\&
+.P
 static gid_t *agetgroups(size_t *ngids);
-\&
+.P
 int
 main(void)
 {
@@ -241,7 +241,7 @@ main(void)
     free(gids);
     exit(EXIT_SUCCESS);
 }
-\&
+.P
 static gid_t *
 agetgroups(size_t *ngids)
 {

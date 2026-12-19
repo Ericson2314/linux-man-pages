@@ -201,7 +201,6 @@ Note that the lines showing the pathname
 result from the calls to
 .BR opendir (3).
 .SS Program source
-\&
 .\" SRC BEGIN (close_range.c)
 .EX
 #define _GNU_SOURCE
@@ -212,9 +211,8 @@ result from the calls to
 #include <stdlib.h>
 #include <sys/types.h>
 #include <unistd.h>
-\&
+.P
 /* Show the contents of the symbolic links in /proc/self/fd */
-\&
 static void
 show_fds(void)
 {
@@ -245,7 +243,7 @@ show_fds(void)
 \&
     closedir(dirp);
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

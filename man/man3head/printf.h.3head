@@ -245,7 +245,7 @@ This can be used to print in binary prior to C23.
 .\" SRC BEGIN (register_printf_specifier.c)
 .EX
 /* This code is in the public domain */
-\&
+.P
 #include <err.h>
 #include <limits.h>
 #include <stddef.h>
@@ -256,14 +256,14 @@ This can be used to print in binary prior to C23.
 #include <sys/param.h>
 \&
 #include <printf.h>
-\&
+.P
 #define GROUP_SEP  \[aq]\[rs]\[aq]\[aq]
-\&
+.P
 struct Printf_Pad {
     char    ch;
     size_t  len;
 };
-\&
+.P
 static int b_printf(FILE *stream, const struct printf_info *info,
                     const void *const args[]);
 static int b_arginf_sz(const struct printf_info *info,
@@ -287,7 +287,7 @@ static ssize_t b_print_number(FILE *stream,
                     size_t min_len, size_t bin_len);
 static char pad_ch(const struct printf_info *info);
 static ssize_t pad_spaces(FILE *stream, size_t pad_len);
-\&
+.P
 int
 main(void)
 {
@@ -348,7 +348,7 @@ main(void)
 \&
     return 0;
 }
-\&
+.P
 static int
 b_printf(FILE *stream, const struct printf_info *info,
          const void *const args[])
@@ -407,7 +407,7 @@ b_printf(FILE *stream, const struct printf_info *info,
 \&
     return len;
 }
-\&
+.P
 static int
 b_arginf_sz(const struct printf_info *info, size_t n, int argtypes[n],
             [[maybe_unused]] int size[n])
@@ -424,7 +424,7 @@ b_arginf_sz(const struct printf_info *info, size_t n, int argtypes[n],
 \&
     return 1;
 }
-\&
+.P
 static uintmax_t
 b_value(const struct printf_info *info, const void *arg)
 {
@@ -436,7 +436,7 @@ b_value(const struct printf_info *info, const void *arg)
     /* short and char are both promoted to int */
     return *(const unsigned int *)arg;
 }
-\&
+.P
 static size_t
 b_bin_repr(char bin[UINTMAX_WIDTH],
            const struct printf_info *info, const void *arg)
@@ -454,13 +454,13 @@ b_bin_repr(char bin[UINTMAX_WIDTH],
 \&
     return MAX(min_len, 1);
 }
-\&
+.P
 static size_t
 b_bin_len(const struct printf_info *info, ptrdiff_t min_len)
 {
     return MAX(info\->prec, min_len);
 }
-\&
+.P
 static size_t
 b_pad_len(const struct printf_info *info, ptrdiff_t bin_len)
 {
@@ -474,7 +474,7 @@ b_pad_len(const struct printf_info *info, ptrdiff_t bin_len)
 \&
     return MAX(pad_len, 0);
 }
-\&
+.P
 static ssize_t
 b_print_prefix(FILE *stream, const struct printf_info *info)
 {
@@ -490,7 +490,7 @@ b_print_prefix(FILE *stream, const struct printf_info *info)
 \&
     return len;
 }
-\&
+.P
 static ssize_t
 b_pad_zeros(FILE *stream, const struct printf_info *info,
             ptrdiff_t min_len)
@@ -516,7 +516,7 @@ b_pad_zeros(FILE *stream, const struct printf_info *info,
 \&
     return len;
 }
-\&
+.P
 static ssize_t
 b_print_number(FILE *stream, const struct printf_info *info,
                const char bin[UINTMAX_WIDTH],
@@ -554,7 +554,7 @@ b_print_number(FILE *stream, const struct printf_info *info,
 \&
     return len;
 }
-\&
+.P
 static char
 pad_ch(const struct printf_info *info)
 {
@@ -562,7 +562,7 @@ pad_ch(const struct printf_info *info)
         return \[aq] \[aq];
     return \[aq]0\[aq];
 }
-\&
+.P
 static ssize_t
 pad_spaces(FILE *stream, size_t pad_len)
 {

@@ -85,18 +85,18 @@ then retrieves desired elements using
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-\&
+.P
 struct mi {
     int         nr;
     const char  *name;
 };
-\&
+.P
 static struct mi  months[] = {
     { 1, "jan" }, { 2, "feb" }, { 3, "mar" }, { 4, "apr" },
     { 5, "may" }, { 6, "jun" }, { 7, "jul" }, { 8, "aug" },
     { 9, "sep" }, {10, "oct" }, {11, "nov" }, {12, "dec" }
 };
-\&
+.P
 static int
 compmi(const void *m1, const void *m2)
 {
@@ -105,7 +105,7 @@ compmi(const void *m1, const void *m2)
 \&
     return strcmp(mi1\->name, mi2\->name);
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

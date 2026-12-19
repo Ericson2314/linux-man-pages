@@ -284,7 +284,6 @@ could be improved to more robustly handle various error situations
 (e.g., opening a stream with a cookie that already has an open stream;
 closing a stream that has already been closed).
 .SS Program source
-\&
 .\" SRC BEGIN (fopencookie.c)
 .EX
 #define _GNU_SOURCE
@@ -293,16 +292,16 @@ closing a stream that has already been closed).
 #include <string.h>
 #include <sys/types.h>
 #include <unistd.h>
-\&
+.P
 #define INIT_BUF_SIZE 4
-\&
+.P
 struct memfile_cookie {
     char   *buf;        /* Dynamically sized buffer for data */
     size_t  allocated;  /* Size of buf */
     size_t  endpos;     /* Number of characters in buf */
     off_t   offset;     /* Current file offset in buf */
 };
-\&
+.P
 static ssize_t
 memfile_write(void *c, const char *buf, size_t size)
 {
@@ -327,7 +326,7 @@ memfile_write(void *c, const char *buf, size_t size)
 \&
     return size;
 }
-\&
+.P
 static ssize_t
 memfile_read(void *c, char *buf, size_t size)
 {
@@ -347,7 +346,7 @@ memfile_read(void *c, char *buf, size_t size)
     cookie\->offset += xbytes;
     return xbytes;
 }
-\&
+.P
 static int
 memfile_seek(void *c, off_t *offset, int whence)
 {
@@ -370,7 +369,7 @@ memfile_seek(void *c, off_t *offset, int whence)
     *offset = new_offset;
     return 0;
 }
-\&
+.P
 static int
 memfile_close(void *c)
 {
@@ -382,7 +381,7 @@ memfile_close(void *c)
 \&
     return 0;
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

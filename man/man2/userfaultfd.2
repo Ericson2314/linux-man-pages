@@ -902,7 +902,6 @@ Read address 0x7fd30106ec0f in main(): C
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (userfaultfd.c)
 .EX
 /* userfaultfd_demo.c
@@ -924,9 +923,9 @@ Read address 0x7fd30106ec0f in main(): C
 #include <sys/mman.h>
 #include <sys/syscall.h>
 #include <unistd.h>
-\&
+.P
 static int page_size;
-\&
+.P
 static void *
 fault_handler_thread(void *arg)
 {
@@ -1018,7 +1017,7 @@ fault_handler_thread(void *arg)
                uffdio_copy.copy);
     }
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

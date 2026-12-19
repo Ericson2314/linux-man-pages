@@ -104,24 +104,24 @@ Here is a short example of how to use these variables.
 .EX
 #include <stdio.h>
 #include <malloc.h>
-\&
+.P
 /* Prototypes for our hooks */
 static void my_init_hook(void);
 static void *my_malloc_hook(size_t, const void *);
-\&
+.P
 /* Variables to save original hooks */
 static typeof(void *(size_t, const void *))  *old_malloc_hook;
 \&
 /* Override initializing hook from the C library */
 typeof(void (void))  *__malloc_initialize_hook = my_init_hook;
-\&
+.P
 static void
 my_init_hook(void)
 {
     old_malloc_hook = __malloc_hook;
     __malloc_hook = my_malloc_hook;
 }
-\&
+.P
 static void *
 my_malloc_hook(size_t size, const void *caller)
 {

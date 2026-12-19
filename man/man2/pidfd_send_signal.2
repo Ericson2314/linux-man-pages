@@ -234,14 +234,14 @@ fails with the error
 #include <string.h>
 #include <sys/syscall.h>
 #include <unistd.h>
-\&
+.P
 static int
 pidfd_send_signal(int pidfd, int sig, siginfo_t *info,
                   unsigned int flags)
 {
     return syscall(SYS_pidfd_send_signal, pidfd, sig, info, flags);
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

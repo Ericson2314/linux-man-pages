@@ -282,7 +282,6 @@ Name: "/lib64/ld\-linux\-x86\-64.so.2" (7 segments)
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (dl_iterate_phdr.c)
 .EX
 #define _GNU_SOURCE
@@ -290,7 +289,7 @@ Name: "/lib64/ld\-linux\-x86\-64.so.2" (7 segments)
 #include <stdint.h>
 #include <stdio.h>
 #include <stdlib.h>
-\&
+.P
 static int
 callback(struct dl_phdr_info *info, size_t size, void *data)
 {
@@ -325,7 +324,7 @@ callback(struct dl_phdr_info *info, size_t size, void *data)
 \&
     return 0;
 }
-\&
+.P
 int
 main(void)
 {

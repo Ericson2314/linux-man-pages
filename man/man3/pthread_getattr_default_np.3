@@ -98,7 +98,6 @@ Inherit scheduler:   INHERIT
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (pthread_getattr_default_np.c)
 .EX
 #define _GNU_SOURCE
@@ -107,7 +106,7 @@ Inherit scheduler:   INHERIT
 #include <sched.h>
 #include <stdio.h>
 #include <stdlib.h>
-\&
+.P
 static void
 display_pthread_attr(pthread_attr_t *attr)
 {
@@ -158,7 +157,7 @@ display_pthread_attr(pthread_attr_t *attr)
            (inheritsched == PTHREAD_EXPLICIT_SCHED) ? "EXPLICIT" :
            "???");
 }
-\&
+.P
 int
 main(void)
 {

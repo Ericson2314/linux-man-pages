@@ -553,7 +553,6 @@ Child  (18535) 4
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (futex.c)
 .EX
 /* futex_demo.c
@@ -581,9 +580,9 @@ Child  (18535) 4
 #include <sys/time.h>
 #include <sys/wait.h>
 #include <unistd.h>
-\&
+.P
 static uint32_t *futex1, *futex2, *iaddr;
-\&
+.P
 static int
 futex(uint32_t *uaddr, int op, uint32_t val,
       const struct timespec *timeout, uint32_t *uaddr2, uint32_t val3)
@@ -591,7 +590,7 @@ futex(uint32_t *uaddr, int op, uint32_t val,
     return syscall(SYS_futex, uaddr, op, val,
                    timeout, uaddr2, val3);
 }
-\&
+.P
 /* Acquire the futex pointed to by \[aq]futexp\[aq]: wait for its value to
    become 1, and then set the value to 0.  */
 \&
@@ -622,7 +621,7 @@ fwait(uint32_t *futexp)
             err(EXIT_FAILURE, "futex\-FUTEX_WAIT");
     }
 }
-\&
+.P
 /* Release the futex pointed to by \[aq]futexp\[aq]: if the futex currently
    has the value 0, set its value to 1 and then wake any futex waiters,
    so that if the peer is blocked in fwait(), it can proceed.  */
@@ -642,7 +641,7 @@ fpost(uint32_t *futexp)
             err(EXIT_FAILURE, "futex\-FUTEX_WAKE");
     }
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

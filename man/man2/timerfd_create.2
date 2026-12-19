@@ -563,7 +563,6 @@ a.out 3 1 100
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (timerfd_create.c)
 .EX
 .\" The commented out code here is what we currently need until
@@ -612,7 +611,7 @@ a.out 3 1 100
 #include <sys/types.h>
 #include <time.h>
 #include <unistd.h>
-\&
+.P
 static void
 print_elapsed_time(void)
 {
@@ -638,7 +637,7 @@ print_elapsed_time(void)
     }
     printf("%d.%03d:\[rs]t", secs, (nsecs + 500000) / 1000000);
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

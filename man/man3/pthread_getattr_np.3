@@ -172,7 +172,6 @@ Attributes of created thread:
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (pthread_getattr_np.c)
 .EX
 #define _GNU_SOURCE     /* To get pthread_getattr_np() declaration */
@@ -182,7 +181,7 @@ Attributes of created thread:
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
-\&
+.P
 static void
 display_stack_related_attributes(pthread_attr_t *attr, char *prefix)
 {
@@ -205,7 +204,7 @@ display_stack_related_attributes(pthread_attr_t *attr, char *prefix)
     printf("%sStack size          = %#zx (%zu) bytes\[rs]n",
            prefix, stack_size, stack_size);
 }
-\&
+.P
 static void
 display_thread_attributes(pthread_t thread, char *prefix)
 {
@@ -222,7 +221,7 @@ display_thread_attributes(pthread_t thread, char *prefix)
     if (s != 0)
         errc(EXIT_FAILURE, s, "pthread_attr_destroy");
 }
-\&
+.P
 static void *           /* Start function for thread we create */
 thread_start(void *arg)
 {
@@ -231,7 +230,7 @@ thread_start(void *arg)
 \&
     exit(EXIT_SUCCESS);         /* Terminate all threads */
 }
-\&
+.P
 static void
 usage(char *pname, char *msg)
 {
@@ -242,7 +241,7 @@ usage(char *pname, char *msg)
     fprintf(stderr, "\[rs]t\[rs]t\-a means program should allocate stack\[rs]n");
     exit(EXIT_FAILURE);
 }
-\&
+.P
 static pthread_attr_t *   /* Get thread attributes from command line */
 get_thread_attributes_from_cl(int argc, char *argv[],
                               pthread_attr_t *attrp)
@@ -305,7 +304,7 @@ get_thread_attributes_from_cl(int argc, char *argv[],
 \&
     return ret_attrp;
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

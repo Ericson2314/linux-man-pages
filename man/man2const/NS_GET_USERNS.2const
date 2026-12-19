@@ -167,7 +167,6 @@ The owning user namespace is outside your namespace scope
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (ns_show.c)
 .EX
 /* ns_show.c
@@ -185,7 +184,7 @@ The owning user namespace is outside your namespace scope
 #include <sys/stat.h>
 #include <sys/sysmacros.h>
 #include <unistd.h>
-\&
+.P
 int
 main(int argc, char *argv[])
 {

@@ -92,7 +92,6 @@ Signal handling thread got signal 10
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (pthread_sigmask.c)
 .EX
 #include <err.h>
@@ -102,9 +101,8 @@ Signal handling thread got signal 10
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
-\&
+.P
 /* Simple error handling functions */
-\&
 static void *
 sig_thread(void *arg)
 {
@@ -118,7 +116,7 @@ sig_thread(void *arg)
         printf("Signal handling thread got signal %d\[rs]n", sig);
     }
 }
-\&
+.P
 int
 main(void)
 {

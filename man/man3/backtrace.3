@@ -213,16 +213,15 @@ backtrace() returned 8 addresses
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (backtrace.c)
 .EX
 #include <execinfo.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
-\&
+.P
 #define BT_BUF_SIZE 100
-\&
+.P
 void
 myfunc3(void)
 {
@@ -247,13 +246,13 @@ myfunc3(void)
 \&
     free(strings);
 }
-\&
+.P
 static void   /* "static" means don\[aq]t export the symbol.  */
 myfunc2(void)
 {
     myfunc3();
 }
-\&
+.P
 void
 myfunc(int ncalls)
 {
@@ -262,7 +261,7 @@ myfunc(int ncalls)
     else
         myfunc2();
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

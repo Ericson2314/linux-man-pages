@@ -138,7 +138,6 @@ THREADFOO
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (pthread_setname_np.c)
 .EX
 #define _GNU_SOURCE
@@ -149,16 +148,16 @@ THREADFOO
 #include <stdlib.h>
 #include <string.h>
 #include <unistd.h>
-\&
+.P
 #define NAMELEN 16
-\&
+.P
 static void *
 threadfunc(void *parm)
 {
     sleep(5);          // allow main program to set the thread name
     return NULL;
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

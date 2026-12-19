@@ -190,26 +190,26 @@ static pthread_key_t buffer_key;
 \&
 /* Once-only initialisation of the key */
 static pthread_once_t buffer_key_once = PTHREAD_ONCE_INIT;
-\&
+.P
 /* Allocate the thread-specific buffer */
 void buffer_alloc(void)
 {
   pthread_once(&buffer_key_once, buffer_key_alloc);
   pthread_setspecific(buffer_key, malloc(100));
 }
-\&
+.P
 /* Return the thread-specific buffer */
 char * get_buffer(void)
 {
   return (char *) pthread_getspecific(buffer_key);
 }
-\&
+.P
 /* Allocate the key */
 static void buffer_key_alloc()
 {
   pthread_key_create(&buffer_key, buffer_destroy);
 }
-\&
+.P
 /* Free the thread-specific buffer */
 static void buffer_destroy(void * buf)
 {

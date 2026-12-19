@@ -637,7 +637,6 @@ and
 .BR getnameinfo (3).
 The programs are an echo server and client for UDP datagrams.
 .SS Server program
-\&
 .\" SRC BEGIN (server.c)
 .EX
 #include <netdb.h>
@@ -647,9 +646,9 @@ The programs are an echo server and client for UDP datagrams.
 #include <sys/socket.h>
 #include <sys/types.h>
 #include <unistd.h>
-\&
+.P
 #define BUF_SIZE 500
-\&
+.P
 int
 main(int argc, char *argv[])
 {
@@ -735,7 +734,6 @@ main(int argc, char *argv[])
 .EE
 .\" SRC END
 .SS Client program
-\&
 .\" SRC BEGIN (client.c)
 .EX
 #include <netdb.h>
@@ -745,9 +743,9 @@ main(int argc, char *argv[])
 #include <sys/socket.h>
 #include <sys/types.h>
 #include <unistd.h>
-\&
+.P
 #define BUF_SIZE 500
-\&
+.P
 int
 main(int argc, char *argv[])
 {

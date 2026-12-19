@@ -135,7 +135,7 @@ vstprintf(int size;
 \&
 	return len;
 }
-\&
+.P
 [[gnu::format(printf, 3, 4)]]
 int
 stprintf(int size;

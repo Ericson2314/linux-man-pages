@@ -141,7 +141,7 @@ LOWER.TXT \-> \[aq]lower.txt\[aq]
 #include <stdlib.h>
 #include <sys/ioctl.h>
 #include <unistd.h>
-\&
+.P
 int
 main(int argc, char *argv[])
 {

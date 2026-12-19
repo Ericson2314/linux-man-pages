@@ -34,7 +34,6 @@ When an auditable event occurs,
 the corresponding function is invoked in each library,
 in the order that the libraries are listed.
 .SS la_version()
-\&
 .nf
 .BI "unsigned int la_version(unsigned int " version );
 .fi
@@ -75,7 +74,6 @@ that does not match the
 .I <link.h>
 definitions used to build the audit module.
 .SS la_objsearch()
-\&
 .nf
 .BI "char *la_objsearch(const char *" name ", uintptr_t *" cookie ,
 .BI "                   unsigned int " flag );
@@ -137,7 +135,6 @@ If this audit library simply intends to monitor search paths, then
 .I name
 should be returned.
 .SS la_activity()
-\&
 .nf
 .BI "void la_activity( uintptr_t *" cookie ", unsigned int "flag  );
 .fi
@@ -159,7 +156,6 @@ Objects are being removed from the link map.
 .B LA_ACT_CONSISTENT
 Link-map activity has been completed: the map is once again consistent.
 .SS la_objopen()
-\&
 .nf
 .BI "unsigned int la_objopen(struct link_map *" map ", Lmid_t " lmid ,
 .BI "                        uintptr_t *" cookie );
@@ -205,7 +201,6 @@ A return value of 0 from
 .BR la_objopen ()
 indicates that no symbol bindings should be audited for this object.
 .SS la_objclose()
-\&
 .nf
 .BI "unsigned int la_objclose(uintptr_t *" cookie );
 .fi
@@ -222,7 +217,6 @@ In the current implementation, the value returned by
 .BR la_objclose ()
 is ignored.
 .SS la_preinit()
-\&
 .nf
 .BI "void la_preinit(uintptr_t *" cookie );
 .fi
@@ -236,7 +230,6 @@ Note that
 may still later dynamically load objects using
 .BR dlopen (3).
 .SS la_symbind*()
-\&
 .nf
 .BI "uintptr_t la_symbind32(Elf32_Sym *" sym ", unsigned int " ndx ,
 .BI "                       uintptr_t *" refcook ", uintptr_t *" defcook ,
@@ -499,7 +492,7 @@ This is reportedly fixed in glibc 2.10.
 .EX
 #include <link.h>
 #include <stdio.h>
-\&
+.P
 unsigned int
 la_version(unsigned int version)
 {
@@ -508,7 +501,7 @@ la_version(unsigned int version)
 \&
     return LAV_CURRENT;
 }
-\&
+.P
 char *
 la_objsearch(const char *name, uintptr_t *cookie, unsigned int flag)
 {
@@ -524,7 +517,7 @@ la_objsearch(const char *name, uintptr_t *cookie, unsigned int flag)
 \&
     return name;
 }
-\&
+.P
 void
 la_activity (uintptr_t *cookie, unsigned int flag)
 {
@@ -534,7 +527,7 @@ la_activity (uintptr_t *cookie, unsigned int flag)
             (flag == LA_ACT_DELETE) ?     "LA_ACT_DELETE" :
             "???");
 }
-\&
+.P
 unsigned int
 la_objopen(struct link_map *map, Lmid_t lmid, uintptr_t *cookie)
 {
@@ -547,7 +540,7 @@ la_objopen(struct link_map *map, Lmid_t lmid, uintptr_t *cookie)
 \&
     return LA_FLG_BINDTO | LA_FLG_BINDFROM;
 }
-\&
+.P
 unsigned int
 la_objclose (uintptr_t *cookie)
 {
@@ -555,13 +548,13 @@ la_objclose (uintptr_t *cookie)
 \&
     return 0;
 }
-\&
+.P
 void
 la_preinit(uintptr_t *cookie)
 {
     printf("la_preinit(): %p\[rs]n", cookie);
 }
-\&
+.P
 uintptr_t
 la_symbind32(Elf32_Sym *sym, unsigned int ndx, uintptr_t *refcook,
         uintptr_t *defcook, unsigned int *flags, const char *symname)
@@ -573,7 +566,7 @@ la_symbind32(Elf32_Sym *sym, unsigned int ndx, uintptr_t *refcook,
 \&
     return sym\->st_value;
 }
-\&
+.P
 uintptr_t
 la_symbind64(Elf64_Sym *sym, unsigned int ndx, uintptr_t *refcook,
         uintptr_t *defcook, unsigned int *flags, const char *symname)
@@ -585,7 +578,7 @@ la_symbind64(Elf64_Sym *sym, unsigned int ndx, uintptr_t *refcook,
 \&
     return sym\->st_value;
 }
-\&
+.P
 Elf32_Addr
 la_i86_gnu_pltenter(Elf32_Sym *sym, unsigned int ndx,
         uintptr_t *refcook, uintptr_t *defcook, La_i86_regs *regs,

@@ -254,15 +254,14 @@ Topmost releasable block (keepcost):   31168
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (mallinfo.c)
 .EX
 #include <malloc.h>
 #include <stdlib.h>
 #include <string.h>
-\&
+.P
 #define streq(...)  (strcmp(__VA_ARGS__) == 0)
-\&
+.P
 static void
 display_mallinfo2(void)
 {
@@ -281,7 +280,7 @@ display_mallinfo2(void)
     printf("Total free space (fordblks):           %zu\[rs]n", mi.fordblks);
     printf("Topmost releasable block (keepcost):   %zu\[rs]n", mi.keepcost);
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

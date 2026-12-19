@@ -145,7 +145,6 @@ main(): thread was canceled
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (pthread_cancel.c)
 .EX
 #include <err.h>
@@ -153,7 +152,7 @@ main(): thread was canceled
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
-\&
+.P
 static void *
 thread_func(void *ignored_argument)
 {
@@ -183,7 +182,7 @@ thread_func(void *ignored_argument)
     printf("%s(): not canceled!\[rs]n", __func__);
     return NULL;
 }
-\&
+.P
 int
 main(void)
 {

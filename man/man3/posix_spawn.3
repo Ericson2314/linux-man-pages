@@ -653,7 +653,6 @@ Child status: exited, status=127
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (posix_spawn.c)
 .EX
 #include <err.h>
@@ -665,9 +664,9 @@ Child status: exited, status=127
 #include <string.h>
 #include <unistd.h>
 #include <wait.h>
-\&
+.P
 char **environ;
-\&
+.P
 int
 main(int argc, char *argv[])
 {

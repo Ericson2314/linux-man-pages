@@ -68,7 +68,7 @@ The following program uses the macro to get the size of an array safely.
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-\&
+.P
 /*
  * This macro behaves like static_assert(), failing to
  * compile if its argument is not true.  However, it always
@@ -94,10 +94,10 @@ The following program uses the macro to get the size of an array safely.
 #define sizeof_array(arr)   (sizeof(arr) + must_be_array(arr))
 #define NITEMS(arr)         (sizeof((arr)) / sizeof((arr)[0]) \[rs]
                              + must_be_array(arr))
-\&
+.P
 int     foo[10];
 int8_t  bar[sizeof_array(foo)];
-\&
+.P
 int
 main(void)
 {

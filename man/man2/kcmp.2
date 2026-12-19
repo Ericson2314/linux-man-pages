@@ -338,7 +338,6 @@ Child duplicated FD 3 to create FD 5
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (kcmp.c)
 .EX
 #define _GNU_SOURCE
@@ -352,14 +351,14 @@ Child duplicated FD 3 to create FD 5
 #include <sys/types.h>
 #include <sys/wait.h>
 #include <unistd.h>
-\&
+.P
 static int
 kcmp(pid_t pid1, pid_t pid2, int type,
      unsigned long idx1, unsigned long idx2)
 {
     return syscall(SYS_kcmp, pid1, pid2, type, idx1, idx2);
 }
-\&
+.P
 static void
 test_kcmp(char *msg, pid_t pid1, pid_t pid2, int fd_a, int fd_b)
 {
@@ -369,7 +368,7 @@ test_kcmp(char *msg, pid_t pid1, pid_t pid2, int fd_a, int fd_b)
            (kcmp(pid1, pid2, KCMP_FILE, fd_a, fd_b) == 0) ?
                         "same" : "different");
 }
-\&
+.P
 int
 main(void)
 {

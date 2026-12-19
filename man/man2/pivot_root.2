@@ -314,12 +314,10 @@ hello world
 .EE
 .in
 .SS Program source
-\&
-.P
 .\" SRC BEGIN (pivot_root.c)
 .EX
 /* pivot_root_demo.c */
-\&
+.P
 #define _GNU_SOURCE
 #include <err.h>
 #include <limits.h>
@@ -333,15 +331,15 @@ hello world
 #include <sys/syscall.h>
 #include <sys/wait.h>
 #include <unistd.h>
-\&
+.P
 static int
 pivot_root(const char *new_root, const char *put_old)
 {
     return syscall(SYS_pivot_root, new_root, put_old);
 }
-\&
+.P
 #define STACK_SIZE (1024 * 1024)
-\&
+.P
 static int              /* Startup function for cloned child */
 child(void *arg)
 {
@@ -391,7 +389,7 @@ child(void *arg)
     execv(args[1], &args[1]);
     err(EXIT_FAILURE, "execv");
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

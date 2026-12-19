@@ -237,7 +237,6 @@ to monitor the file descriptor for process exit, as indicated by an
 event.
 .\"
 .SS Program source
-\&
 .\" SRC BEGIN (pidfd_open.c)
 .EX
 #define _GNU_SOURCE
@@ -247,13 +246,13 @@ event.
 #include <sys/syscall.h>
 #include <sys/types.h>
 #include <unistd.h>
-\&
+.P
 static int
 pidfd_open(pid_t pid, unsigned int flags)
 {
     return syscall(SYS_pidfd_open, pid, flags);
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

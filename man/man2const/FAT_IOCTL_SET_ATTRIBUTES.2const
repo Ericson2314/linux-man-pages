@@ -97,7 +97,6 @@ Archive flag is not set
 .EE
 .in
 .SS Program source (toggle_fat_archive_flag.c)
-\&
 .\" SRC BEGIN (toggle_fat_archive_flag.c)
 .EX
 #include <fcntl.h>
@@ -107,7 +106,7 @@ Archive flag is not set
 #include <stdlib.h>
 #include <sys/ioctl.h>
 #include <unistd.h>
-\&
+.P
 /*
  * Read file attributes of a file on a FAT filesystem.
  * Output the state of the archive flag.
@@ -131,7 +130,7 @@ readattr(int fd)
 \&
     return attr;
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

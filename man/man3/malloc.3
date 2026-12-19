@@ -480,12 +480,12 @@ would be
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-\&
+.P
 #define MALLOCARRAY(n, type)  ((type *) my_mallocarray(n, sizeof(type)))
 #define MALLOC(type)          MALLOCARRAY(1, type)
-\&
+.P
 static inline void *my_mallocarray(size_t n, size_t size);
-\&
+.P
 int
 main(void)
 {
@@ -498,7 +498,7 @@ main(void)
     strlcpy(p, "foo", 32);
     puts(p);
 }
-\&
+.P
 static inline void *
 my_mallocarray(size_t n, size_t size)
 {

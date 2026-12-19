@@ -750,7 +750,7 @@ Here are reference implementations for functions not provided by libc.
 .in +4n
 .EX
 /* This code is in the public domain.  */
-\&
+.P
 .\" ----- EXAMPLES :: Implementations :: stpecpy() --------------------/
 char *
 .IR stpecpy "(char *dst, char end[0], const char *restrict src)"
@@ -763,7 +763,7 @@ char *
     dlen = strtcpy(dst, src, end \- dst);
     return (dlen == \-1) ? NULL : dst + dlen;
 }
-\&
+.P
 .\" ----- EXAMPLES :: Implementations :: strtcpy() --------------------/
 ssize_t
 .IR strtcpy "(char *restrict dst, const char *restrict src, size_t dsize)"

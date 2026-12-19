@@ -557,7 +557,6 @@ message received: a message at Wed Mar  4 16:25:45 2015
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (msgop.c)
 .EX
 #include <errno.h>
@@ -567,12 +566,12 @@ message received: a message at Wed Mar  4 16:25:45 2015
 #include <sys/msg.h>
 #include <time.h>
 #include <unistd.h>
-\&
+.P
 struct msgbuf {
     long mtype;
     char mtext[80];
 };
-\&
+.P
 static void
 usage(char *prog_name, char *msg)
 {
@@ -587,7 +586,7 @@ usage(char *prog_name, char *msg)
     fprintf(stderr, "\-k        message queue key (default is 1234)\[rs]n");
     exit(EXIT_FAILURE);
 }
-\&
+.P
 static void
 send_msg(int qid, int msgtype)
 {
@@ -608,7 +607,7 @@ send_msg(int qid, int msgtype)
     }
     printf("sent: %s\[rs]n", msg.mtext);
 }
-\&
+.P
 static void
 get_msg(int qid, int msgtype)
 {
@@ -625,7 +624,7 @@ get_msg(int qid, int msgtype)
         printf("message received: %s\[rs]n", msg.mtext);
     }
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

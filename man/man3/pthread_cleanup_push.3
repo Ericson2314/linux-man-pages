@@ -233,7 +233,6 @@ the clean-up handler was executed, because the argument given to
 .BR pthread_cleanup_pop ()
 was nonzero.
 .SS Program source
-\&
 .\" SRC BEGIN (pthread_cleanup_push.c)
 .EX
 #include <err.h>
@@ -243,18 +242,18 @@ was nonzero.
 #include <stdlib.h>
 #include <sys/types.h>
 #include <unistd.h>
-\&
+.P
 static int done = 0;
 static int cleanup_pop_arg = 0;
 static int cnt = 0;
-\&
+.P
 static void
 cleanup_handler(void *arg)
 {
     printf("Called clean\-up handler\[rs]n");
     cnt = 0;
 }
-\&
+.P
 static void *
 thread_start(void *arg)
 {
@@ -278,7 +277,7 @@ thread_start(void *arg)
     pthread_cleanup_pop(cleanup_pop_arg);
     return NULL;
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

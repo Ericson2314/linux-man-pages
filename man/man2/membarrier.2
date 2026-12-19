@@ -320,9 +320,9 @@ following code (x86) can be transformed using
 .\" SRC BEGIN (membarrier.c)
 .EX
 #include <stdlib.h>
-\&
+.P
 static volatile int a, b;
-\&
+.P
 static void
 fast_path(int *read_b)
 {
@@ -330,7 +330,7 @@ fast_path(int *read_b)
     asm volatile ("mfence" : : : "memory");
     *read_b = b;
 }
-\&
+.P
 static void
 slow_path(int *read_a)
 {
@@ -338,7 +338,7 @@ slow_path(int *read_a)
     asm volatile ("mfence" : : : "memory");
     *read_a = a;
 }
-\&
+.P
 int
 main(void)
 {
@@ -379,15 +379,15 @@ becomes:
 #include <unistd.h>
 #include <sys/syscall.h>
 #include <linux/membarrier.h>
-\&
+.P
 static volatile int a, b;
-\&
+.P
 static int
 membarrier(int cmd, unsigned int flags, int cpu_id)
 {
     return syscall(__NR_membarrier, cmd, flags, cpu_id);
 }
-\&
+.P
 static int
 init_membarrier(void)
 {
@@ -409,7 +409,7 @@ init_membarrier(void)
 \&
     return 0;
 }
-\&
+.P
 static void
 fast_path(int *read_b)
 {
@@ -417,7 +417,7 @@ fast_path(int *read_b)
     asm volatile ("" : : : "memory");
     *read_b = b;
 }
-\&
+.P
 static void
 slow_path(int *read_a)
 {
@@ -425,7 +425,7 @@ slow_path(int *read_a)
     membarrier(MEMBARRIER_CMD_GLOBAL, 0, 0);
     *read_a = a;
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

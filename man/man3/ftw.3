@@ -501,7 +501,6 @@ control the value assigned to the
 argument when calling
 .BR nftw ().
 .SS Program source
-\&
 .\" SRC BEGIN (ftw.c)
 .EX
 #define _XOPEN_SOURCE 500
@@ -510,7 +509,7 @@ argument when calling
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-\&
+.P
 static int
 display_info(const char *fpath, const struct stat *sb,
              int tflag, struct FTW *ftwbuf)
@@ -532,7 +531,7 @@ display_info(const char *fpath, const struct stat *sb,
 \&
     return 0;           /* To tell nftw() to continue */
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

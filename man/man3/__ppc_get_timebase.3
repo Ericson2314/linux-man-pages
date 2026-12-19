@@ -53,7 +53,6 @@ The following program will calculate the time, in microseconds, spent
 between two calls to
 .BR __ppc_get_timebase ().
 .SS Program source
-\&
 .\" SRC BEGIN (__ppc_get_timebase.c)
 .EX
 #include <inttypes.h>
@@ -61,11 +60,11 @@ between two calls to
 #include <stdio.h>
 #include <stdlib.h>
 #include <sys/platform/ppc.h>
-\&
+.P
 /* Maximum value of the Time Base Register: 2\[ha]60 \- 1.
    Source: POWER ISA.  */
 #define MAX_TB 0xFFFFFFFFFFFFFFF
-\&
+.P
 int
 main(void)
 {

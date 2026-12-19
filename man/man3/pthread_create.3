@@ -249,7 +249,6 @@ Joined with thread 3; returned value was SERVUS
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (pthread_create.c)
 .EX
 #include <ctype.h>
@@ -260,16 +259,15 @@ Joined with thread 3; returned value was SERVUS
 #include <string.h>
 #include <sys/types.h>
 #include <unistd.h>
-\&
+.P
 struct thread_info {    /* Used as argument to thread_start() */
     pthread_t thread_id;        /* ID returned by pthread_create() */
     int       thread_num;       /* Application\-defined thread # */
     char     *argv_string;      /* From command\-line argument */
 };
-\&
+.P
 /* Thread start function: display address near top of our stack,
    and return upper\-cased copy of argv_string.  */
-\&
 static void *
 thread_start(void *arg)
 {
@@ -288,7 +286,7 @@ thread_start(void *arg)
 \&
     return uargv;
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

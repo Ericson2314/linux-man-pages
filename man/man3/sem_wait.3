@@ -164,7 +164,6 @@ sem_timedwait() timed out
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (sem_wait.c)
 .EX
 #include <err.h>
@@ -177,9 +176,9 @@ sem_timedwait() timed out
 #include <unistd.h>
 \&
 #include <assert.h>
-\&
+.P
 sem_t sem;
-\&
+.P
 static void
 handler(int sig)
 {
@@ -189,7 +188,7 @@ handler(int sig)
         _exit(EXIT_FAILURE);
     }
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

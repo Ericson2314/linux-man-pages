@@ -77,10 +77,10 @@ First, the code of the main program:
 .EX
 .RB $ " cat prog.c" ;
 #include <stdlib.h>
-\&
+.P
 void x1(void);
 void x2(void);
-\&
+.P
 int
 main(int argc, char *argv[])
 {
@@ -102,27 +102,27 @@ construct the shared object:
 .EX
 .RB $ " cat libdemo.c" ;
 #include <unistd.h>
-\&
+.P
 void
 consumeCpu1(int lim)
 {
     for (unsigned int j = 0; j < lim; j++)
 	getppid();
 }
-\&
+.P
 void
 x1(void) {
     for (unsigned int j = 0; j < 100; j++)
 	consumeCpu1(200000);
 }
-\&
+.P
 void
 consumeCpu2(int lim)
 {
     for (unsigned int j = 0; j < lim; j++)
 	getppid();
 }
-\&
+.P
 void
 x2(void)
 {

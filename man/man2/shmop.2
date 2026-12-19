@@ -321,12 +321,12 @@ The following header file is included by the "reader" and "writer" programs:
 */
 #ifndef SVSHM_STRING_H
 #define SVSHM_STRING_H
-\&
+.P
 #include <err.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <sys/sem.h>
-\&
+.P
 union semun {                   /* Used in calls to semctl() */
     int                 val;
     struct semid_ds     *buf;
@@ -335,9 +335,9 @@ union semun {                   /* Used in calls to semctl() */
     struct seminfo      *__buf;
 #endif
 };
-\&
+.P
 #define MEM_SIZE 4096
-\&
+.P
 #endif  // include guard
 .EE
 .\" SRC END
@@ -367,7 +367,7 @@ shared memory segment by the "writer".
 #include <sys/shm.h>
 \&
 #include "svshm_string.h"
-\&
+.P
 int
 main(void)
 {
@@ -451,7 +451,7 @@ and then decrements the semaphore value to 0 in order to inform the
 #include <sys/shm.h>
 \&
 #include "svshm_string.h"
-\&
+.P
 int
 main(int argc, char *argv[])
 {

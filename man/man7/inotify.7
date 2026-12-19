@@ -888,7 +888,6 @@ Listening for events stopped.
 .EE
 .in
 .SS Program source
-\&
 .EX
 #include <errno.h>
 #include <poll.h>
@@ -897,7 +896,7 @@ Listening for events stopped.
 #include <sys/inotify.h>
 #include <unistd.h>
 #include <string.h>
-\&
+.P
 /* Read all available inotify events from the file descriptor \[aq]fd\[aq].
    wd is the table of watch descriptors for the directories in argv.
    argc is the size of wd and argv.
@@ -976,7 +975,7 @@ handle_events(int fd, int *wd, int argc, char* argv[])
         }
     }
 }
-\&
+.P
 int
 main(int argc, char* argv[])
 {

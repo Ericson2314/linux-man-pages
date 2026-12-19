@@ -329,13 +329,13 @@ futex_waitv: my_futex_waitv: Connection timed out
 #include <sys/syscall.h>
 #include <time.h>
 #include <unistd.h>
-\&
+.P
 static inline long
 my_futex_wake_private(_Atomic uint32_t *uaddr, uint32_t val)
 {
 	return syscall(SYS_futex, uaddr, FUTEX_WAKE_PRIVATE, val);
 }
-\&
+.P
 static inline long
 my_futex_waitv(unsigned int n;
                struct futex_waitv waiters[n], unsigned int n,
@@ -344,7 +344,7 @@ my_futex_waitv(unsigned int n;
 {
 	return syscall(SYS_futex_waitv, waiters, n, flags, timeout, clockid);
 }
-\&
+.P
 void *
 worker(void *arg)
 {
@@ -355,7 +355,7 @@ worker(void *arg)
 	my_futex_wake_private(futex, 1);
 	return NULL;
 }
-\&
+.P
 int
 main(void)
 {

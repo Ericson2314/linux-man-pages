@@ -171,11 +171,11 @@ glibc 2.13
 #include <pthread.h>
 #include <stdlib.h>
 #include <unistd.h>
-\&
+.P
 static size_t        blockSize;
 static size_t        numThreads;
 static unsigned int  numBlocks;
-\&
+.P
 static void *
 thread_func(void *arg)
 {
@@ -191,7 +191,7 @@ thread_func(void *arg)
     sleep(100);         /* Sleep until main thread terminates.  */
     return NULL;
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

@@ -167,14 +167,14 @@ Get or set arbitrary baudrate on the serial port.
 .\" SRC BEGIN (tcgets.c)
 .EX
 /* SPDX-License-Identifier: GPL-2.0-or-later */
-\&
+.P
 #include <asm/termbits.h>
 #include <fcntl.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <sys/ioctl.h>
 #include <unistd.h>
-\&
+.P
 int
 main(int argc, char *argv[])
 {

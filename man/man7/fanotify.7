@@ -1222,7 +1222,6 @@ Listening for events stopped.
 .EE
 .in
 .SS Program source: fanotify_example.c
-\&
 .EX
 #define _GNU_SOURCE     /* Needed to get O_LARGEFILE definition */
 #include <errno.h>
@@ -1233,9 +1232,8 @@ Listening for events stopped.
 #include <stdlib.h>
 #include <sys/fanotify.h>
 #include <unistd.h>
-\&
+.P
 /* Read all available fanotify events from the file descriptor \[aq]fd\[aq].  */
-\&
 static void
 handle_events(int fd)
 {
@@ -1328,7 +1326,7 @@ handle_events(int fd)
         }
     }
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {
@@ -1478,7 +1476,6 @@ All events processed successfully.  Program exiting.
 .EE
 .in
 .SS Program source: fanotify_fid.c
-\&
 .EX
 #define _GNU_SOURCE
 #include <errno.h>
@@ -1490,9 +1487,9 @@ All events processed successfully.  Program exiting.
 #include <sys/stat.h>
 #include <sys/fanotify.h>
 #include <unistd.h>
-\&
+.P
 #define BUF_SIZE 256
-\&
+.P
 int
 main(int argc, char *argv[])
 {

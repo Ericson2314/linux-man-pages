@@ -197,9 +197,9 @@ The following shell session shows what we see when running this program:
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
-\&
+.P
 static pthread_mutex_t mtx;
-\&
+.P
 static void *
 original_owner_thread(void *ptr)
 {
@@ -208,7 +208,7 @@ original_owner_thread(void *ptr)
     printf("[original owner] Locked.  Now exiting without unlocking.\[rs]n");
     pthread_exit(NULL);
 }
-\&
+.P
 int
 main(void)
 {

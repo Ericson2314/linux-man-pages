@@ -256,11 +256,10 @@ and ID
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (key_instantiate.c)
 .EX
 /* key_instantiate.c */
-\&
+.P
 #include <errno.h>
 #include <keyutils.h>
 #include <stdint.h>
@@ -269,11 +268,11 @@ and ID
 #include <string.h>
 #include <sys/types.h>
 #include <time.h>
-\&
+.P
 #ifndef KEY_SPEC_REQUESTOR_KEYRING
 #define KEY_SPEC_REQUESTOR_KEYRING      (\-8)
 #endif
-\&
+.P
 int
 main(int argc, char *argv[])
 {

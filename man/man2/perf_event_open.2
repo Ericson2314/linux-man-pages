@@ -293,7 +293,6 @@ struct perf_event_attr {
     __u32 aux_sample_size;      /* max aux sample size */
     __u32 __reserved_3;         /* align to u64 */
     __u64 sig_data;             /* user data for sigtrap */
-\&
 };
 .EE
 .in
@@ -1763,7 +1762,6 @@ struct perf_event_mmap_page {
     __u64 aux_tail;
     __u64 aux_offset;
     __u64 aux_size;
-\&
 }
 .EE
 .in
@@ -4015,7 +4013,7 @@ instruction count of a call to
 #include <sys/syscall.h>
 #include <sys/types.h>
 #include <unistd.h>
-\&
+.P
 static long
 perf_event_open(struct perf_event_attr *hw_event, pid_t pid,
                 int cpu, int group_fd, unsigned long flags)
@@ -4026,7 +4024,7 @@ perf_event_open(struct perf_event_attr *hw_event, pid_t pid,
                   group_fd, flags);
     return ret;
 }
-\&
+.P
 int
 main(void)
 {

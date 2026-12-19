@@ -293,25 +293,24 @@ on the memory object that is shared between the two programs.
 .EX
 #ifndef PSHM_UCASE_H
 #define PSHM_UCASE_H
-\&
+.P
 #include <err.h>
 #include <semaphore.h>
 #include <stddef.h>
 #include <stdio.h>
 #include <stdlib.h>
-\&
+.P
 #define BUF_SIZE 1024   /* Maximum size for exchanged string */
-\&
+.P
 /* Define a structure that will be imposed on the shared
    memory object */
-\&
 struct shmbuf {
     sem_t  sem1;            /* POSIX unnamed semaphore */
     sem_t  sem2;            /* POSIX unnamed semaphore */
     size_t cnt;             /* Number of bytes used in \[aq]buf\[aq] */
     char   buf[BUF_SIZE];   /* Data being transferred */
 };
-\&
+.P
 #endif  // include guard
 .EE
 .\" SRC END
@@ -346,7 +345,7 @@ to tell the "send" program that it may now access the shared memory.
 #include <unistd.h>
 \&
 #include "pshm_ucase.h"
-\&
+.P
 int
 main(int argc, char *argv[])
 {
@@ -445,7 +444,7 @@ on standard output.
 #include <unistd.h>
 \&
 #include "pshm_ucase.h"
-\&
+.P
 int
 main(int argc, char *argv[])
 {

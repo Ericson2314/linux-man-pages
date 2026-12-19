@@ -495,7 +495,6 @@ The differing output of the two
 .BR readlink (1)
 commands shows that the two shells are in different mount namespaces.
 .SS Program source
-\&
 .\" SRC BEGIN (unshare.c)
 .EX
 /* unshare.c
@@ -509,7 +508,7 @@ commands shows that the two shells are in different mount namespaces.
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
-\&
+.P
 static void
 usage(char *pname)
 {
@@ -525,7 +524,7 @@ usage(char *pname)
     fprintf(stderr, "    \-U   unshare user namespace\[rs]n");
     exit(EXIT_FAILURE);
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

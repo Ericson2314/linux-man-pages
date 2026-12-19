@@ -352,7 +352,6 @@ Caught signal 34
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (timer_create.c)
 .EX
 #include <err.h>
@@ -362,10 +361,10 @@ Caught signal 34
 #include <stdlib.h>
 #include <time.h>
 #include <unistd.h>
-\&
+.P
 #define CLOCKID CLOCK_REALTIME
 #define SIG SIGRTMIN
-\&
+.P
 static void
 print_siginfo(siginfo_t *si)
 {
@@ -383,7 +382,7 @@ print_siginfo(siginfo_t *si)
 \&
     printf("    overrun count = %d\[rs]n", or);
 }
-\&
+.P
 static void
 handler(int sig, siginfo_t *si, void *uc)
 {
@@ -397,7 +396,7 @@ handler(int sig, siginfo_t *si, void *uc)
     print_siginfo(si);
     signal(sig, SIG_IGN);
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

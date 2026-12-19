@@ -540,7 +540,6 @@ a.out: my_mktime: Invalid argument
 1677668400
 .EE
 .SS Program source: mktime.c
-\&
 .\" SRC BEGIN (mktime.c)
 .EX
 #include <err.h>
@@ -550,11 +549,11 @@ a.out: my_mktime: Invalid argument
 #include <stdlib.h>
 #include <string.h>
 #include <time.h>
-\&
+.P
 #define is_signed(T)  ((T) \-1 < 1)
-\&
+.P
 static time_t my_mktime(struct tm *tp);
-\&
+.P
 int
 main(int argc, char *argv[])
 {
@@ -591,7 +590,7 @@ main(int argc, char *argv[])
 \&
     exit(EXIT_SUCCESS);
 }
-\&
+.P
 static time_t
 my_mktime(struct tm *tp)
 {

@@ -354,7 +354,6 @@ ID = 9
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (t_semget.c)
 .EX
 /* t_semget.c
@@ -366,7 +365,7 @@ ID = 9
 #include <sys/ipc.h>
 #include <sys/sem.h>
 #include <unistd.h>
-\&
+.P
 static void
 usage(const char *pname)
 {
@@ -376,7 +375,7 @@ usage(const char *pname)
     fprintf(stderr, "    \-x           Use IPC_EXCL flag\[rs]n");
     exit(EXIT_FAILURE);
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

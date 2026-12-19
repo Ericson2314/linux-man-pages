@@ -178,16 +178,15 @@ main: exiting
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (makecontext.c)
 .EX
 #include <err.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <ucontext.h>
-\&
+.P
 static ucontext_t uctx_main, uctx_func1, uctx_func2;
-\&
+.P
 static void
 func1(void)
 {
@@ -197,7 +196,7 @@ func1(void)
         err(EXIT_FAILURE, "swapcontext");
     printf("%s: returning\[rs]n", __func__);
 }
-\&
+.P
 static void
 func2(void)
 {
@@ -207,7 +206,7 @@ func2(void)
         err(EXIT_FAILURE, "swapcontext");
     printf("%s: returning\[rs]n", __func__);
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

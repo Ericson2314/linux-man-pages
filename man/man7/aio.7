@@ -61,7 +61,7 @@ This structure has the following form:
 .in +4n
 .EX
 #include <aiocb.h>
-\&
+.P
 struct aiocb {
     /* The order of these fields is implementation\-dependent */
 \&
@@ -76,9 +76,8 @@ struct aiocb {
 \&
     /* Various implementation\-internal fields not shown */
 };
-\&
+.P
 /* Operation codes for \[aq]aio_lio_opcode\[aq]: */
-\&
 enum { LIO_READ, LIO_WRITE, LIO_NOP };
 .EE
 .in
@@ -226,7 +225,6 @@ aio_return():
 .EE
 .in
 .SS Program source
-\&
 .EX
 #include <err.h>
 #include <fcntl.h>
@@ -236,28 +234,28 @@ aio_return():
 #include <errno.h>
 #include <aio.h>
 #include <signal.h>
-\&
+.P
 #define BUF_SIZE 20     /* Size of buffers for read operations */
-\&
+.P
 struct ioRequest {      /* Application\-defined structure for tracking
                            I/O requests */
     int           reqNum;
     int           status;
     struct aiocb *aiocbp;
 };
-\&
+.P
 static volatile sig_atomic_t gotSIGQUIT = 0;
                         /* On delivery of SIGQUIT, we attempt to
                            cancel all outstanding I/O requests */
-\&
+.P
 static void             /* Handler for SIGQUIT */
 quitHandler(int sig)
 {
     gotSIGQUIT = 1;
 }
-\&
+.P
 #define IO_SIGNAL SIGUSR1   /* Signal used to notify I/O completion */
-\&
+.P
 static void                 /* Handler for I/O completion signal */
 aioSigHandler(int sig, siginfo_t *si, void *ucontext)
 {
@@ -270,7 +268,7 @@ aioSigHandler(int sig, siginfo_t *si, void *ucontext)
                ioReq\->aiocbp\->aio_fildes */
     }
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

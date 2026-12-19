@@ -1261,7 +1261,6 @@ CapEff:	0000001fffffffff
 .EE
 .in
 .SS Program source
-\&
 .EX
 /* userns_child_exec.c
 \&
@@ -1284,14 +1283,14 @@ CapEff:	0000001fffffffff
 #include <string.h>
 #include <limits.h>
 #include <errno.h>
-\&
+.P
 struct child_args {
     char **argv;        /* Command to be executed by child, with args */
     int    pipe_fd[2];  /* Pipe used to synchronize parent and child */
 };
-\&
+.P
 static int verbose;
-\&
+.P
 static void
 usage(char *pname)
 {
@@ -1327,7 +1326,7 @@ usage(char *pname)
 \&
     exit(EXIT_FAILURE);
 }
-\&
+.P
 /* Update the mapping file \[aq]map_file\[aq], with the value provided in
    \[aq]mapping\[aq], a string that defines a UID or GID mapping.  A UID or
    GID mapping consists of one or more newline\-delimited records
@@ -1368,7 +1367,7 @@ update_map(char *mapping, char *map_file)
 \&
     close(fd);
 }
-\&
+.P
 /* Linux 3.19 made a change in the handling of setgroups(2) and
    the \[aq]gid_map\[aq] file to address a security issue.  The issue
    allowed *unprivileged* users to employ user namespaces in
@@ -1412,7 +1411,7 @@ proc_setgroups_write(pid_t child_pid, char *str)
 \&
     close(fd);
 }
-\&
+.P
 static int              /* Start function for cloned child */
 childFunc(void *arg)
 {
@@ -1441,11 +1440,11 @@ childFunc(void *arg)
     execvp(args\->argv[0], args\->argv);
     err(EXIT_FAILURE, "execvp");
 }
-\&
+.P
 #define STACK_SIZE (1024 * 1024)
-\&
+.P
 static char child_stack[STACK_SIZE];    /* Space for child\[aq]s stack */
-\&
+.P
 int
 main(int argc, char *argv[])
 {

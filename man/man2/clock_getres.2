@@ -484,7 +484,6 @@ CLOCK_BOOTTIME :      72691.019 (20h 11m 31s)
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (clock_getres.c)
 .EX
 /* clock_times.c
@@ -498,9 +497,9 @@ CLOCK_BOOTTIME :      72691.019 (20h 11m 31s)
 #include <stdlib.h>
 #include <sys/types.h>
 #include <time.h>
-\&
+.P
 #define SECS_IN_DAY (24 * 60 * 60)
-\&
+.P
 static void
 displayClock(clockid_t clock, const char *name, bool showRes)
 {
@@ -534,7 +533,7 @@ displayClock(clockid_t clock, const char *name, bool showRes)
         printf("     resolution: %10jd.%09ld\[rs]n",
                (intmax_t) ts.tv_sec, ts.tv_nsec);
 }
-\&
+.P
 int
 main(int argc, char *[])
 {

@@ -337,9 +337,9 @@ Here is the program source code
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-\&
+.P
 #define MALLOC(n, type)  ((type *) reallocarray(NULL, n, sizeof(type)))
-\&
+.P
 int
 main(int argc, char *argv[])
 {
@@ -431,7 +431,7 @@ The program source is as follows:
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
-\&
+.P
 #define CALLOC(n, type)  ((type *) calloc(n, sizeof(type)))
 \&
 #define REALLOCF(ptr, n, type)                                          \[rs]
@@ -440,10 +440,10 @@ The program source is as follows:
                                                                         \[rs]
     (type *) reallocarrayf(ptr, n, sizeof(type));                       \[rs]
 })
-\&
+.P
 static struct gaicb **reqs = NULL;
 static size_t nreqs = 0;
-\&
+.P
 static inline void *
 reallocarrayf(void *p, size_t n, size_t size)
 {
@@ -454,7 +454,7 @@ reallocarrayf(void *p, size_t n, size_t size)
         free(p);
     return q;
 }
-\&
+.P
 static char *
 getcmd(void)
 {
@@ -470,7 +470,7 @@ getcmd(void)
 \&
     return buf;
 }
-\&
+.P
 /* Add requests for specified hostnames.  */
 static void
 add_requests(void)
@@ -502,7 +502,7 @@ add_requests(void)
         exit(EXIT_FAILURE);
     }
 }
-\&
+.P
 /* Wait until at least one of specified requests completes.  */
 static void
 wait_requests(void)
@@ -547,7 +547,7 @@ wait_requests(void)
                ret == 0 ? "Finished" : gai_strerror(ret));
     }
 }
-\&
+.P
 /* Cancel specified requests.  */
 static void
 cancel_requests(void)
@@ -569,7 +569,7 @@ cancel_requests(void)
                gai_strerror(ret));
     }
 }
-\&
+.P
 /* List all requests.  */
 static void
 list_requests(void)
@@ -599,7 +599,7 @@ list_requests(void)
         }
     }
 }
-\&
+.P
 int
 main(void)
 {

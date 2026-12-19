@@ -408,7 +408,6 @@ Existing seals: WRITE SHRINK
 .EE
 .in
 .SS Program source: t_memfd_create.c
-\&
 .\" SRC BEGIN (t_memfd_create.c)
 .EX
 #define _GNU_SOURCE
@@ -421,7 +420,7 @@ Existing seals: WRITE SHRINK
 #include <sys/mman.h>
 #include <sys/types.h>
 #include <unistd.h>
-\&
+.P
 int
 main(int argc, char *argv[])
 {
@@ -495,7 +494,6 @@ main(int argc, char *argv[])
 .EE
 .\" SRC END
 .SS Program source: t_get_seals.c
-\&
 .\" SRC BEGIN (t_get_seals.c)
 .EX
 #define _GNU_SOURCE
@@ -503,7 +501,7 @@ main(int argc, char *argv[])
 #include <fcntl.h>
 #include <stdio.h>
 #include <stdlib.h>
-\&
+.P
 int
 main(int argc, char *argv[])
 {

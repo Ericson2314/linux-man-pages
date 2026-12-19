@@ -84,13 +84,13 @@ Our program would look like:
 .P
 .EX
 static volatile sig_atomic_t got_SIGCHLD = 0;
-\&
+.P
 static void
 child_sig_handler(int sig)
 {
     got_SIGCHLD = 1;
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {
@@ -356,12 +356,12 @@ from one TCP port to another.
 #include <sys/socket.h>
 #include <sys/types.h>
 #include <unistd.h>
-\&
+.P
 static int forward_port;
-\&
+.P
 #undef max
 #define max(x, y) ((x) > (y) ? (x) : (y))
-\&
+.P
 static int
 listen_socket(int listen_port)
 {
@@ -397,7 +397,7 @@ listen_socket(int listen_port)
     listen(lfd, 10);
     return lfd;
 }
-\&
+.P
 static int
 connect_socket(int connect_port, char *address)
 {
@@ -428,7 +428,7 @@ connect_socket(int connect_port, char *address)
     }
     return cfd;
 }
-\&
+.P
 #define SHUT_FD1 do {                                \[rs]
                      if (fd1 >= 0) {                 \[rs]
                          shutdown(fd1, SHUT_RDWR);   \[rs]
@@ -436,7 +436,7 @@ connect_socket(int connect_port, char *address)
                          fd1 = \-1;                   \[rs]
                      }                               \[rs]
                  } while (0)
-\&
+.P
 #define SHUT_FD2 do {                                \[rs]
                      if (fd2 >= 0) {                 \[rs]
                          shutdown(fd2, SHUT_RDWR);   \[rs]
@@ -444,9 +444,9 @@ connect_socket(int connect_port, char *address)
                          fd2 = \-1;                   \[rs]
                      }                               \[rs]
                  } while (0)
-\&
+.P
 #define BUF_SIZE 1024
-\&
+.P
 int
 main(int argc, char *argv[])
 {

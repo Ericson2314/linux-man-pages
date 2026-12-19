@@ -219,18 +219,17 @@ option, the output would have been the same, since
 .B PTHREAD_INHERIT_SCHED
 is the default for the inherit scheduler attribute.
 .SS Program source
-\&
 .\" SRC BEGIN (pthreads_sched_test.c)
 .EX
 /* pthreads_sched_test.c */
-\&
+.P
 #include <err.h>
 #include <errno.h>
 #include <pthread.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
-\&
+.P
 [[noreturn]]
 static void
 usage(char *prog_name, char *msg)
@@ -254,7 +253,7 @@ usage(char *prog_name, char *msg)
     fpe("                 main thread before pthread_create() call\[rs]n");
     exit(EXIT_FAILURE);
 }
-\&
+.P
 static int
 get_policy(char p, int *policy)
 {
@@ -265,7 +264,7 @@ get_policy(char p, int *policy)
     default:  return 0;
     }
 }
-\&
+.P
 static void
 display_sched_attr(int policy, const struct sched_param *param)
 {
@@ -276,7 +275,7 @@ display_sched_attr(int policy, const struct sched_param *param)
            "???",
            param\->sched_priority);
 }
-\&
+.P
 static void
 display_thread_sched_attr(char *msg)
 {
@@ -290,7 +289,7 @@ display_thread_sched_attr(char *msg)
     printf("%s\[rs]n", msg);
     display_sched_attr(policy, &param);
 }
-\&
+.P
 static void *
 thread_start(void *arg)
 {
@@ -298,7 +297,7 @@ thread_start(void *arg)
 \&
     return NULL;
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

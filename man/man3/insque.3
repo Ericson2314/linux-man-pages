@@ -145,20 +145,19 @@ That was a circular list
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (insque.c)
 .EX
 #include <search.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
-\&
+.P
 struct element {
     struct element *forward;
     struct element *backward;
     char *name;
 };
-\&
+.P
 static struct element *
 new_element(void)
 {
@@ -172,7 +171,7 @@ new_element(void)
 \&
     return e;
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

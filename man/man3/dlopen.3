@@ -543,7 +543,6 @@ The following is an example of building and running the program:
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (dlopen.c)
 .EX
 #include <dlfcn.h>
@@ -552,6 +551,7 @@ The following is an example of building and running the program:
 \&
 #include <gnu/lib\-names.h>  /* Defines LIBM_SO (which will be a
                                string such as "libm.so.6") */
+.P
 int
 main(void)
 {

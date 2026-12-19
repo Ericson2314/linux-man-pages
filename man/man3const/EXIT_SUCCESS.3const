@@ -41,7 +41,7 @@ POSIX.1-1990.
 .EX
 #include <stdio.h>
 #include <stdlib.h>
-\&
+.P
 int
 main(int argc, char *argv[])
 {

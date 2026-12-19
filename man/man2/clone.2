@@ -1809,7 +1809,7 @@ so we should include it for portability.
 #include <sys/utsname.h>
 #include <sys/wait.h>
 #include <unistd.h>
-\&
+.P
 static int              /* Start function for cloned child */
 childFunc(void *arg)
 {
@@ -1834,9 +1834,9 @@ childFunc(void *arg)
 \&
     return 0;           /* Child terminates now */
 }
-\&
+.P
 #define STACK_SIZE (1024 * 1024)    /* Stack size for cloned child */
-\&
+.P
 int
 main(int argc, char *argv[])
 {

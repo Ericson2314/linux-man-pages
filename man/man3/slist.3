@@ -261,14 +261,14 @@ without interfering with the traversal.
 #include <stdio.h>
 #include <stdlib.h>
 #include <sys/queue.h>
-\&
+.P
 struct entry {
     int data;
     SLIST_ENTRY(entry) entries;             /* Singly linked list */
 };
-\&
+.P
 SLIST_HEAD(slisthead, entry);
-\&
+.P
 int
 main(void)
 {

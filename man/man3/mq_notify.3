@@ -211,7 +211,7 @@ queue and then terminates the process.
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
-\&
+.P
 static void                     /* Thread start function */
 tfunc(union sigval sv)
 {
@@ -236,7 +236,7 @@ tfunc(union sigval sv)
     free(buf);
     exit(EXIT_SUCCESS);         /* Terminate the process */
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

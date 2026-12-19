@@ -144,7 +144,6 @@ Thread attributes:
 .EE
 .in
 .SS Program source
-\&
 .\" SRC BEGIN (pthread_attr_init.c)
 .EX
 #define _GNU_SOURCE     /* To get pthread_getattr_np() declaration */
@@ -154,7 +153,7 @@ Thread attributes:
 #include <stdio.h>
 #include <stdlib.h>
 #include <unistd.h>
-\&
+.P
 static void
 display_pthread_attr(pthread_attr_t *attr, char *prefix)
 {
@@ -212,7 +211,7 @@ display_pthread_attr(pthread_attr_t *attr, char *prefix)
     printf("%sStack address       = %p\[rs]n", prefix, stkaddr);
     printf("%sStack size          = %#zx bytes\[rs]n", prefix, v);
 }
-\&
+.P
 static void *
 thread_start(void *arg)
 {
@@ -232,7 +231,7 @@ thread_start(void *arg)
 \&
     exit(EXIT_SUCCESS);         /* Terminate all threads */
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {

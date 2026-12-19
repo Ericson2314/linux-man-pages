@@ -1429,9 +1429,9 @@ T: terminating
 #include <sys/types.h>
 #include <sys/un.h>
 #include <unistd.h>
-\&
+.P
 #define streq(...)  (strcmp(__VA_ARGS__) == 0)
-\&
+.P
 /* Send the file descriptor \[aq]fd\[aq] over the connected UNIX domain socket
    \[aq]sockfd\[aq].  Returns 0 on success, or \-1 on error.  */
 \&
@@ -1489,7 +1489,7 @@ sendfd(int sockfd, int fd)
 \&
     return 0;
 }
-\&
+.P
 /* Receive a file descriptor on a connected UNIX domain socket.  Returns
    the received file descriptor on success, or \-1 on error.  */
 \&
@@ -1551,7 +1551,7 @@ recvfd(int sockfd)
     memcpy(&fd, CMSG_DATA(cmsgp), sizeof(int));
     return fd;
 }
-\&
+.P
 static void
 sigchldHandler(int sig)
 {
@@ -1560,13 +1560,13 @@ sigchldHandler(int sig)
     write(STDOUT_FILENO, msg, sizeof(msg) \- 1);
     _exit(EXIT_SUCCESS);
 }
-\&
+.P
 static int
 seccomp(unsigned int operation, unsigned int flags, void *args)
 {
     return syscall(SYS_seccomp, operation, flags, args);
 }
-\&
+.P
 /* The following is the x86\-64\-specific BPF boilerplate code for checking
    that the BPF program is running on the right architecture + ABI.  At
    completion of these instructions, the accumulator contains the system
@@ -1584,7 +1584,7 @@ seccomp(unsigned int operation, unsigned int flags, void *args)
                  (offsetof(struct seccomp_data, nr))), \[rs]
         BPF_JUMP(BPF_JMP | BPF_JGE | BPF_K, X32_SYSCALL_BIT, 0, 1), \[rs]
         BPF_STMT(BPF_RET | BPF_K, SECCOMP_RET_KILL_PROCESS)
-\&
+.P
 /* installNotifyFilter() installs a seccomp filter that generates
    user\-space notifications (SECCOMP_RET_USER_NOTIF) when the process
    calls mkdir(2); the filter allows all other system calls.
@@ -1625,9 +1625,8 @@ installNotifyFilter(void)
 \&
     return notifyFd;
 }
-\&
+.P
 /* Close a pair of sockets created by socketpair() */
-\&
 static void
 closeSocketPair(int sockPair[2])
 {
@@ -1636,7 +1635,7 @@ closeSocketPair(int sockPair[2])
     if (close(sockPair[1]) == \-1)
         err(EXIT_FAILURE, "closeSocketPair\-close\-1");
 }
-\&
+.P
 /* Implementation of the target process.  Create a child process that:
 \&
    (1) installs a seccomp filter with the
@@ -1701,7 +1700,7 @@ targetProcess(int sockPair[2], char *argv[])
     printf("\[rs]nT: terminating\[rs]n");
     exit(EXIT_SUCCESS);
 }
-\&
+.P
 /* Check that the notification ID provided by a SECCOMP_IOCTL_NOTIF_RECV
    operation is still valid.  It will no longer be valid if the target
    process has terminated or is no longer blocked in the system call that
@@ -1717,7 +1716,7 @@ cookieIsValid(int notifyFd, uint64_t id)
 {
     return ioctl(notifyFd, SECCOMP_IOCTL_NOTIF_ID_VALID, &id) == 0;
 }
-\&
+.P
 /* Access the memory of the target process in order to fetch the
    pathname referred to by the system call argument \[aq]argNum\[aq] in
    \[aq]req\->data.args[]\[aq].  The pathname is returned in \[aq]path\[aq],
@@ -1789,7 +1788,7 @@ getTargetPathname(struct seccomp_notif *req, int notifyFd,
 \&
     return false;
 }
-\&
+.P
 /* Allocate buffers for the seccomp user\-space notification request and
    response structures.  It is the caller\[aq]s responsibility to free the
    buffers returned via \[aq]req\[aq] and \[aq]resp\[aq].  */
@@ -1830,7 +1829,7 @@ allocSeccompNotifBuffers(struct seccomp_notif **req,
         err(EXIT_FAILURE, "malloc\-seccomp_notif_resp");
 \&
 }
-\&
+.P
 /* Handle notifications that arrive via the SECCOMP_RET_USER_NOTIF file
    descriptor, \[aq]notifyFd\[aq].  */
 \&
@@ -1951,7 +1950,7 @@ handleNotifications(int notifyFd)
     printf("\[rs]tS: terminating **********\[rs]n");
     exit(EXIT_FAILURE);
 }
-\&
+.P
 /* Implementation of the supervisor process:
 \&
    (1) obtains the notification file descriptor from \[aq]sockPair[1]\[aq]
@@ -1971,7 +1970,7 @@ supervisor(int sockPair[2])
 \&
     handleNotifications(notifyFd);
 }
-\&
+.P
 int
 main(int argc, char *argv[])
 {
