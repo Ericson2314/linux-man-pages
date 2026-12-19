@@ -13,6 +13,7 @@ Checks: >
     -bugprone-implicit-widening-of-multiplication-result,
     -bugprone-macro-parentheses,
     -bugprone-reserved-identifier,
+    -bugprone-signed-bitwise,
     -bugprone-unchecked-string-to-number-conversion,
     -cert-dcl16-c,
     -cert-dcl37-c,
