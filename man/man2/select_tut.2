@@ -352,15 +352,13 @@ from one TCP port to another.
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#include <sys/param.h>
 #include <sys/select.h>
 #include <sys/socket.h>
 #include <sys/types.h>
 #include <unistd.h>
 .P
 static int forward_port;
-.P
-#undef max
-#define max(x, y) ((x) > (y) ? (x) : (y))
 .P
 static int
 listen_socket(int listen_port)
@@ -480,7 +478,7 @@ main(int argc, char *argv[])
         FD_ZERO(&writefds);
         FD_ZERO(&exceptfds);
         FD_SET(h, &readfds);
-        nfds = max(nfds, h);
+        nfds = MAX(nfds, h);
 \&
         if (fd1 > 0 && buf1_avail < BUF_SIZE)
             FD_SET(fd1, &readfds);
@@ -496,11 +494,11 @@ main(int argc, char *argv[])
 \&
         if (fd1 > 0) {
             FD_SET(fd1, &exceptfds);
-            nfds = max(nfds, fd1);
+            nfds = MAX(nfds, fd1);
         }
         if (fd2 > 0) {
             FD_SET(fd2, &exceptfds);
-            nfds = max(nfds, fd2);
+            nfds = MAX(nfds, fd2);
         }
 \&
         ready = select(nfds + 1, &readfds, &writefds, &exceptfds, NULL);
