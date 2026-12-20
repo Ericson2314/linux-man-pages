@@ -7,7 +7,7 @@ MAKEFILE_CONFIGURE_BUILD_DEPENDS_KUP_CLIENT_KUP_INCLUDED ::= 1
 
 
 ifndef KUP
-kup ::= kup
+KUP ::= kup
 endif
 
 
