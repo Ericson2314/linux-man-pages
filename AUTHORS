@@ -43,6 +43,7 @@ Alexey Kuznetsov
 Alexey Mahotkin <alexm@hsys.msk.ru>
 Alexey Samsonov <samsonov@google.com>
 Alexey Tikhonov <atikhono@redhat.com>
+Alireza Masih <alireza.masih.dev@gmail.com>
 Alyssa Ross <hi@alyssa.is>
 Amir Goldstein <amir73il@gmail.com>
 Amit Pinhas <amitpinhass@gmail.com>
@@ -129,6 +130,7 @@ Carsten Andrich <carsten.andrich@tu-ilmenau.de>
 Carsten Emde <Carsten.Emde@osadl.org>
 Carsten Grohmann <carstengrohmann@gmx.de>
 Casper Ti. Vector <caspervector@gmail.com>
+Cesar Eduardo Barros <cesarb@cesarb.eti.br>
 Chandan Apsangi <chandan.jc@gmail.com>
 Changhee Han <ch0.han@lge.com>
 Charan Teja Reddy <quic_charante@quicinc.com>
@@ -184,6 +186,7 @@ Daniel Borkmann <daniel@iogearbox.net>
 Daniel Colascione <dancol@google.com>
 Daniel Jacobowitz <dan@debian.org>
 Daniel Quinlan <Daniel.Quinlan@linux.org>
+Daniel Tang <danielzgtg.opensource@gmail.com>
 Daniel Verkamp <daniel@drv.nu>
 Dann Frazier <dann.frazier@canonical.com>
 Darren Hart <dvhart@linux.intel.com>
@@ -294,6 +297,7 @@ Gabriel F. T. Gomes <gftg@linux.vnet.ibm.com>
 Gabriel Krisman Bertazi <krisman@collabora.com>
 Ganimedes Colomar Andrés <gacoan.linux@gmail.com>
 Gao Feng <gaofeng@cn.fujitsu.com>
+Georg Sauthoff <mail@gms.tf>
 George Spelvin <linux@horizon.com>
 Gerrit Renker <gerrit@erg.abdn.ac.uk>
 Gilbert Wu <gilbert.wu@microsemi.com>
@@ -305,6 +309,7 @@ Goldwyn Rodrigues <rgoldwyn@suse.com>
 GOTO Masanori <gotom@debian.org>
 Graeme W. Wilford <G.Wilford@ee.surrey.ac.uk>
 Graham Shaw <gdshaw@riscpkg.org>
+Grayson Tinker <graysontinker@gmail.com>
 Greg Banks <gbanks@linkedin.com>
 Greg Price <price@mit.edu>
 Grzegorz Szpetkowski <gszpetkowski@gmail.com>
@@ -589,6 +594,7 @@ Michael Witten <mfwitten@gmail.com>
 Michal Clapinski <mclapinski@google.com>
 Michal Hocko <mhocko@suse.com>
 Michal Sekletar <msekleta@redhat.com>
+Michele Dionisio <michele.dionisio@gmail.com>
 Mickaël Salaün <mic@digikod.net>
 Miguel Barreiro <enano@avalon.yaix.es>
 Mihir Mehta <mihir@cs.utexas.edu>
@@ -894,7 +900,9 @@ Walter Harms <walter.harms@informatik.uni-oldenburg.de>
 Wang Long <long.wanglong@huawei.com>
 Wei Wang <weiwan@google.com>
 Werner Almesberger
+Werner Lemberg <wl@gnu.org>
 Wes Gibbs <wg21908@gmail.com>
+Wesley Hershberger <wesley.hershberger@canonical.com>
 Wieland Hoffmann <themineo@gmail.com>
 Will Drewry <wad@chromium.org>
 Will Manley <will@williammanley.net>
@@ -910,6 +918,7 @@ Xiao Yang <yangx.jy@cn.fujitsu.com>
 Yafang Shao <laoar.shao@gmail.com>
 Yang Shi <yang.shi@linux.alibaba.com>
 Yang Xu <xuyang2018.jy@fujitsu.com>
+Yannick Le Pennec <yannick.lepennec@live.fr>
 Yedidyah Bar David <didi@redhat.com>
 YOSHIFUJI Hideaki/吉藤英明 <hideaki.yoshifuji@miraclelinux.com>
 Younes Manton <younes.m@gmail.com>
