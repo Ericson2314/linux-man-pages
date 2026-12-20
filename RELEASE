@@ -81,7 +81,8 @@ Description
 
             -  Create the tarball, sign it, and upload it:
 
-                   $ make -Bj4 dist-push
+                   $ make -Bj4 dist
+                   $ make dist-push
 
             -  Create the PDF book:
 
