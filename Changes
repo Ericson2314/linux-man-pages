@@ -1,34 +1,48 @@
-==================== Changes in man-pages-?.?? ====================
+==================== Changes in man-pages-6.21 ====================
 
-Released: ????-??-??, ??Location??
+Released: 2026-12-20, Aldaya
 
 
 New and rewritten pages
 -----------------------
 
+man1/
+	lman.1
+
+man2/
+	file_getattr.2
+	file_setattr.2
+
+man2const/
+	F_CREATED_QUERY.2const
+	F_DUPFD_QUERY.2const
+
 
 Newly documented interfaces in existing pages
 ---------------------------------------------
 
-
-New and changed links
----------------------
-
-
-Removed pages
--------------
-
-
-Removed links
--------------
+man1/
+	git-bisect-rebase.1
+		--onto=
 
 
 Global changes
 --------------
 
+-  share/mk/
+   -  Swap effects of the 'build' and 'build-all' targets.
+   -  Add target 'dist-sign' (part of 'dist').
+   -  Add target 'dist-push'.
+-  man/
+   -  Address copyright issues reported by Fedora.
+   -  Prepare for migration to MR macro.
+
 
 Changes to individual files
 ---------------------------
+
+-  scripts/
+   -  Add colorful_papers.
 
 The manual pages and other files in the repository have been improved
 beyond what this changelog covers.  To learn more about changes applied
