@@ -5,7 +5,7 @@ Entered-date:   2026-12-20
 Description:    Manual pages for GNU+Linux.  This package contains
                 manual pages for sections 2, 3, 4, 5, and 7, and
                 subsections of those.  Only a few pages are provided in
-                sections 1, 6, and 8, and none in 9.
+                sections 1, 6, 8, and 9.
 Keywords:       man pages
 Maintained-by:  Alejandro Colomar <alx@kernel.org>
 Primary-site:   http://www.kernel.org/pub/linux/docs/man-pages
